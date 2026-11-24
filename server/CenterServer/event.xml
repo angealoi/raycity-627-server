@@ -1,0 +1,72 @@
+﻿<eventNote>
+	<bonusEvent>
+	</bonusEvent>
+
+	<levelUpEvent>
+	</levelUpEvent>
+
+	<installEvent>
+	</installEvent>
+
+	<driveEvent>
+		<event name='' beginDate='20070301' endDate='20270331' distance='50'
+		errorMsg='#stDriveEventNoSlot' succMsg='#stReceivedDice' succScript='dicedrop' byDrop='true'>
+			<Item itemId='13628' />
+		</event>
+	</driveEvent>
+
+	<dropEvent>
+		<event name='ChristmasEvent' beginDate='20110120' endDate='20250217' beginHour='0' endHour='23' beginWeekday='0' endWeekday='6'>
+			<GlobalReward mgrIdx='565' />
+		</event>
+	</dropEvent>
+
+	<EventNpc>
+		<Npc questNpcId='1' dateFrom='2011-01-20 00:00:00' dateTo='2025-02-17 23:59:59' />
+	</EventNpc>
+
+	<RUNEvent>
+		<Bonus msg='Exp 120%\nCar Exp 120%\n[Xtreme]Flame Pirate Box'>
+			<timeDiff>30</timeDiff>
+			<exp>1.2</exp>
+			<mgrIdx>271</mgrIdx>
+		</Bonus>
+
+	<!--	<event name='run' beginDate='20081113' endDate='20270331' beginWeekday='0' endWeekday='6' track='Track1' track1='Track81216' track2='Track90120' minutes='0' time='0000' maxPlayers='30' scheduleId='1' channelId='0' />-->
+
+
+<!-- run survival -->
+		<setting name='survival' dedicated='false'>
+			<GameSet maxUser='160' maxTotalUser='100' />
+			<ApplyTime>60</ApplyTime>
+			<WaitTimeAfterApply>10</WaitTimeAfterApply>
+			<WaitTime>10</WaitTime>
+			<PeerCheck>
+				<minPeerCount>10</minPeerCount>
+				<threshold>0.25</threshold>
+				<close>true</close>
+			</PeerCheck>
+			<Survival>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>2</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>2</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>2</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>3</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>4</MissionGlobalReward.Param1>
+				</round>
+			</Survival>
+		</setting>
+		<event name='Run survival' beginDate='20100616' endDate='20270331' beginWeekday='0' endWeekday='6' minutes='0' time='0000' maxPlayers='100' scheduleId='101' channelId='0' setting='survival' track1='Tracks00802_1' track2='Tracks00802_2' />
+
+
+	</RUNEvent>
+
+</eventNote>

@@ -1,0 +1,51 @@
+require "ui.test"
+require "ui.GeDialog"
+require "ui.GeStatic"
+require "ui.GeTextButton"
+require "ui.GeStage"
+require "ui.GeMessageBox"
+
+ui.test.clearControls()
+
+local MsgBox = ui.GeMessageBox
+
+testThread = nil
+
+local function main_thread (thread)
+	thread.geEventDispatcher = ui.GeEventDispatcher:new()
+	while (true) do
+		local value = math.random(1, 100)
+		local try = 0
+		local result = ""
+		while (true) do
+			try = try + 1
+			local ret, obj = MsgBox.doModal(thread, MsgBox.standard{
+				msg = "try " .. tostring(try) .. "\npick a number from 1 to 100\n" .. result
+				, style = MsgBox.style_Input})
+			if (obj) then
+				local v = tonumber(obj:getInputValue())
+				if (v == value) then break end
+				if (v < value) then 
+					result = "bigger than " .. tostring(v)
+				else
+					result = "smaller than " .. tostring(v)
+				end
+			else
+				DebugMsg("internal error")
+				return
+			end
+		end
+		local ret = MsgBox.doModal(thread, MsgBox.standard{
+			msg = "Correct! " .. tostring(try) .. " steps\nOne more game?"
+			, style = MsgBox.style_YesNo})
+		if (ret ~= "ConfirmDialog::btYes") then
+			break
+		end
+	end
+	testThread = nil
+end
+
+local param = {}
+param.standardFunc = main_thread
+param.dispatcher = core.dispatcher
+testThread = LST.LST:createAndRun(param)

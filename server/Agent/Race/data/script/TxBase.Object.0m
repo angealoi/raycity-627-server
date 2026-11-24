@@ -1,0 +1,163 @@
+module(..., package.seeall)
+
+--[[
+	TxBase.Object
+		- [module] isa
+
+		+ [module] super
+		+ [object] new
+
+	base.object
+		lua로 구현한 object의 가장 기본적인 형태
+
+		module argument로 쓰이는 것들:
+			object.inherit(baseName)
+					baseName 을 상속받은 module을 생성.
+					baseName이 nil이면 base.object를 가리킨다.
+
+			object.base
+					모든 object들에 공통으로 포함되어야 한다.
+					object.inherit가 자동으로 포함한다.
+
+		module member:
+			[function]	new(module, ...), new_with(module, instance, ...)
+					새 instance 생성. 또는 입력받은 instance를 module type으로 초기화한다.
+					instance:constructor(...) 가 호출된다.
+
+			[string]	runtimeClassName
+
+			[instance]	__get(module, obj)
+					obj를 [module] type으로 변환하여 그 instance를 리턴.
+
+		object의 각 instance 는 다음 멤버를 가질 수 있다:
+			[function]	constructor(self)
+
+			[Object]	instance
+			[string]	instanceId	(= tostring(instance))
+			[module]	isa
+]]
+
+----------------------------------------
+--- module 관련 멤버들
+---
+---	아래 멤버들은 base.object를 상속하는 module의 헤더에 사용하는 module() 함수의 인자로 사용할 수 있다.
+---	ex)
+---		module(..., object.base)
+
+---
+--- function base.object.base (module)
+---	모든 base.object-based module의 헤더에 사용한다.
+---	해당 module의 metatable, __get function을 만든다.
+---	ex)
+---		childClass.lua의 첫부분에:
+---		module(..., object.base)
+---
+--- __get([module name], [base.object instance]) 또는 [module name]:__get([object instance])
+---	해당 [base.object instance]를 [module name] 형식으로 cast한 base.object-based object를 반환한다.
+---	C++의 pointer type-casting과 유사하지만 다르다.
+---	lua의 경우 type이 없으므로 base class에 대한 cast를 시도할 필요가 없다.
+---	__get() 은 극히 제한된 경우에만 필요하다.
+local meta_tostring
+local meta_gc
+local _alloc
+
+local function _setBase (module)
+	module.__o_metatableForInstance = {__call = nil, __index = module, __tostring = meta_tostring}
+	module.__o_get = function (self, obj)
+		local newObj = _alloc(self)
+		newObj.instance = obj.instance
+		newObj.instanceId = obj.instanceId
+		newObj._o_gc = obj._o_gc
+		return newObj
+	end
+
+end
+
+---
+--- function object.inherit (name)
+---	module 헤더에 사용하여 해당 module이 [name] module을 상속받았음을 나타낸다.
+---	ex)
+---		childClass.lua의 첫부분에:
+---		module(..., object.base, object.inherit("baseClass"))
+---			=> childClass의 meta table은 baseClass를 참조하도록 세팅되어
+---			childClass가 baseClass를 상속받는 효과를 가진다.
+---
+local function __invoke_new (module, ...)
+	return module:new(...)
+end
+
+function inherit (name) 
+	return function (module)
+		_setBase(module)
+		local baseClass = require(name or "TxBase.Object")
+		module.super = baseClass
+		setmetatable(module, {__index = baseClass, __call = __invoke_new})
+	end
+end
+
+---
+--- metafunctions
+---
+---	tostring
+---		"[typename]@[xxxxxxxx:C-object addr]"
+function meta_tostring (self)
+	local ty = self.isa
+
+	local str = ""
+	if ty and ty._NAME then
+		str = "[" .. ty._NAME .. "]"
+	end
+	if self.instance then
+		local s = string.format("%08x", self.instance:value())
+		str = str .. "@[" .. s .. "]"
+	end
+	return str
+end
+
+---
+--- creation
+---	new
+---	new_with
+---		새 object를 생성한다.
+---		이미 만들어진 object를 초기화하고 싶을 땐 new_with를 사용한다.
+---
+local function __call_ctor(module, obj, ...)
+	if (not module) then return nil, obj end
+	local old_ctor, inst = __call_ctor(module.super, obj, ...)
+	if (inst == nil) then 
+		-- cannot happen
+		return old_ctor, nil 
+	end
+
+	local ctor = module.constructor
+	if (ctor ~= old_ctor) then
+		inst = ctor(inst, ...)
+	end
+	return ctor, inst
+end
+
+local function _alloc (module, newInstance)
+	newInstance = newInstance or {}
+
+	newInstance.isa = module
+	setmetatable(newInstance, module.__o_metatableForInstance)
+	
+	return newInstance
+end
+
+local function __new_object_with (module, object, ...)
+	local obj = _alloc(module, object)
+
+	local ctor, cobj = __call_ctor(module, obj, ...)
+	return cobj
+end
+
+function new (module, ...)
+	return module:new_with(nil, ...)
+end
+
+new_with = __new_object_with
+
+function constructor (self)
+	return self
+end

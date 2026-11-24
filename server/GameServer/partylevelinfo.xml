@@ -1,0 +1,62 @@
+<list maxLevel='20' expRatio='5' carExpRatio='10'>
+	<LevelInfo level='1' nextExp='10'>
+		<levelUpReward><item itemId='12800' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='2' nextExp='20'>
+		<levelUpReward><item itemId='12800' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='3' nextExp='30'>
+		<levelUpReward><item itemId='12800' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='4' nextExp='40'>
+		<levelUpReward><item itemId='12800' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='5' nextExp='50'>
+		<levelUpReward><item itemId='12801' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='6' nextExp='60'>
+		<levelUpReward><item itemId='12801' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='7' nextExp='70'>
+		<levelUpReward><item itemId='12801' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='8' nextExp='80'>
+		<levelUpReward><item itemId='12801' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='9' nextExp='100'>
+		<levelUpReward><item itemId='12802' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='10' nextExp='120'>
+		<levelUpReward><item itemId='12802' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='11' nextExp='140'>
+		<levelUpReward><item itemId='12802' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='12' nextExp='160'>
+		<levelUpReward><item itemId='12802' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='13' nextExp='190'>
+		<levelUpReward><item itemId='12803' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='14' nextExp='220'>
+		<levelUpReward><item itemId='12803' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='15' nextExp='250'>
+		<levelUpReward><item itemId='12803' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='16' nextExp='280'>
+		<levelUpReward><item itemId='12803' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='17' nextExp='320'>
+		<levelUpReward><item itemId='12804' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='18' nextExp='360'>
+		<levelUpReward><item itemId='12804' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='19' nextExp='400'>
+		<levelUpReward><item itemId='12804' amount='1' /></levelUpReward>
+	</LevelInfo>
+	<LevelInfo level='20' nextExp='400'>
+		<levelUpReward><item itemId='12804' amount='1' /></levelUpReward>
+	</LevelInfo>
+</list>

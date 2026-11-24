@@ -1,0 +1,1028 @@
+﻿name,opcode,registration_va,read_va,write_va,server_modules,opcode_agrees_with,read_ops,write_ops
+GoPacketLump,0x1D2204AC,0x0104F00A,0x0044AA46,0x004385AC,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | sub_47C444,sub_D5E8B8 | sub_44391A
+GopAICarMove,0x1B31045D,0x01052990,0x004779D5,0x00477A21,TrafficAgent,TrafficAgent,16-bit,16-bit
+GopAICollide,0x1BAD046C,0x010529B5,0x00477AA9,0x00477B8E,TrafficAgent,TrafficAgent,32-bit | sub_412A52 | bytes | 8-bit | 32-bit | bytes | 32-bit,32-bit | sub_412A9E | bytes
+GopAlive,0x0D620317,0x01050ED3,0x004661EF,0x00466205,,,,
+GopCarProperty,0x282505A1,0x01050EF8,0x0046628E,0x004662B7,,,sub_47C444,sub_44391A
+GopCarStatus,0x1D6D04C0,0x0104F054,0x0044AC83,0x0044B073,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,32-bit | sub_412A52 | 32-bit | 8-bit | 8-bit | bytes | 16-bit | 8-bit | 8-bit | 32-bit | 16-bit | 32-bit | 16-bit | 32-bit | 8-bit | 32-bit | 32-bit | 8-bit | 8-bit | 8-bit | sub_44B555 | 8-bit | 8-bit | 32-bit,32-bit | sub_412A9E | 32-bit | 8-bit | 8-bit | bytes | 16-bit | 8-bit | 8-bit | 32-bit | 16-bit | 32-bit | 16-bit | 32-bit | 8-bit | 32-bit | 32-bit | 8-bit | 8-bit | 8-bit | sub_44B75F | 8-bit | 8-bit | 32-bit
+GopCreateTrafficMov,0x48EF076B,0x01052A49,0x00477F84,0x00477FFC,TrafficAgent,TrafficAgent,bytes | 8-bit | 16-bit | 8-bit,bytes | 8-bit | 16-bit | 8-bit
+GopDYNInfoRelay,0x2B0C059A,0x0104F1A1,0x0044A85A,0x0044A87E,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,,
+GopDelObject,0x1CCE0492,0x010529DA,0x00477CCC,0x00477CFA,TrafficAgent,TrafficAgent,16-bit,16-bit
+GopDelObjectVec,0x2CB305B0,0x010529FF,0x00477DA2,0x00477DCB,TrafficAgent,TrafficAgent,sub_42C80E,sub_42C8A5
+GopMovChat,0x14AA03D8,0x0104F132,0x0044BFCF,0x0044C007,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_40BCF6,sub_40C0A7
+GopMovDestroy,0x232E0542,0x01050F8C,0x00466CB0,0x00466CDE,,,32-bit,32-bit
+GopMovDriveToDest,0x3AD806A5,0x01050FFB,0x004669DF,0x00466A26,,,sub_412FE9,sub_413340
+GopMovMove,0x150203EF,0x01051020,0x00466B6B,0x00466BC1,,,sub_412A52 | bytes,sub_412A9E | bytes
+GopMovSay,0x110C0385,0x01050FD6,0x004668D9,0x00466902,,,sub_40BCF6,sub_40C0A7
+GopMovSkill,0x19520457,0x01050F1D,0x00465910,0x004659BE,,,sub_44CDE8 | 32-bit | sub_465A49,sub_44CE48 | 32-bit | sub_465A84
+GopMovState,0x19670459,0x01050FB1,0x00466775,0x004667EB,,,32-bit | 32-bit | 32-bit | 32-bit,32-bit | 32-bit | 32-bit | 32-bit
+GopMovTargetTagAni,0x41F306F3,0x0104F157,0x0044C077,0x0044C0BD,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,32-bit | 32-bit,32-bit | 32-bit
+GopMovTrafficRoute,0x42890726,0x01050F42,0x0046648B,0x004664E8,,,32-bit | sub_44CDE8,32-bit | sub_44CE48
+GopMovTrafficSetDeControl,0x7D7C09CD,0x01050F67,0x00466629,0x00466668,,,32-bit | sub_44CDE8,32-bit | sub_44CE48
+GopNewObject,0x1D7504A7,0x0104F02F,0x0044AAF6,0x0044AB2A,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_40BA87,sub_40BD9D
+GopObsPosition,0x28A8059F,0x0104F0C3,0x0044BC53,0x0044BCE5,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,32-bit | 32-bit | sub_412A52,32-bit | 32-bit | sub_412A9E
+GopOnTrafficMov,0x2DAD05D4,0x01052A24,0x00477E69,0x00477ECB,TrafficAgent,TrafficAgent,bytes | 8-bit | bytes,bytes | 8-bit | bytes
+GopSetRelementEffect,0x515407DB,0x0104F17C,0x004668D9,0x00466902,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_40BCF6,sub_40C0A7
+GopcMovEvent_Damage,0x4924075B,0x01051045,0x00466D13,0x00466D82,,,32-bit | 32-bit | 32-bit | sub_412A52,32-bit | 32-bit | 32-bit | sub_412A9E
+GopcMovEvent_DamageCombo,0x7370094B,0x0105106A,0x00466E43,0x00466E71,,,32-bit,32-bit
+GopcMovEvent_Spline,0x49EB0787,0x0105108F,0x00466EE7,0x00466EFD,,,,
+GopcMovInfo_Route,0x3AFD06B5,0x010510B4,0x00466F8F,0x00466FD0,,,32-bit | sub_412FE9,32-bit | sub_413340
+GoqEatLuckySpot,0x2DBD05EF,0x0104F0E8,0x0044BDBA,0x0044BDE8,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,8-bit,8-bit
+GorEatLuckySpot,0x2DCA05F0,0x0104F10D,0x0044BE55,0x0044BECB,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,8-bit | 8-bit | 8-bit | 32-bit,8-bit | 8-bit | 8-bit | 32-bit
+McAcceptFail,0x1C1A047C,0x0104AE4B,0x0041FDFD,0x0042180A,GameServer,GameServer,sub_45A417 | 8-bit | 32-bit | sub_40BCF6,sub_425E1C | 8-bit | 32-bit | sub_40C0A7
+McEatItemPoint,0x26850563,0x0104B19E,0x0041AA25,0x0041AB15,,,sub_45A417 | 8-bit | 32-bit | 32-bit | bytes | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit,sub_425E1C | 8-bit | 32-bit | 32-bit | bytes | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit
+McEvent,0x0A1D02B2,0x0104AFBD,0x00421A1D,0x00421BE9,GameServer,GameServer,sub_45A417 | bytes | 8-bit | 32-bit | bytes | 8-bit | 32-bit | 32-bit | 32-bit | bytes | 32-bit | 32-bit | 32-bit | 8-bit,sub_425E1C | bytes | 8-bit | 32-bit | bytes | 8-bit | 32-bit | 32-bit | 32-bit | bytes | 32-bit | 32-bit | 32-bit | 8-bit | 8-bit
+McFailed,0x0CBC02F5,0x0104AF73,0x0041FDFD,0x0042180A,GameServer,GameServer,sub_45A417 | 8-bit | 32-bit | sub_40BCF6,sub_425E1C | 8-bit | 32-bit | sub_40C0A7
+McObjectiveSuccess,0x41A60724,0x0104AEBA,0x0041FF98,0x00420056,GameServer,GameServer,sub_45A417 | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit,sub_425E1C | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit
+McPartyReward,0x22E40525,0x0104B02C,0x00422001,0x0042205A,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_46FFD8,sub_D5E8B8 | 32-bit | 32-bit | sub_40E981
+McSetAcceptTimeout,0x40460713,0x0104ADB7,0x00419BDF,0x00419C0D,GameServer,GameServer,sub_45A417 | 32-bit,sub_425E1C | 32-bit
+McSetTimeout,0x1D6A04C3,0x0104B179,0x0041A9C2,0x0041A9F0,GameServer,GameServer,sub_45A417 | 32-bit,sub_425E1C | 32-bit
+McTeamChanged,0x213104E1,0x0104B12F,0x0041A8B6,0x0041A8F0,GameServer,GameServer,sub_45A417 | sub_499AB2 | sub_41B78B,sub_425E1C | sub_499AE6 | sub_41B83D
+McTeamPoint,0x18550441,0x0104B154,0x0041A92A,0x0041A970,,,sub_45A417 | 8-bit | 32-bit,sub_425E1C | 8-bit | 32-bit
+McTimeout,0x10EF0397,0x0104B007,0x004292CF,0x004203E7,GameServer,GameServer,,
+McUpdate,0x0D4B0313,0x0104AEDF,0x004201A2,0x00420236,GameServer,GameServer,sub_45A417 | 8-bit | sub_4993AA | 32-bit | 32-bit | 32-bit,sub_425E1C | 8-bit | sub_4993F6 | 32-bit | 32-bit | 32-bit
+McUpdateTime,0x1D6104A2,0x0104AF04,0x00449148,0x00420349,,,sub_45A417 | 32-bit,sub_425E1C | 32-bit
+MissionPacket,0x243F053A,0x0104AC8F,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+MqAccept,0x0D03030E,0x0104AE01,0x0041FA88,0x0041FAFB,GameServer,GameServer,sub_45A417 | 32-bit | bytes | 8-bit | sub_40BCF6,sub_425E1C | 32-bit | bytes | 8-bit | sub_40C0A7
+MqAcceptCancel,0x26E50554,0x0104ADDC,0x00419C42,0x00419C70,GameServer,GameServer,sub_45A417 | 8-bit,sub_425E1C | 8-bit
+MqGiveUp,0x0D57030E,0x0104AFE2,0x00421EE2,0x00449FA6,GameServer,GameServer,sub_45A417 | 8-bit,8-bit
+MqMakeMission,0x225C051E,0x0104AD48,0x0041F2C1,0x0041F33F,GameServer,GameServer,sub_45A417 | bytes | 8-bit | sub_46FFD8 | 32-bit,sub_425E1C | bytes | 8-bit | sub_40E981 | 32-bit
+MqStart,0x0AAB02CC,0x0104AE70,0x004292CF,0x004203E7,GameServer,GameServer,,
+MqSuccess,0x11430397,0x0104AF98,0x004218D6,0x00421934,GameServer,GameServer,sub_45A417 | 32-bit | 32-bit | 32-bit,sub_425E1C | 32-bit | 32-bit | 32-bit
+MqTalkNpc,0x10C4036B,0x0104ACFE,0x0041EFE2,0x0041F02A,GameServer,GameServer,sub_45A417 | bytes | 32-bit,sub_425E1C | bytes | 32-bit
+MrAccept,0x0D0A030F,0x0104AE26,0x0041FC44,0x0041FCD2,GameServer,GameServer,sub_45A417 | 32-bit | 8-bit | 32-bit | 32-bit | 8-bit,sub_425E1C | 32-bit | 8-bit | 32-bit | 32-bit | 8-bit
+MrMakeMission,0x2268051F,0x0104AD6D,0x00419F23,0x0041A26B,GameServer,GameServer,sub_45A417 | bytes | 32-bit | sub_40BCF6 | 8-bit | 8-bit | sub_40BCF6 | sub_47C444 | 8-bit | 32-bit | sub_46FFD8 | 8-bit | sub_41B37B | 8-bit | 32-bit | sub_41A84E | sub_4B7FE8 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_41B427 | 32-bit | 32-bit | 32-bit,sub_425E1C | bytes | 32-bit | sub_40C0A7 | sub_40C0A7 | sub_44391A | 8-bit | 32-bit | sub_40E981 | 8-bit | sub_41B562 | 8-bit | 32-bit | sub_41A87E | sub_4B804C | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_41B5C8 | 32-bit | 32-bit | 32-bit
+MrMakeMissionFail,0x3A5D069B,0x0104AD92,0x0041F843,0x0041F8B4,GameServer,GameServer,sub_45A417 | 8-bit | 32-bit | 32-bit | sub_40BCF6,sub_425E1C | 8-bit | 32-bit | 32-bit | sub_40C0A7
+MrStart,0x0AB102CD,0x0104AE95,0x00449148,0x00420349,GameServer,GameServer,sub_45A417 | 32-bit,sub_425E1C | 32-bit
+MrSuccess,0x114B0398,0x0104AF4E,0x00420571,0x00420838,GameServer,GameServer,sub_45A417 | 8-bit | 32-bit | sub_40BCF6 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit | 8-bit | 8-bit | 8-bit | 8-bit | 8-bit | sub_46FFD8 | 8-bit | sub_41B37B | sub_4B7FE8 | 8-bit | sub_420FA8 | sub_41B427,sub_425E1C | 8-bit | 32-bit | sub_40C0A7 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit | 8-bit | 8-bit | 8-bit | 8-bit | 8-bit | sub_40E981 | 8-bit | sub_41B562 | sub_4B804C | 8-bit | sub_42146C | 8-bit | sub_41B5C8
+MrTalkNpc,0x10CC036C,0x0104AD23,0x0041F0EE,0x0041F17E,GameServer,GameServer,sub_45A417 | 8-bit | bytes | 32-bit | 8-bit | 32-bit,sub_425E1C | 8-bit | bytes | 32-bit | 8-bit | 32-bit
+MrWaitSuccess,0x231F052D,0x0104AF29,0x004292CF,0x004203E7,GameServer,GameServer,,
+PaInvitingGuild,0x2E7D05EE,0x0104A5C4,0x0045464E,0x004546AC,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit
+PcAddContestRaceMember,0x5E8A086F,0x0104989D,0x0040E189,0x0040E1E4,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40B983 | 32-bit,sub_D5E8B8 | 32-bit | sub_40B9FA | 32-bit
+PcAddDealClient,0x2A650591,0x0104A3BE,0x00414520,0x00414581,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_412740,sub_D5E8B8 | 32-bit | sub_4127C5
+PcAddLuckySpot,0x267D056A,0x0104A374,0x00414374,0x004143D5,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_41259C,sub_D5E8B8 | 32-bit | sub_4125E7
+PcAddMember,0x17500414,0x0104B6AD,0x00424CD4,0x00424CFB,GameServer,GameServer,sub_D5E8AD | sub_423562,sub_D5E8B8 | sub_42365E
+PcAddNpc,0x0C6C02DD,0x0104A305,0x00413EF9,0x00413F5A,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_4122E8,sub_D5E8B8 | 32-bit | sub_412421
+PcAddPeer,0x0FA60348,0x0104A16E,0x00413438,0x004134FD,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | bytes | 8-bit,sub_D5E8B8 | 32-bit | bytes | 8-bit | 8-bit
+PcAffectedSkill,0x2C8305C4,0x0104C546,0x0042CD84,0x0042CDD9,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_40BCF6 | 8-bit,sub_D5E8B8 | sub_40C0A7
+PcAfterCloseMsg,0x2CCC05C2,0x0104EA8C,0x00426A03,0x00427A56,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,sub_D5E8B8 | sub_40C0A7
+PcAntiAddict,0x1C670488,0x0104DA12,0x0043B288,0x0043B2C7,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40FA8A,sub_D5E8B8 | 8-bit | sub_40FABD
+PcAntiAddictTimeNotify,0x5F2A0890,0x0104DA37,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcAntiAddictTimeNotify_fcm,0x854B0A25,0x0104DA5C,0x0043B3A9,0x0043B41F,GameServer,GameServer,sub_D5E8AD | 8-bit | 16-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 16-bit | 32-bit | 32-bit
+PcApexPacket,0x1CBB0499,0x0104970A,0x00471BCF,0x00471C1B,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcBossMissionNpcState,0x59B7084E,0x0104ACB4,0x0041DE4A,0x0041DE73,GameServer,GameServer,sub_D5E8AD | sub_41DE9C,sub_D5E8B8 | sub_41DF48
+PcBreakObstacle,0x2CB605C5,0x01052412,0x00428BCD,0x00428BFD,RaceAgent,RaceAgent,sub_D5E8AD | bytes,sub_D5E8B8 | bytes
+PcBuyCashPending,0x32BE0627,0x0104CAC0,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcCTZDestCoolTime,0x36510650,0x0104EEE2,0x00449477,0x004494B8,GameServer,GameServer,sub_45A417 | 32-bit | sub_4494FE,32-bit | sub_44958C
+PcCTZEnd,0x0BE202BB,0x0104EEBD,0x004486B6,0x00448720,GameServer,GameServer,sub_45A417 | sub_4C11E6 | 32-bit | 32-bit,sub_4C1219 | 32-bit | 32-bit
+PcCTZInfo,0x0F200330,0x0104EE29,0x004485CF,0x00448640,GameServer,GameServer,sub_45A417 | sub_4C11B6 | 8-bit,sub_4C11CE
+PcCTZNotifyJoin,0x2B3705AD,0x0104EFC0,0x00421EE2,0x00449FA6,GameServer,GameServer,sub_45A417 | 8-bit,8-bit
+PcCTZPlayerPosition,0x460D0766,0x0104EF9B,0x00449AB1,0x00449AE9,GameServer,GameServer,sub_45A417 | sub_449B21,sub_449BB3
+PcCTZStart,0x130503B2,0x0104EE98,0x004491DF,0x00449255,GameServer,GameServer,sub_45A417 | 32-bit | 32-bit | 32-bit | 32-bit,32-bit | 32-bit | 32-bit | 32-bit
+PcCTZTeam,0x0F25032B,0x0104EE4E,0x00421EE2,0x00449FA6,GameServer,GameServer,sub_45A417 | 8-bit,8-bit
+PcCTZUpdateDestInfo,0x44A70723,0x0104EF07,0x00448795,0x00448851,GameServer,GameServer,sub_45A417 | 32-bit | 32-bit | sub_4C1251 | 32-bit | 32-bit,32-bit | 32-bit | sub_4C126D | 32-bit | 32-bit
+PcCTZWaitForStart,0x36D3066E,0x0104EE73,0x00449148,0x00420349,GameServer,GameServer,sub_45A417 | 32-bit,sub_425E1C | 32-bit
+PcCallScript,0x1C9404A4,0x0104E06E,0x0042EDFE,0x0042EE27,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PcCarUpgrade,0x1CA60491,0x0104D141,0x004379CA,0x00437A0B,GameServer,GameServer,sub_D5E8AD | 16-bit | sub_40BCF6,sub_D5E8B8 | 16-bit | sub_40C0A7
+PcChangeMyInfo,0x267A054B,0x01051451,0x00469B7B,0x0046930D,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 8-bit | sub_4674A3,sub_D5E8B8 | 32-bit | 8-bit | sub_46741B
+PcChangePartyMaster,0x47C50775,0x0105142C,0x00424030,0x004677C2,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcChangePartyRoomInfo,0x57BD0832,0x01051192,0x00468191,0x004681B8,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_467607,sub_D5E8B8 | sub_467517
+PcChangeSp,0x13D803BC,0x01052437,0x00475B28,0x00475BC2,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | bytes | 8-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | bytes | 8-bit | 32-bit | sub_40C0A7
+PcChangeStage,0x217204ED,0x0104E739,0x0043068C,0x004306CD,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcChangeTeamSp,0x26780543,0x0105245C,0x00475D5D,0x00475E0A,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 32-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 32-bit | sub_40C0A7 | 32-bit
+PcChannels,0x142903DF,0x0104ECDC,0x0044538A,0x004453B3,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | sub_4453DC,sub_D5E8B8 | sub_44548E
+PcCharacterInfoChange,0x57510812,0x0104E127,0x004C054A,0x004694B8,GameServer,GameServer,,
+PcCharacterLegendPoint,0x60330899,0x0104E3E6,0x0042F453,0x0042F499,GameServer,GameServer,sub_D5E8AD | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 16-bit
+PcChatMsg,0x1016035A,0x0104FB75,0x00456541,0x00435976,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,,sub_D5E8B8 | sub_40BD9D
+PcChatMsgGlobal,0x2C0805AB,0x01050B5B,0x00456541,0x00435976,MessengerAgent,MessengerAgent,,sub_D5E8B8 | sub_40BD9D
+PcChatMsgSession,0x32C1063E,0x01050AEC,0x00410E63,0x00461C19,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcCheatChangeLockedDuration,0x8DDE0A76,0x0104A0FF,0x00439080,0x00455EC8,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PcCheatRelease,0x26B80559,0x0104A0B5,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcCheatReleaseUnlockwithCP,0x86730A14,0x0104A0DA,0x00411C42,0x0045A301,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PcCheatSendEmail,0x3209060A,0x0104A124,0x00411DF0,0x00411E5B,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PcCheatUnlock,0x21B80504,0x0104A090,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcConnId,0x0CEA02EE,0x0104E9F8,0x00426A03,0x00427A56,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,sub_D5E8B8 | sub_40C0A7
+PcContestRaceFinish,0x48FE076F,0x0104997B,0x0040E7EB,0x0040E8A7,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_46FFD8 | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_40E981
+PcContestRacePassCheckPoint,0x919A0A8D,0x0104990C,0x0040E623,0x0040E580,GameServer,GameServer,sub_D5E8AD | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 16-bit
+PcContestRacePassCheckPointIncorrect,0x02590E36,0x01049931,0x0040E623,0x0040E580,GameServer,GameServer,sub_D5E8AD | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 16-bit
+PcContestRacePassCheckPointResult,0xD9440D0C,0x01049956,0x0045BD5B,0x0040E6B8,GameServer,GameServer,sub_D5E8AD | 32-bit | 16-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 16-bit | 32-bit | 32-bit | 32-bit
+PcDealClientContract,0x4E6107C6,0x01049C5F,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcDealItemContract,0x3F7506F6,0x01049C84,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcDealPickItemClear,0x45A00726,0x01049CF3,0x004C054A,0x004694B8,GameServer,GameServer,,
+PcDealPwdChange,0x2B8C059A,0x01049DD1,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcDealPwdCpSendAuthcode,0x65F708BE,0x01049FB2,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcDealPwdCreate,0x2BC105A8,0x01049D62,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcDealPwdGetLock,0x318605FD,0x01049EAF,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcDealPwdLocked,0x2BDF05A6,0x01049E40,0x00475F1F,0x00475F7D,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit
+PcDealPwdMsg,0x1C29047B,0x01049EF9,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcDealPwdNeedtoChange,0x55A207F9,0x01049ED4,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcDealPwdSentEmailAuthcode,0x83D90A03,0x0104A021,0x00460B7C,0x00460BF0,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | sub_40BCF6 | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | sub_40C0A7
+PcDelContestRaceMember,0x5F69087B,0x010498C2,0x00439080,0x00455EC8,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PcDelDealClient,0x2AF0059D,0x0104A3E3,0x0041474E,0x00414270,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | bytes,sub_D5E8B8 | 32-bit | bytes
+PcDelLuckySpot,0x26FC0576,0x0104A399,0x0041474E,0x00414270,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | bytes,sub_D5E8B8 | 32-bit | bytes
+PcDelMember,0x17AB0420,0x0104B6D2,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PcDelNpc,0x0CA302E9,0x0104A34F,0x0041474E,0x00414270,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | bytes,sub_D5E8B8 | 32-bit | bytes
+PcDelPeer,0x0FE90354,0x0104A1B8,0x004136B3,0x00413709,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | bytes,sub_D5E8B8 | 32-bit | bytes
+PcDelivery2CidPacket,0x4E400791,0x0104EFE5,0x0044A04C,0x0044A098,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcDistPartyPacket,0x3A7C06AF,0x0104BB72,0x00456541,0x00435976,GameServer,GameServer,,sub_D5E8B8 | sub_40BD9D
+PcDriveEventReward,0x41810714,0x0104E093,0x0042EE50,0x0042EE79,GameServer,GameServer,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcDropItem,0x145A03D7,0x0104B051,0x0042217F,0x004221D3,GameServer,GameServer,32-bit | sub_46FFD8,32-bit | sub_40E981
+PcDynamicP2PFreqPacket,0x5C7D0830,0x0104C99C,0x0042E6EC,0x0042E734,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcEnchantRecover,0x3372064A,0x0104E47A,0x0042F734,0x0042F762,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcEventBonus,0x1D6804BC,0x0104D6E4,0x0043A146,0x0043A18A,GameServer,GameServer,sub_D5E8AD | sub_40BCF6 | 32-bit,sub_D5E8B8 | sub_40C0A7 | 32-bit
+PcEventNpcList,0x279B0572,0x0104E22A,0x0042F28B,0x0042F2B4,GameServer,GameServer,sub_D5E8AD | sub_430EB1,sub_D5E8B8 | sub_430F47
+PcExpiredCar,0x1D7C049A,0x0104CE5D,0x004352B5,0x004352DC,GameServer,GameServer,sub_D5E8AD | sub_4B4A85,sub_D5E8B8 | sub_4B4B57
+PcExpiredItem,0x22BA0513,0x0104CE13,0x0043AE56,0x0043AE7F,GameServer,GameServer,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcFieldRaceStart,0x32250620,0x010521C2,0x00474DC5,0x00474E0C,RaceAgent,RaceAgent,sub_D5E8AD | sub_412FE9,sub_D5E8B8 | sub_413340
+PcFirstAccept,0x221A050B,0x0104E93F,0x00441E6F,0x00441ED1,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | bytes | bytes | 8-bit,sub_D5E8B8 | bytes | bytes | 8-bit
+PcFirstCarInfo,0x274F055D,0x0104EAB1,0x00426A03,0x00427A56,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,sub_D5E8B8 | sub_40C0A7
+PcFlushInfoByCharacterId,0x72140936,0x0104FC09,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcFriendFirst,0x220F0513,0x01050799,0x004C054A,0x004694B8,MessengerAgent,MessengerAgent,,
+PcFriendList,0x1D1704A7,0x010507BE,0x0046020E,0x00460237,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_460260,sub_D5E8B8 | sub_4602FE
+PcFriendState,0x223C050C,0x010507E3,0x00460B7C,0x00460BF0,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 8-bit | sub_40BCF6 | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | sub_40C0A7
+PcGameAgentList,0x2BC305B8,0x0104ECB7,0x00444BA0,0x00444BC9,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | sub_444BF2,sub_D5E8B8 | sub_444C9E
+PcGameRoomAddMember,0x45FD072B,0x01051CB3,0x00472EA5,0x00472ECC,RaceAgent,RaceAgent,sub_D5E8AD | sub_4581AA,sub_D5E8B8 | sub_45828D
+PcGameRoomAddRmObject,0x552607E9,0x0104FEED,0x00458A0D,0x00458A83,,,32-bit | sub_D5ECB9,32-bit | sub_D5ED48
+PcGameRoomChangeSlot,0x4E5A07B2,0x01051E4A,0x00428065,0x0047362D,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PcGameRoomDelMember,0x46580737,0x01051CFD,0x00424030,0x004677C2,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcGameRoomFocusOut,0x401C0702,0x0104FEC8,0x004589AB,0x004589D9,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcGameRoomLobbyPlayers,0x5FC308A2,0x0104FE34,0x00458792,0x00458803,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 8-bit | sub_458E4E,sub_D5E8B8 | 32-bit | 32-bit | 8-bit | sub_458F00
+PcGameRoomMessageRmObject,0x7B1909A5,0x0104FF12,0x00458D8D,0x00458E03,,,32-bit | sub_D5ECB9,32-bit | sub_D5ED48
+PcGameRoomTerm,0x26D90562,0x01051C8E,0x00454A72,0x0047349F,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PcGameRoomUpdateMember,0x5FB60885,0x01051CD8,0x00472F42,0x004612CA,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 32-bit | 8-bit,sub_D5E8B8 | 8-bit | 32-bit | 8-bit
+PcGameState,0x180D042E,0x0104A42D,0x004148D2,0x004148F9,GameServer,GameServer,sub_D5E8AD | sub_482BDD,sub_D5E8B8 | sub_482C11
+PcGetCarUpgradeInfo,0x467F073D,0x0104EB20,0x00443D38,0x00443DA0,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcGetEventSchedule,0x40880702,0x0104E274,0x0042FE6F,0x0042FED7,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_420FA8 | sub_420FA8,sub_D5E8B8 | 8-bit
+PcGiftConfirm,0x21CA050B,0x0104CB9E,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcGiftPending,0x21D30502,0x0104CB79,0x00433A96,0x00433B22,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 16-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 16-bit | sub_40C0A7 | 32-bit
+PcGuildExpChanged,0x396F067F,0x010502F9,0x0045B7A1,0x0045B815,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_45B898 | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_45BB86
+PcGuildGPChanged,0x315C05E9,0x010502D4,0x0045B7A1,0x0045B815,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_45B898 | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_45BB86
+PcGuildHistory,0x27EF059A,0x01050446,0x00459938,0x00459994,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | sub_4599FA | 8-bit,sub_D5E8B8 | 8-bit | sub_459AA1
+PcHelpBeginnerSurbey,0x4F9E07E0,0x0104B991,0x00426A03,0x00427A56,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PcICafeType,0x16FB040D,0x0104E171,0x0043EC78,0x0047489D,GameServer,GameServer,8-bit,8-bit
+PcInitContestRace,0x3A9406A2,0x0104982E,0x0040D76B,0x0040D7D6,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40B80B | 32-bit,sub_D5E8B8 | 32-bit | sub_40B8BA | 32-bit
+PcInitGameRoomList,0x403E06FA,0x01051B1C,0x00471BCF,0x00471C1B,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcInitMatchInfo,0x2CEE05C0,0x010504B5,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PcInitParty,0x18B10457,0x0104B663,0x0042420A,0x0042426C,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_4242C1,sub_D5E8B8 | 32-bit | sub_424362
+PcInitPartyRoom,0x2DED05F4,0x0104B88E,0x00425F8C,0x00426041,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 16-bit | 16-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcInitRace,0x143503C2,0x01051D22,0x00473082,0x004730ED,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_46BB3E | 32-bit,sub_D5E8B8 | 32-bit | sub_46BBDC | 32-bit
+PcInvitedGuild,0x2843057B,0x0104A5E9,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcInvitingGuild,0x2E9905F0,0x0104A59F,0x00414D86,0x00414DF3,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 32-bit | sub_40C0A7 | 32-bit
+PcItemCannotUse,0x2D1605D2,0x0104E50E,0x0042FA42,0x0042FA7D,GameServer,GameServer,8-bit | 32-bit,8-bit | 32-bit
+PcItemUseBonus_Rain,0x4842075F,0x0104E5C7,0x0042FD6D,0x0042FDE3,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit | 32-bit
+PcItemUseResult,0x2D8C05EE,0x0104E6EF,0x00430554,0x0043059A,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcJoinMember,0x1CF3049B,0x01051270,0x00469202,0x00469229,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_46772A,sub_D5E8B8 | sub_4676D2
+PcJoinPartyError,0x3404065D,0x0104B560,0x004163A3,0x00434E79,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PcJoinableRunningMatch,0x61D708A5,0x01050627,0x0043AE56,0x0043AE7F,RaceAgent,RaceAgent,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcLogging,0x10B3037A,0x0104A8F2,0x00416A28,0x00416A6C,GameServer,GameServer,sub_D5E8AD | sub_40BCF6 | 8-bit,sub_D5E8B8 | sub_40C0A7
+PcLogout,0x0D6F032D,0x0104A9D0,0x004C054A,0x004694B8,GameServer,GameServer,,
+PcMakeGeQuestNpcDialog,0x5E050860,0x0104FD7B,0x00456CA6,0x00456D15,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | sub_40BCF6 | 32-bit,sub_D5E8B8 | sub_40C0A7 | 32-bit
+PcMatchCancelduetoTimeoverandNeedtoRefund,0x50A11048,0x01050774,0x0045CCF4,0x0045CD3A,,,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcMatchClientInfo,0x3947068B,0x010505DD,0x0045F556,0x0045F5C5,RaceAgent,RaceAgent,8-bit,sub_D5E8B8 | sub_40C0A7 | 8-bit | 8-bit
+PcMatchGameResult,0x39070699,0x0105074F,0x0045CBF9,0x0045CC6F,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | sub_420FA8,sub_D5E8B8 | 32-bit | 8-bit | 8-bit
+PcMatchGameState,0x3270061B,0x0105064C,0x0045C764,0x0045C7DA,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | sub_420FA8,sub_D5E8B8 | 32-bit | 8-bit | 8-bit
+PcMatchGroupResult,0x416D072C,0x010505B8,0x0045F2A7,0x0045F306,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_494699,sub_D5E8B8 | 32-bit | sub_4946DB
+PcMatchGroupResult_Tournament,0xAB070BB8,0x01050671,0x0045F8F1,0x0045F950,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_49402A,sub_D5E8B8 | 32-bit | sub_4940AB
+PcMatchGroupScore,0x3A2506A9,0x01050593,0x0045F108,0x0045F147,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_49527A,sub_D5E8B8 | 32-bit | sub_4952A1
+PcMatchHistory,0x27980592,0x01050602,0x00426A03,0x00427A56,RaceAgent,RaceAgent,,sub_D5E8B8 | sub_40C0A7
+PcMatchInfo,0x183A042C,0x0105046B,0x0045D5FB,0x0045D630,RaceAgent,RaceAgent,sub_D5E8AD | sub_45D659,sub_D5E8B8 | sub_45D702
+PcMatchInstInfo,0x2CFA05CA,0x01050490,0x0045E6B8,0x0045E6DF,RaceAgent,RaceAgent,sub_D5E8AD | sub_45E708,sub_D5E8B8 | sub_45E7D0
+PcMatchLeave,0x1CB5048D,0x0105056E,0x0045F05B,0x0045EE90,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_49393C,sub_D5E8B8 | 32-bit | sub_493962
+PcMatchRegister,0x2D3F05E5,0x01050524,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcMatchTournamentJoin,0x59DB085D,0x01050696,0x0045C85F,0x0045C875,RaceAgent,RaceAgent,,
+PcMatchWait,0x18560435,0x01050549,0x00424030,0x004677C2,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcMileageBonus,0x272F056E,0x0104D6BF,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcMovTest,0x10C40385,0x010510FE,0x00411C42,0x0045A301,,,,sub_D5E8B8 | sub_40C0A7
+PcNProtectClose,0x2D4C05D8,0x0104B20D,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcNeedCarParam,0x25E00536,0x0104F900,0x00454A72,0x0047349F,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PcNeedRenameCharName,0x4DBF0786,0x0104ED01,0x004C054A,0x004694B8,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,
+PcNotifyAvailableQuests,0x6BAE0932,0x0104DFFF,0x0042EB8A,0x0042EBB3,GameServer,GameServer,sub_D5E8AD | sub_430C24,sub_D5E8B8 | sub_430CD6
+PcNotifyBeginnerMatchingCL,0x88C40A10,0x0104B2C6,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PcNotifyBeginnerQuestComplete,0xAB570BA1,0x0104B438,0x00411C42,0x0045A301,GameServer | MessengerAgent,GameServer | MessengerAgent,,sub_D5E8B8 | sub_40C0A7
+PcNotifyChange,0x28270572,0x0104FFCB,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcNotifyConnect,0x2E6E05F6,0x0104FF81,0x0043AE56,0x0043AE7F,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcNotifyDealEvent,0x3A7B06A4,0x01049B12,0x0040FF04,0x0040FF3C,GameServer,GameServer,sub_D5E8AD | sub_40FA8A,sub_D5E8B8 | sub_40FABD
+PcNotifyElapsedHour,0x49C00788,0x01050368,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcNotifyEndContestRaceEvent,0x92C20AA0,0x01049775,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcNotifyFuelSkillUsing,0x62C908BD,0x0105458E,0x004D8039,0x0042D40F,GameServer | RaceAgent,GameServer | RaceAgent,sub_D5E8AD | 32-bit | sub_42CFE5 | 32-bit,sub_D5E8B8 | 32-bit | sub_42D073 | 32-bit
+PcNotifyLocation,0x34DB0665,0x01050015,0x00410E63,0x00461C19,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcNotifyMakeBeginnerMatching,0x9D120AFF,0x0104B3C9,0x00423240,0x004232AA,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit | sub_40BCF6,sub_D5E8B8 | bytes | 32-bit | sub_40C0A7
+PcNotifyMatchComplete,0x59C20852,0x010545B3,0x004D813B,0x004D8181,,,32-bit | 32-bit,32-bit | 32-bit
+PcNotifyMatchCrRaceResult,0x7CF909C8,0x01054569,0x004D7F19,0x004D7F5F,,,8-bit | 32-bit,8-bit | 32-bit
+PcNotifyMatchFee,0x343B0629,0x0105448B,0x004D71BC,0x004D725B,GameServer | RaceAgent,GameServer | RaceAgent,32-bit | 32-bit | 32-bit | 32-bit | 8-bit | sub_4937F6,32-bit | 32-bit | 32-bit | 32-bit | 8-bit | sub_49388B
+PcNotifyMatchGroupResult,0x757E09A5,0x01054544,0x004D7DEF,0x004D7E2E,GameServer | RaceAgent,GameServer | RaceAgent,32-bit | sub_49555C,32-bit | sub_495577
+PcNotifyMatchRaceResult,0x6ABD0913,0x0105451F,0x004D7BC9,0x004D7C71,GameServer | RaceAgent,GameServer | RaceAgent,32-bit | 32-bit | 32-bit,32-bit | 32-bit | 32-bit
+PcNotifyMovDestroy,0x42CB0748,0x010510D9,0x004670A2,0x004670EA,,,sub_D5E8AD | bytes | 8-bit,sub_D5E8B8 | bytes | 8-bit
+PcNotifyRaceResult,0x42100726,0x010544FA,0x004D7500,0x004D76A4,GameServer | RaceAgent,GameServer | RaceAgent,8-bit | 8-bit | 8-bit | sub_40BCF6 | 8-bit | 16-bit | 8-bit | 32-bit | 32-bit | 16-bit | 32-bit | 8-bit | 32-bit | 16-bit | 8-bit,8-bit | 8-bit | 8-bit | sub_40C0A7 | 8-bit
+PcNotifyStartContestRaceEvent,0xAC650B97,0x01049750,0x0040CC8F,0x0040CCB8,GameServer,GameServer,sub_D5E8AD | sub_40CCE1,sub_D5E8B8 | sub_40CD96
+PcNotifySuccessBeginnerMatching,0xC3BA0C5A,0x0104B3EE,0x004233E1,0x00423429,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit,sub_D5E8B8 | bytes | 32-bit
+PcNotifyTermParty,0x3BA306D4,0x0104B413,0x00428BCD,0x00428BFD,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes,sub_D5E8B8 | bytes
+PcNotifyTimeOutBeginnerMatching,0xC2560C48,0x0104B3A4,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcNotifyUserEquip,0x3BD206CF,0x01054441,0x004D6E7A,0x004D6EC6,GameServer | RaceAgent,GameServer | RaceAgent,16-bit,16-bit
+PcNotifyZoneTournamentPreparing,0xC7260C9D,0x01052BAC,0x004797A3,0x004797DB,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcNotifyZoneTournamentSchedule,0xBA250C22,0x01052B87,0x004793E5,0x0047940E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_479437,sub_D5E8B8 | sub_4794D5
+PcNpcShopState,0x2770056F,0x0104E196,0x0043ED14,0x0043ED85,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | sub_40C0A7
+PcOpenMsgSession,0x33BF0650,0x010509E9,0x0046161A,0x004616C7,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6 | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcP2pNetworkReport,0x3F43070B,0x0104A917,0x00416B53,0x00416C8C,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | bytes | 32-bit | sub_416DFE,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | bytes | 32-bit | sub_416E8C
+PcP2pRestart,0x1B89048A,0x0104FD56,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcPartyBoost,0x1DC904CA,0x0104BB4D,0x00427189,0x00427212,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | sub_40C0A7
+PcPartyChatMessage,0x41820708,0x01051295,0x00468FF5,0x0046905D,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 32-bit | sub_40C0A7
+PcPartyExp,0x14C503F0,0x0104B78B,0x00424030,0x00425106,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcPartyMemberReward,0x498A0780,0x0104BB03,0x00426F9E,0x0042700B,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | sub_4B4A0E | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7 | sub_4B4A42
+PcPartyMissionNpcState,0x639E08C7,0x0104ACD9,0x0041E710,0x0041E739,GameServer,GameServer,sub_D5E8AD | sub_41E762,sub_D5E8B8 | sub_41E80E
+PcPartyNWFriends,0x335A0633,0x0104BB97,0x0042738E,0x004273B5,GameServer,GameServer,sub_D5E8AD | sub_4273DE,sub_D5E8B8 | sub_4274D4
+PcPartyTargetCommand,0x51C407E9,0x0104BB28,0x004270D1,0x004268A6,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_412A52,sub_D5E8B8 | 32-bit | sub_412A9E
+PcPartyUserInput,0x34FF0672,0x0104B766,0x0040E623,0x0040E580,GameServer,GameServer,sub_D5E8AD | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 16-bit
+PcPeerInTrouble,0x2D0C05D3,0x0104F3F1,0x0045151B,0x0045155C,GameServer | RaceAgent,GameServer | RaceAgent,sub_D5E8AD | 8-bit | sub_46FFD8,sub_D5E8B8 | 8-bit | sub_40E981
+PcPerfomanceLog,0x2DFE05D5,0x0104A9AB,0x004178A8,0x0041796A,GameServer,GameServer,sub_D5E8AD | 16-bit | 16-bit | 32-bit | sub_4164A8 | sub_48028E,sub_D5E8B8 | 16-bit | 16-bit | 32-bit | sub_4165B3 | sub_4805C2
+PcPersonalShopInventory,0x6CFD095F,0x0104BC75,0x00427BD6,0x00427CEE,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 8-bit | 8-bit | 32-bit | sub_488815,sub_D5E8B8 | 32-bit | sub_40C0A7 | sub_48889D
+PcPlayAloneFinish,0x39C00699,0x0104E2BE,0x0043FA16,0x0043FAB7,,,sub_D5E8AD | 32-bit | 16-bit | 32-bit | 32-bit | 32-bit | sub_46FFD8,sub_D5E8B8 | 32-bit | 16-bit | 32-bit | 32-bit | 32-bit | sub_40E981
+PcPlayCarMove,0x21B404F6,0x0104A2E0,0x0041200B,0x004120AC,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | bytes | 32-bit | 32-bit | 32-bit | 32-bit | sub_412A52,sub_D5E8B8 | bytes | 32-bit | 32-bit | 32-bit | 32-bit | sub_412A9E
+PcPlayEventLog,0x27B5056D,0x0104D1D5,0x00430713,0x0043073C,,,sub_D5E8AD | sub_43132E,sub_D5E8B8 | sub_4313BC
+PcPlaySound,0x18F50452,0x0104E6CA,0x00430502,0x0043052B,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PcPropagate,0x19480456,0x0104E049,0x0042EA54,0x0042EAE8,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 8-bit | 32-bit
+PcPveBlowBug,0x1CE30490,0x010516C6,0x0046AA77,0x0046AAB8,RaceAgent,RaceAgent,32-bit | sub_46FFD8,32-bit | sub_40E981
+PcPveBlowPlayer,0x2D4905DF,0x01051710,0x0046AB85,0x0046ABCB,RaceAgent,RaceAgent,32-bit | 32-bit,32-bit | 32-bit
+PcPveCannotRescue,0x3A0B06A8,0x0105177F,0x0046AD17,0x0046AD45,RaceAgent,RaceAgent,32-bit,32-bit
+PcPveCreateBug,0x270E0550,0x010516A1,0x0046A986,0x0046A9F7,RaceAgent,RaceAgent,32-bit | 32-bit | 32-bit | sub_40BCF6,32-bit | 32-bit | 32-bit | sub_40C0A7
+PcPveCreateDest,0x2CC205C2,0x010517EE,0x0046AE3D,0x0046AE72,RaceAgent,RaceAgent,sub_46BC42,sub_46BCE3
+PcPveCreateItemBox,0x403F06EA,0x010519AA,0x0046B661,0x0046B9F1,RaceAgent,RaceAgent,sub_46BE65,sub_46BF99
+PcPveCreateNpc,0x27240553,0x0105159E,0x0046A1A7,0x0046A279,RaceAgent,RaceAgent,32-bit | 32-bit | 16-bit | sub_412A52 | 32-bit | 8-bit | sub_420FA8,32-bit | 32-bit | 16-bit | sub_412A9E | 32-bit | 8-bit | 8-bit
+PcPveDeleteItemBox,0x402506E9,0x010519CF,0x0046BA1A,0x0046BA43,RaceAgent,RaceAgent,sub_46FFD8,sub_40E981
+PcPveDestroyNpc,0x2DEA05E9,0x010515E8,0x0046A49B,0x0046A511,RaceAgent,RaceAgent,32-bit | 8-bit | sub_420FA8,32-bit | 8-bit | 8-bit
+PcPveFinishRound,0x33B30647,0x010518CC,0x0046B2FA,0x0046B328,RaceAgent,RaceAgent,32-bit,32-bit
+PcPveIncreaseSP,0x2D2B05AB,0x01051735,0x0046AC1D,0x0046AC4B,RaceAgent,RaceAgent,32-bit,32-bit
+PcPveInfo,0x107E036A,0x01051554,0x0046A01D,0x0046A07B,RaceAgent,RaceAgent,8-bit | sub_420FA8,8-bit | 8-bit
+PcPveInit,0x10890372,0x0105152F,0x00469F23,0x00469FA4,RaceAgent,RaceAgent,sub_46BB3E | 8-bit | sub_420FA8,sub_46BBDC | 8-bit | 8-bit
+PcPvePlay,0x10940374,0x010518A7,0x0046B262,0x0046B2A8,RaceAgent,RaceAgent,32-bit | 32-bit,32-bit | 32-bit
+PcPveRank,0x1087036A,0x01051916,0x0046B3BD,0x0046B3F5,RaceAgent,RaceAgent,sub_46FFD8,sub_40E981
+PcPveResult,0x18ED045D,0x010518F1,0x0046B35C,0x0046B390,RaceAgent,RaceAgent,sub_420FA8,sub_42146C
+PcPveSetDest,0x1CEF049A,0x01051813,0x0046AE9B,0x0046AEF4,RaceAgent,RaceAgent,sub_46FFD8 | 8-bit | 32-bit,sub_40E981 | 8-bit | 32-bit
+PcPveSetDestAttr,0x33110635,0x01051838,0x0046AF57,0x0046AF91,RaceAgent,RaceAgent,sub_46FFD8 | sub_46BD49,sub_40E981 | sub_46BDFA
+PcPveSetNpc,0x1879042B,0x010515C3,0x0046A36B,0x0046A3F9,RaceAgent,RaceAgent,32-bit | 32-bit | 8-bit | sub_420FA8,32-bit | 32-bit | 8-bit | 8-bit
+PcPveSetNpcHp,0x21CF04E3,0x0105167C,0x0046A82B,0x0046A8CE,RaceAgent,RaceAgent,32-bit | 32-bit | 32-bit | 32-bit,32-bit | 32-bit | 32-bit | 32-bit
+PcPveSetNpcHpIncrementFactor,0x9A490AE7,0x0105175A,0x0046AC7F,0x0046ACC5,RaceAgent,RaceAgent,32-bit | 32-bit,32-bit | 32-bit
+PcPveSetNpcSlotCount,0x4FC207D6,0x010517C9,0x0046ADDB,0x0046AE09,RaceAgent,RaceAgent,32-bit,32-bit
+PcPveSetPlayerAttr,0x41270712,0x0105193B,0x0046B42D,0x0046B467,RaceAgent,RaceAgent,sub_46FFD8 | sub_46BD49,sub_40E981 | sub_46BDFA
+PcPveStart,0x149D03EC,0x01051579,0x0046A0E2,0x0046A140,RaceAgent,RaceAgent,8-bit | sub_420FA8,8-bit | 8-bit
+PcPveTeamRank,0x21C904F1,0x01051A19,0x0046BACE,0x0046BB06,,,sub_46FFD8,sub_40E981
+PcPveWindBug,0x1D13048E,0x010516EB,0x0046AAFE,0x0046AB3F,RaceAgent,RaceAgent,32-bit | sub_46FFD8,32-bit | sub_40E981
+PcQuestAutoCompletePoint,0x760709A1,0x0104DF90,0x004163A3,0x00434E79,,,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PcRUN,0x050A01A8,0x0104F43B,0x0045161B,0x00451642,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6,sub_D5E8B8 | sub_4C1F1A
+PcRUNApplyCount,0x2B1805B7,0x0104F6B0,0x00452585,0x00452613,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit
+PcRUNBugUser,0x1B1A0465,0x0104F6D5,0x00439080,0x00455EC8,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PcRUNEnd,0x0C1102BF,0x0104F53E,0x00451669,0x004516A8,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit,sub_D5E8B8 | sub_4C1F1A | 32-bit
+PcRUNFinish,0x16EC0409,0x0104F519,0x00451F45,0x00451F84,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit,sub_D5E8B8 | sub_4C1F1A | 32-bit
+PcRUNInfo,0x0F530334,0x0104F4CF,0x00451C9A,0x00451D39,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | sub_4C1F1A | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit
+PcRUNPos,0x0C4302DA,0x0104F5AD,0x00451992,0x004519E7,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | sub_4526BC | 16-bit,sub_D5E8B8 | sub_4C1F1A | sub_45274A
+PcRUNPrepare,0x1BA30477,0x0104F4AA,0x00451A43,0x00451B58,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit | 32-bit | sub_412FE9 | 32-bit | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit | 8-bit,sub_D5E8B8 | sub_4C1F1A | 32-bit | 32-bit | sub_413340 | 32-bit | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit | 8-bit
+PcRUNResult,0x17560427,0x0104F5F7,0x00452060,0x00452133,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_4C251C | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_4C2534 | 8-bit | 8-bit | 8-bit
+PcRUNReward,0x1726040D,0x0104F5D2,0x00451FC9,0x00452015,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcRUNRoundInfo,0x25B0053C,0x0104F61C,0x00452219,0x0045229A,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit | sub_453034 | sub_4527B0,sub_D5E8B8 | sub_4C1F1A | 32-bit | sub_453794 | sub_45285C
+PcRUNStart,0x133C03B6,0x0104F4F4,0x00451DF3,0x00451E92,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit | 32-bit | 8-bit | sub_420FA8,sub_D5E8B8 | sub_4C1F1A | 32-bit | 32-bit | 8-bit | 8-bit
+PcRaceChooseMatchReward,0x67D508E1,0x01052153,0x004749EB,0x00474A12,,,sub_D5E8AD | sub_46FE74,sub_D5E8B8 | sub_46FF19
+PcRaceChooseReward,0x3FED06F4,0x01052109,0x00474915,0x00474931,RaceAgent,RaceAgent,sub_46FD55,sub_46FDD8
+PcRaceClearItem,0x2BB805A4,0x010526AC,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcRaceFinishCountDown,0x57090830,0x0105209A,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcRaceGetItem,0x20F104DD,0x010526D1,0x00476E20,0x00477250,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_4853D9,sub_D5E8B8 | 32-bit | sub_485406
+PcRaceGroundOil,0x2CBA05C1,0x010525A9,0x00476569,0x0047661D,RaceAgent,RaceAgent,sub_D5E8AD | bytes | sub_40BCF6 | 32-bit | 32-bit,sub_D5E8B8 | bytes | sub_40C0A7 | 32-bit | 32-bit
+PcRaceHackSuspect,0x387F068C,0x010521E7,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcRaceInvincible,0x33020631,0x010525CE,0x00424030,0x004677C2,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcRaceInvite,0x1CB5049D,0x010528B2,0x0046FA5F,0x0046FAD6,RaceAgent,RaceAgent,8-bit | 32-bit | 32-bit | sub_40BCF6 | sub_46F90B,8-bit | 32-bit | 32-bit | sub_40C0A7 | sub_46F953
+PcRaceItemEffected,0x3F2106D3,0x01052662,0x00476B9B,0x00476BF2,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | sub_4853D9,sub_D5E8B8 | 32-bit | 32-bit | sub_485406
+PcRaceItemSlotCount,0x473F0768,0x01052687,0x00454A72,0x0047349F,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PcRaceLogMsg,0x1C3C0477,0x010523C8,0x004111D6,0x0045680D,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcRaceMatchCheat,0x31B50600,0x0105237E,0x004757C0,0x00475813,RaceAgent,RaceAgent,sub_D5E8AD | sub_40BCF6 | 32-bit,sub_D5E8B8 | sub_40C0A7 | 32-bit
+PcRaceMatchNotify,0x38CB0694,0x0105230F,0x004753B1,0x00475451,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 32-bit | sub_40BCF6 | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | sub_40C0A7 | 32-bit | 32-bit
+PcRaceMatchState,0x3240061C,0x0105227B,0x0042ACF5,0x00413D46,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcRaceMissile,0x21BB0504,0x01052618,0x00476868,0x004768DD,RaceAgent,RaceAgent,sub_D5E8AD | bytes | 32-bit | sub_46E2FE | 32-bit,sub_D5E8B8 | bytes | 32-bit | sub_46E32B | 32-bit
+PcRaceMsg,0x10230355,0x010524CB,0x00426A03,0x00427A56,RaceAgent,RaceAgent,,sub_D5E8B8 | sub_40C0A7
+PcRacePlayerGauge,0x39200684,0x01052843,0x00439080,0x00455EC8,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PcRacePopItem,0x215804EC,0x010526F6,0x00476E20,0x00477250,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_4853D9,sub_D5E8B8 | 32-bit | sub_485406
+PcRaceRankResult,0x32870639,0x0105219D,0x00474B69,0x00474BA1,RaceAgent,RaceAgent,sub_D5E8AD | sub_46E8D2,sub_D5E8B8 | sub_46EB2A
+PcRaceResetPlayCar,0x3FE506DD,0x01052515,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PcRaceResult,0x1CD504AD,0x01052178,0x00474693,0x00474A71,RaceAgent,RaceAgent,sub_D5E8AD | sub_46F275,sub_D5E8B8 | sub_46F2BF
+PcRaceResult_Match,0x40AC06F9,0x010524A6,0x004760D3,0x0047610B,RaceAgent,RaceAgent,sub_D5E8AD | sub_46F275 | sub_46F306,sub_D5E8B8 | sub_46F2BF | sub_46F398
+PcRaceRpmPenalty,0x329A063A,0x01052584,0x00476420,0x00476466,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcRaceStartCountDown,0x4FE807DD,0x01051FBC,0x00439080,0x00455EC8,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PcRaceStuck,0x184A0438,0x0105253A,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcRaceSwapSlot,0x2706056B,0x0105271B,0x00419B81,0x0042E269,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 8-bit
+PcRaceTrackObstacles,0x4EEC07C3,0x010523ED,0x004759BB,0x004759E4,RaceAgent,RaceAgent,,sub_D5E8B8 | sub_4365DB
+PcRaceTransparent,0x3A3906C0,0x0105255F,0x00424030,0x004677C2,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcRaceUpdateTP,0x26C10535,0x0105202B,0x00474412,0x00474456,RaceAgent,RaceAgent,sub_D5E8AD | sub_46FFD8 | 32-bit,sub_D5E8B8 | sub_40E981 | 32-bit
+PcRaceUserInfo,0x26E30559,0x01051A63,0x00470C97,0x00470D67,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | sub_40BCF6 | 16-bit | 16-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | sub_40C0A7
+PcRaceVictoryInfo,0x3A0106AA,0x010520BF,0x00474693,0x00474A71,RaceAgent,RaceAgent,sub_D5E8AD | sub_46F275,sub_D5E8B8 | sub_46F2BF
+PcRaceWave,0x13ED03C1,0x0105263D,0x004769DF,0x00476A50,RaceAgent,RaceAgent,sub_D5E8AD | bytes | 32-bit | 32-bit | sub_46E2FE,sub_D5E8B8 | bytes | 32-bit | 32-bit | sub_46E32B
+PcRandomCapsuleResult,0x59160860,0x0104E6A5,0x0043046A,0x004304B0,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcRandomCapsuleReward,0x58E60846,0x0104E680,0x004301D0,0x00430217,GameServer,GameServer,sub_D5E8AD | sub_431120,sub_D5E8B8 | sub_43125E
+PcRefreshRaceInfo,0x3A020689,0x01051E6F,0x00473751,0x004737A3,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_46E41D | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_46E643 | sub_40C0A7
+PcRefreshRacePassword,0x58D60850,0x01051E94,0x004111D6,0x0045680D,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcRemoveInvenItem,0x3B0B06B0,0x0104CFAA,0x004233E1,0x00423429,GameServer,GameServer,sub_D5E8AD | bytes | 32-bit,sub_D5E8B8 | bytes | 32-bit
+PcReqCheckUdp,0x214504E2,0x01052946,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PcRequestInviteGuild,0x52DF0800,0x01050421,0x0045C5B7,0x0045C607,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_40BCF6 | 32-bit,sub_D5E8B8 | sub_40C0A7 | 32-bit
+PcResetPeer,0x18CA0442,0x0105296B,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PcRoadFightBuff,0x2C6705AE,0x0104C0F0,0x0042863F,0x004286B0,GameServer,GameServer,sub_D5E8AD | sub_46FFD8 | 32-bit,sub_D5E8B8 | sub_40E981 | 32-bit
+PcRoadFightEventLog,0x4759074F,0x0104C115,0x00428726,0x0042874F,GameServer,GameServer,sub_D5E8AD | sub_428A2E,sub_D5E8B8 | sub_428ABC
+PcRoadFightLog,0x26CC054D,0x0104C0CB,0x0042857E,0x004285D9,GameServer,GameServer,sub_D5E8AD | sub_4288B7 | 32-bit | 8-bit,sub_D5E8B8 | sub_42897D | 32-bit | 8-bit
+PcRoomIncreaseSp,0x3411063D,0x010524F0,0x0045A417,0x00425E1C,,,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcRoomSkillUsing,0x34870655,0x010528FC,0x0046FC13,0x0046FC52,RaceAgent,RaceAgent,sub_D5E8AD | 16-bit | sub_4AC417,sub_D5E8B8 | 16-bit | sub_4AC4C3
+PcRoomTransparent,0x3BF906E2,0x010525F3,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcSendMsgtoPeer,0x2D5B05D3,0x0104F416,0x00426A03,0x00427A56,GameServer | RaceAgent,GameServer | RaceAgent,,sub_D5E8B8 | sub_40C0A7
+PcSendPing,0x143C03CB,0x0104FBE4,0x004111D6,0x0045680D,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcSetBingoCardList,0x3FB706E4,0x0104D347,0x0044AA46,0x004385AC,GameServer,GameServer,sub_D5E8AD | sub_47C444,sub_D5E8B8 | sub_44391A
+PcSetCharacterName,0x406B06ED,0x0104FC2E,0x004111D6,0x0045680D,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcSetJoinRace,0x21D604EA,0x010523A3,0x004163A3,0x00434E79,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PcShutdownClose,0x2F280605,0x0104D1B0,0x004C054A,0x004694B8,,,,
+PcShutdownEvent,0x2F410611,0x0104E299,0x0043F299,0x0043F2EC,,,sub_D5E8AD | sub_43F344 | 8-bit,sub_D5E8B8 | sub_43F3ED
+PcSpeedCheckBaseTick,0x4DEF0788,0x0104A2BB,0x004C054A,0x004694B8,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,,
+PcStartContestRace,0x42BB071C,0x010498E7,0x0040E35E,0x0040E41A,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | sub_47C444 | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | sub_44391A | 32-bit | 32-bit
+PcStopUserStalk,0x2EBF05F7,0x0104D778,0x004C054A,0x004694B8,GameServer,GameServer,,
+PcTermParty,0x18E1045B,0x0104B688,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PcTermPartyRoom,0x2E2D05F8,0x0104BA94,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcThrowDice,0x1903043C,0x0104B0C0,0x00422671,0x004226D9,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_46FFD8,sub_D5E8B8 | 32-bit | 32-bit | sub_40E981
+PcTimeSync_GS,0x223204D8,0x0104EDBA,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcTrade,0x0A3E02A3,0x0104C6DD,0x0042D93D,0x0042D999,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7
+PcTradeClose,0x1D040499,0x0104C771,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcTradeConfirmState,0x48800772,0x0104C84F,0x00419B81,0x0042E269,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 8-bit
+PcTradeInventoryChange,0x627308B7,0x0104C7BB,0x0042DE1D,0x0042DECD,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PcTradeMoney,0x1D3704AB,0x0104C805,0x00469CDE,0x00422C2D,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PcTradeOpen,0x188E0435,0x0104C727,0x00461CE7,0x0042DAC7,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7 | 32-bit
+PcTransferMassiveData,0x5A7B084A,0x0104F3CC,0x0044EEA8,0x0044EEE0,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,,sub_D5E8B8 | sub_40C0A7
+PcUdpRelayAck,0x21CB04E8,0x0104F8B6,0x004C054A,0x004694B8,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,,
+PcUnsetSkill,0x1E0E04C1,0x0104C649,0x00438234,0x00439FA6,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit,sub_D5E8B8 | 16-bit
+PcUpdateBonusEvent,0x41BF071F,0x0104D90F,0x0043AB04,0x0043AC04,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | sub_40C0A7 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit
+PcUpdateBonusPoint,0x41E60727,0x0104E783,0x0043088B,0x00430916,,,sub_D5E8AD | 8-bit | 8-bit | sub_40FA8A | 16-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit | sub_40FABD
+PcUpdateCacheData,0x39260664,0x0104EA1D,0x00442D57,0x00442DBB,ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PcUpdateCarExp,0x27550559,0x0104CF3B,0x0043572E,0x0043580B,GameServer,GameServer,sub_D5E8AD | 16-bit | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit | 32-bit | 32-bit | 32-bit
+PcUpdateCarExtState,0x4809075E,0x0104E40B,0x0042F4ED,0x0042F533,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PcUpdateCarSkill,0x3348062B,0x0104C48D,0x0042BF4A,0x0042BFA5,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_42C00B | 8-bit | 8-bit,sub_D5E8B8 | sub_42C123
+PcUpdateDealClient,0x404106EB,0x01049A7E,0x0043AE56,0x0043AE7F,GameServer,GameServer,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcUpdateDealItem,0x330F061B,0x01049AA3,0x0043AE56,0x0043AE7F,GameServer,GameServer,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcUpdateDisplayCar,0x418E0702,0x0104A149,0x0044AA46,0x004385AC,GameServer,GameServer,sub_D5E8AD | sub_47C444,sub_D5E8B8 | sub_44391A
+PcUpdateEndurance,0x3AB306AB,0x0104D063,0x004364D6,0x0043650E,GameServer,GameServer,sub_D5E8AD | sub_42C80E,sub_D5E8B8 | sub_42C8A5
+PcUpdateExp,0x18D40443,0x0104CF16,0x0043572E,0x0043580B,GameServer,GameServer,sub_D5E8AD | 16-bit | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit | 32-bit | 32-bit | 32-bit
+PcUpdateExpiredCar,0x41BA06FD,0x0104CEA7,0x00435402,0x0043545D,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40FA8A | 32-bit,sub_D5E8B8 | 8-bit | sub_40FABD | 32-bit
+PcUpdateFacebookPublishList,0x91950AA3,0x0104FE0F,0x00457608,0x00457631,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_45765A,sub_D5E8B8 | sub_4576F8
+PcUpdateGameEvent,0x39B90692,0x0104E1BB,0x0042EFFF,0x0042F058,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_430D39,sub_D5E8B8 | 32-bit | 32-bit | sub_430DD7
+PcUpdateGameRoomList,0x4FD207C9,0x01051B41,0x00471D13,0x00471D63,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_471DB8,sub_D5E8B8 | 32-bit | sub_471EFB
+PcUpdateGift,0x1D5204A0,0x0104AB8C,0x00418206,0x00418304,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcUpdateGuild,0x227F050B,0x0104A477,0x00456541,0x00435976,GameServer | MessengerAgent,GameServer | MessengerAgent,,sub_D5E8B8 | sub_40BD9D
+PcUpdateGuildExp,0x33CF0638,0x0105031E,0x0045BD5B,0x0040E6B8,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 16-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 16-bit | 32-bit | 32-bit | 32-bit
+PcUpdateGuildFuelInfo,0x585D0823,0x010503B2,0x0045BFE3,0x0045C076,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 8-bit | sub_4833DA,sub_D5E8B8 | 32-bit | 8-bit | sub_483467
+PcUpdateGuildFuelUsing,0x613E089D,0x0104C5DA,0x0042D4E3,0x0042D527,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_42BAAB | 32-bit,sub_D5E8B8 | sub_42BB6E | 32-bit
+PcUpdateGuildMemeberInfo,0x73250954,0x01050343,0x0045BE57,0x0045BE7E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_482D01,sub_D5E8B8 | sub_482E05
+PcUpdateGuildMessage,0x50A607D0,0x0104A49C,0x00426A03,0x00427A56,GameServer | MessengerAgent,GameServer | MessengerAgent,,sub_D5E8B8 | sub_40C0A7
+PcUpdateGuildSkill,0x4180070A,0x0104C4B2,0x0042C559,0x0042C5C6,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_42C00B | 8-bit | 8-bit | sub_42BAAB,sub_D5E8B8 | sub_42C123 | sub_42BB6E
+PcUpdateGuildSkillUsing,0x6AA50910,0x0104C5B5,0x004D8039,0x0042D40F,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | sub_42CFE5 | 32-bit,sub_D5E8B8 | 32-bit | sub_42D073 | 32-bit
+PcUpdateInventory,0x3B6206E4,0x0104CF85,0x00456541,0x00435976,GameServer,GameServer,,sub_D5E8B8 | sub_40BD9D
+PcUpdateLuckyRainEvent,0x61B408AA,0x0104D934,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcUpdateMail,0x1D500499,0x0104AA64,0x00418206,0x00418304,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcUpdateMoney,0x229B051E,0x0104CF60,0x00439080,0x00455EC8,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PcUpdateNpc,0x18D20437,0x0104A32A,0x00414156,0x004141B7,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_412648,sub_D5E8B8 | 32-bit | sub_4126B0
+PcUpdateOnePlusOneEvent,0x69FC0900,0x0104D959,0x0043AE56,0x0043AE7F,GameServer,GameServer,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PcUpdateOverralRaceResult,0x7E6D09EB,0x0104D87B,0x0043A7C0,0x0043A814,GameServer,GameServer,sub_D5E8AD | sub_4B46CA,sub_D5E8B8 | sub_4B4716
+PcUpdatePartyInfo,0x3ADD06B2,0x0104B741,0x00424FAE,0x00425005,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_423786 | 8-bit,sub_D5E8B8 | 32-bit | sub_423828 | 8-bit
+PcUpdatePartyMember,0x495D077E,0x0104B71C,0x00424E6B,0x00424EAA,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_423562,sub_D5E8B8 | 32-bit | sub_42365E
+PcUpdatePartyRoomMemeber,0x74F90980,0x0104B9B6,0x00426AAE,0x00426B05,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | sub_4238E8,sub_D5E8B8 | 32-bit | 8-bit | sub_423937
+PcUpdatePeer,0x1D6604A2,0x0104A193,0x004136B3,0x00413709,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | bytes,sub_D5E8B8 | 32-bit | bytes
+PcUpdateQuestList,0x3B2806C4,0x0104BFC8,0x0042A240,0x0042A290,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_47C444,sub_D5E8B8 | 8-bit | sub_44391A
+PcUpdateRUNBonusEvent,0x56810814,0x0104E4E9,0x0042F94B,0x0042F9BF,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6 | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | sub_40C0A7 | 32-bit | 32-bit
+PcUpdateRaceGuilidName,0x601E0870,0x01051EB9,0x0047395F,0x00417782,RaceAgent,RaceAgent,,sub_D5E8B8 | sub_41708A
+PcUpdateRoadFightEvent,0x60730890,0x0104C13A,0x00428778,0x0042879F,GameServer,GameServer,sub_D5E8AD | sub_4A2C40,sub_D5E8B8 | sub_4A2C74
+PcUpdateSkill,0x229B0515,0x0104C468,0x0042BA59,0x0042BA82,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_42BAAB,sub_D5E8B8 | sub_42BB6E
+PcUpdateSkillExecuting,0x623108C1,0x0104C56B,0x0042CE82,0x0042CEA9,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_4ACCB9,sub_D5E8B8 | sub_4ACDDD
+PcUpdateSkillPoint,0x41DB071F,0x0104C443,0x0042B9A5,0x0043A02B,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 16-bit,sub_D5E8B8 | 8-bit | 16-bit
+PcUpdateSkillUsing,0x41F7071B,0x0104C590,0x0042CF58,0x0042CF9C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_42CFE5 | 32-bit,sub_D5E8B8 | sub_42D073 | 32-bit
+PcUpdateTimeChange,0x40FE06EB,0x0104E75E,0x00430829,0x00430857,,,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PcUseItemMic,0x1D060488,0x0104D9C8,0x0043B0CC,0x0043B142,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 8-bit | 32-bit
+PcUseTeamSp,0x1878042A,0x01052481,0x00475F1F,0x00475F7D,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit
+PcUseZoneTournamentItem,0x6CB00938,0x0104E91A,0x00441C34,0x00441CA8,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | 32-bit | sub_40BCF6 | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | sub_40C0A7 | 32-bit | 32-bit
+PcUserEnterMsgSession,0x5995085B,0x01050B11,0x00461CE7,0x0042DAC7,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7 | 32-bit
+PcUserInPcBang,0x26CF0534,0x0104E14C,0x0042EEA2,0x0042EEE8,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PcUserLeaveMsgSession,0x58C6084A,0x01050B36,0x00424030,0x004677C2,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcUserMsg,0x10E20379,0x0104E102,0x00427189,0x0043EAEE,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | sub_40C0A7
+PcUserStalkeeStart,0x42690729,0x0104D79D,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcUserStalkeeStop,0x3B5A06C1,0x0104D7C2,0x004C054A,0x004694B8,GameServer,GameServer,,
+PcUserSubInfo,0x228C0508,0x0104DFDA,0x0043E4AA,0x0043E501,GameServer,GameServer,sub_D5E8AD | 32-bit | 16-bit | sub_4B486F,sub_D5E8B8 | 32-bit | 16-bit | sub_4B490E
+PcWaitCount,0x18B60451,0x0104E1E0,0x0042F0BB,0x0042F119,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PcZoneMaster,0x1DB604BB,0x0104E886,0x004417B5,0x0044180E,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | 8-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 32-bit | sub_40C0A7
+PcZoneMasterList,0x34670657,0x01052CD4,0x0047AA10,0x0047AA39,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_47AA62,sub_D5E8B8 | sub_47AB14
+PcZoneTournamentAdminCreate,0x95720AB9,0x01052B18,0x00478F9C,0x00479020,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40FA8A,sub_D5E8B8 | 32-bit | 32-bit | sub_40FABD
+PcZoneTournamentAdminDelete,0x955F0AB8,0x01052AF3,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcZoneTournamentAdminStartNow,0xACBF0BA7,0x01052B3D,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PcZoneTournamentApplyReturn,0x97000B02,0x01052C40,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PcZoneTournamentClose,0x5B7F0872,0x0104E7A8,0x00440EE1,0x00440F08,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | sub_4BAF7C,sub_D5E8B8 | sub_4BAFE0
+PcZoneTournamentEntry,0x5BB2088E,0x01052C1B,0x00479B8B,0x00479C20,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | sub_4792EA,sub_D5E8B8 | 8-bit | 32-bit | sub_47931F
+PcZoneTournamentInitialPos,0x8BCC0A78,0x0104E817,0x004412F1,0x00441341,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | sub_4BAF7C | 16-bit | sub_412A52,sub_D5E8B8 | sub_4BAFE0 | 16-bit | sub_412A9E
+PcZoneTournamentPlay,0x532B0812,0x0104E7F2,0x004411BE,0x00441205,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | sub_4BAF7C | sub_4BB05E,sub_D5E8B8 | sub_4BAFE0 | sub_4BB08E
+PcZoneTournamentPrepare,0x6DE1094B,0x0104E7CD,0x00441003,0x00441062,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | sub_4BAF7C | 32-bit | sub_4BB05E,sub_D5E8B8 | sub_4BAFE0 | 32-bit | sub_4BB08E
+PcZoneTournamentResult,0x64C008FB,0x0104E8AB,0x004418EA,0x00441973,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 8-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | 8-bit | 32-bit | sub_40C0A7
+PcZoneTournamentRoundResult,0x97510B03,0x0104E861,0x00441503,0x004415D8,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | sub_4BAF7C | 8-bit | sub_4BB05E | 32-bit | 32-bit | sub_40FA8A | sub_40BCF6,sub_D5E8B8 | sub_4BAFE0 | 8-bit | sub_4BB08E | 32-bit | 32-bit | sub_40FABD | sub_40C0A7
+PcZoneTournamentTimeLeft,0x77010996,0x0104E83C,0x004413DD,0x0044141C,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | sub_4BAF7C | 32-bit,sub_D5E8B8 | sub_4BAFE0 | 32-bit
+PeerUdpCarParam,0x2D3205BC,0x0104F847,0x00456541,0x00435976,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,,sub_D5E8B8 | sub_40BD9D
+PqAcceptApplyGuild,0x4137070C,0x01050240,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqAcceptGift,0x1CF6049B,0x0104ABB1,0x00419650,0x00419705,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | bytes,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | bytes
+PqAcceptGiftCar,0x2CC405B1,0x0104ABFB,0x004198C7,0x0041999B,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | sub_40BCF6 | 32-bit | 8-bit | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | sub_40C0A7 | 32-bit | 8-bit | 32-bit | 16-bit
+PqAcquireCar,0x1D9C04A1,0x0104CC57,0x00434022,0x0043412A,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_42F890 | 16-bit | 32-bit | 8-bit | 32-bit | 32-bit | 16-bit | sub_40FA8A,sub_D5E8B8 | 32-bit | sub_42F8E7 | sub_40FABD
+PqAcquireCarSkill,0x3A8B06A0,0x0104C184,0x0042ABBC,0x0042AC51,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 16-bit,sub_D5E8B8 | 16-bit | 16-bit
+PqAcquireGuildSkill,0x49AD077F,0x0104C1F3,0x0042AE92,0x0042AEF0,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 16-bit | 16-bit,sub_D5E8B8 | 32-bit | 16-bit | 16-bit
+PqAcquireUserSkill,0x42AF0729,0x0104C15F,0x0042ABBC,0x0042AC51,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 16-bit,sub_D5E8B8 | 16-bit | 16-bit
+PqAddFacebookPublishList,0x70D10957,0x0104FDA0,0x00410E63,0x00461C19,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqAddFriend,0x17F00422,0x01050852,0x00426A03,0x00427A56,MessengerAgent,MessengerAgent,,sub_D5E8B8 | sub_40C0A7
+PqAddPartyMatchingWaitingList,0xA7EE0B74,0x0105134E,0x004693DE,0x00469405,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_4674A3,sub_D5E8B8 | sub_46741B
+PqAddPartyMember,0x32F90632,0x0105124B,0x00468C94,0x00468CD3,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_4674A3,sub_D5E8B8 | 32-bit | sub_46741B
+PqAddShortcut,0x222E0526,0x0104DACB,0x0043B5C1,0x0043B61F,GameServer,GameServer,sub_D5E8AD | 16-bit | 8-bit | 32-bit,sub_D5E8B8 | 16-bit | 8-bit | 32-bit
+PqAdmitAddFriend,0x327E0611,0x0105090B,0x004111D6,0x0045680D,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqAffectedSkill,0x2D4705D2,0x0104C521,0x00475127,0x0047515F,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_40BCF6,sub_D5E8B8 | sub_40C0A7
+PqAntiAddictTime,0x33230625,0x0104DA81,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqApplyForGuild,0x2E4705E3,0x010501F6,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqAskRefundFee,0x27910554,0x010544B0,0x00439080,0x00455EC8,,,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqBindItem,0x144703CD,0x0104DCF6,0x0043C354,0x0043C425,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_430B18 | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | sub_430BC1 | 32-bit | 32-bit | 8-bit
+PqBlockFriend,0x22470504,0x01050955,0x0045464E,0x004546AC,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit
+PqBonusCapsule,0x28AE0595,0x0104DF21,0x0043DFB2,0x0043E028,,,sub_D5E8AD | 8-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 8-bit | 32-bit
+PqBuyAuctionEntry,0x3B7D06D6,0x0104FA28,0x00455907,0x004559EF,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7 | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | 8-bit
+PqBuyCar,0x0D4D0307,0x0104CC0D,0x00433D2A,0x00433E16,GameServer,GameServer,sub_D5E8AD | 16-bit | 32-bit | 32-bit | sub_40BCF6 | 8-bit | 32-bit | 32-bit | 16-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit | 32-bit | sub_40C0A7
+PqBuyCashCancel,0x2CEC05B6,0x0104CAE5,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqBuyPersonalShopItem,0x5B00085E,0x0104BD2E,0x00428149,0x00428207,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit
+PqBuyStock,0x151F03F5,0x0104CA76,0x0043353F,0x00433620,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6 | 32-bit | 32-bit | bytes,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7 | 32-bit | 32-bit | bytes
+PqCTZDestPass,0x204404D9,0x0104EF2C,0x00449763,0x004497A9,GameServer,GameServer,sub_45A417 | 32-bit | 32-bit,32-bit | 32-bit
+PqCTZNotifyPosition,0x47910780,0x0104EF76,0x004499B5,0x004499DC,GameServer,GameServer,sub_D5E8AD | sub_41CCF9,sub_D5E8B8 | sub_F4809B
+PqCanMakeBeginnerMatching,0x79E709A6,0x0104B232,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqCancelAuctionEntry,0x502D07EC,0x0104FABC,0x00424030,0x004677C2,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqCancleFindBeginnerMatching,0x9A070ADD,0x0104B35A,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqCarExpItem,0x1CCC0493,0x0104DDAF,0x0043CA98,0x0043CB69,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_42F890 | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | sub_42F8E7 | 32-bit | 32-bit | 8-bit
+PqCarUpgrade,0x1D40049F,0x0104D0F7,0x004375F8,0x00437656,GameServer,GameServer,sub_D5E8AD | 32-bit | 16-bit | 8-bit,sub_D5E8B8 | 32-bit | 16-bit | 8-bit
+PqCarUpgradeChange,0x409506E5,0x0104D18B,0x004C054A,0x004694B8,,,,
+PqChangeCellStatus,0x406A070B,0x010512BA,0x00419B81,0x0042E269,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 8-bit
+PqChangeCharacterAddInfo,0x71300929,0x0104D2FD,0x00438307,0x00438360,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PqChangeItemBonding,0x47BB0757,0x0104CECC,0x0043556F,0x004355BF,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_42C80E,sub_D5E8B8 | 32-bit | sub_42C8A5
+PqChangePartyBoss,0x3A2A06AE,0x0104B619,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqChangePartyLobbyState,0x6A580910,0x0104BBBC,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqChangePartyRoomSlot,0x590E0856,0x0104BA6F,0x00428065,0x0047362D,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqChangeQuestFavorate,0x590D0851,0x0104BFED,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqChangeStage,0x221A04FB,0x0104E714,0x004305EC,0x00430645,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PqChangeStoragePwd,0x417F0707,0x0104DC62,0x0043BFC0,0x0043C010,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | sub_40C0A7
+PqChargeFuel,0x1D170497,0x0104CFCF,0x00439080,0x00435A42,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqChargeGuildFuel,0x39D0068C,0x0104A7CA,0x00415EBC,0x00415F32,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit | 32-bit | 32-bit
+PqChatMsg,0x10860368,0x0104FB9A,0x004565E6,0x00456632,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqChatMsgGlobal,0x2CCC05B9,0x01050B80,0x0044A04C,0x0044A098,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqChatMsgSession,0x3393064C,0x01050AA2,0x004111D6,0x0045680D,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqCheatClearBeginnerMatching,0x9A460AE2,0x0104B27C,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqCheatCode,0x18480421,0x0104EDDF,0x00446DF3,0x00446F0F,AuctionAgent | GameServer | MessengerAgent | RaceAgent,AuctionAgent | GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | 16-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_40BCF6 | 8-bit | sub_420FA8 | sub_40BCF6,sub_D5E8B8 | 16-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_40C0A7 | 8-bit | 8-bit | sub_40C0A7
+PqCheckCoupon,0x220C0513,0x01049A34,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqCheckExistCharacter,0x58110839,0x0104EBD9,0x00426A03,0x00427A56,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,sub_D5E8B8 | sub_40C0A7
+PqCheckProcess,0x2799057E,0x0104A93C,0x0047395F,0x00417782,GameServer,GameServer,,sub_D5E8B8 | sub_41708A
+PqCheckTime,0x186B042E,0x0104E533,0x0042FAC4,0x0042FB2A,GameServer,GameServer,32-bit | 32-bit | 32-bit | sub_416FDE,32-bit | 32-bit | 32-bit | sub_41708A
+PqCheckTitle,0x1D2104A1,0x0104A961,0x0047395F,0x00417782,,,,sub_D5E8B8 | sub_41708A
+PqCheckUdp,0x143903C8,0x0104F925,0x004C054A,0x004694B8,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,,
+PqChkDealPwdforSetting,0x5FA2089D,0x01049F1E,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqClientInfo,0x1D9104AC,0x0104D503,0x00439080,0x00455EC8,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqCloseMsgSession,0x3B0D06C2,0x01050A0E,0x0045A417,0x00425E1C,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqConfirmUseItemMic,0x49AC0764,0x0104D97E,0x00475F1F,0x00475F7D,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit
+PqContestRaceMemberUpdate,0x7ECB09D7,0x01049853,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqConversionItem,0x36080676,0x0104DE68,0x0043DC2C,0x0043DC8E,GameServer,GameServer,sub_D5E8AD | 32-bit | bytes | bytes,sub_D5E8B8 | 32-bit | bytes | bytes
+PqCookItem,0x14A203DC,0x0104DCAC,0x0043C13C,0x0043C19A,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_430B18 | bytes,sub_D5E8B8 | 32-bit | sub_430BC1 | bytes
+PqCrashEvent,0x1D8804B4,0x01051123,0x00467223,0x004672FD,,,sub_D5E8AD | 16-bit | 16-bit | 16-bit | 16-bit | 16-bit | 16-bit | bytes | bytes,sub_D5E8B8 | 16-bit | 16-bit | 16-bit | 16-bit | 16-bit | 16-bit | bytes | bytes
+PqDealBuyItem,0x21A304F6,0x01049B81,0x00455398,0x0045540E,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 8-bit
+PqDealPickItem,0x26B9054D,0x01049CA9,0x00410BE5,0x00410C5B,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 8-bit
+PqDealPwdCpQuery,0x3281062B,0x01049F68,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqDealPwdCpVerifyAuthcode,0x7B3709B7,0x01049FD7,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqDealPwdEmailVerifyAuthcode,0x9ABB0AEC,0x0104A046,0x0042D93D,0x0042D999,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqDealPwdRelease,0x32D10623,0x01049DF6,0x004112BC,0x00411357,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqDealPwdUnLock,0x2C8705AE,0x01049E65,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqDealPwdVerify,0x2CFA05D7,0x01049D18,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqDealPwdVerifytoChange,0x69F60900,0x01049D87,0x00410E63,0x00461C19,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqDealSellItem,0x26F00556,0x01049BCB,0x004106C1,0x00410751,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 8-bit | bytes,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 8-bit | bytes
+PqDegradeSkill,0x2798056C,0x0104C365,0x0042B5AB,0x0042B63B,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit | 16-bit | 8-bit | 16-bit,sub_D5E8B8 | bytes | 32-bit | 16-bit | 8-bit | 16-bit
+PqDelCharacter,0x26D30563,0x0104EC6D,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqDelFacebookPublishList,0x71C80963,0x0104FDC5,0x00454A72,0x0047349F,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqDelFriend,0x184B042E,0x010508C1,0x00424030,0x004677C2,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqDelShortcut,0x22A10532,0x0104DB15,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqDeleteBingoCard,0x39B0067D,0x0104D400,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqDeleteWaitingList,0x49430783,0x01051304,0x004C054A,0x004694B8,MessengerAgent,MessengerAgent,,
+PqDestroyPartyRoom,0x443C0758,0x0104B844,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqDrawStorageItem,0x3B6A06B3,0x0104CD35,0x00434BFC,0x00434CC6,GameServer,GameServer,sub_D5E8AD | sub_42C80E | 32-bit | 8-bit | 32-bit | sub_40F358 | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | sub_42C8A5 | 32-bit | 8-bit | 32-bit | sub_40F3ED | 32-bit | 8-bit | 32-bit
+PqDropInventoryItem,0x4B4F07B3,0x0104CDC9,0x0043502A,0x0043509E,GameServer,GameServer,sub_D5E8AD | sub_42C80E | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | sub_42C8A5 | 32-bit | 8-bit | 32-bit
+PqEnchantItem,0x22900511,0x0104D244,0x00437D13,0x00437D7B,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | sub_46FFD8,sub_D5E8B8 | 32-bit | 8-bit | sub_40E981
+PqEnchantItem2,0x27D30543,0x0104D28E,0x00437F31,0x00437FCF,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_486D0D | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_486F4A | 32-bit | 32-bit
+PqEnchantRecover,0x34440658,0x0104E49F,0x0042F796,0x0042F7C4,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqEnterChannel,0x281A0578,0x0104FC53,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqEnterField,0x1DA704A3,0x0104A1DD,0x00413806,0x00413891,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_412A52 | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | sub_412A9E | 32-bit | 32-bit | 32-bit
+PqEnterRace,0x1911043A,0x01051A88,0x00470EE8,0x00470FE8,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 8-bit | sub_40BCF6 | 16-bit | 16-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 8-bit | sub_40C0A7
+PqEnterVirtualField,0x4ACA078A,0x0104A296,0x0045A417,0x00425E1C,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqExpandGuildMember,0x4964076E,0x0104A6A2,0x00428BCD,0x00428BFD,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes,sub_D5E8B8 | bytes
+PqFee,0x055501D1,0x0104D8C5,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqFillBingoCell,0x2CE405B7,0x0104D494,0x00438CBE,0x00438D5B,GameServer,GameServer,sub_D5E8AD | 32-bit | bytes | 8-bit | sub_42C80E | 32-bit,sub_D5E8B8 | 32-bit | bytes | 8-bit | sub_42C8A5 | 32-bit
+PqFindBeginnerMatching,0x60740897,0x0104B335,0x00426A03,0x00427A56,GameServer | MessengerAgent,GameServer | MessengerAgent,,sub_D5E8B8 | sub_40C0A7
+PqFirstPacket,0x230E0521,0x0104E9AE,0x00442109,0x00442507,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit | 8-bit | sub_40BCF6 | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_4422F0 | 8-bit | sub_4CE786,sub_D5E8B8 | 32-bit | 8-bit | sub_40C0A7 | 8-bit | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_4426EF | 8-bit | 8-bit | sub_4CE7D2
+PqFriendAddOn,0x221204DF,0x0104E57D,0x0042FCC0,0x0042FCDE,GameServer,GameServer,,sub_40C0A7
+PqGameRoomChangeSlot,0x4F6407C0,0x01051E25,0x00428065,0x0047362D,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqGameRoomKick,0x2757055A,0x01051E00,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGameRoomLeave,0x2D1B05C5,0x01051C69,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGameRoomMemberLoadingDone,0x90930A74,0x01051F72,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGameRoomQueryMembers,0x61B608B9,0x01051EDE,0x00424030,0x004677C2,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqGameRoomReady,0x2D2905CD,0x01051D47,0x0042ACF5,0x00413D46,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqGameRoomUpdateLobbyPlayers,0x9CCB0B13,0x0104FE59,0x00458883,0x00458899,RaceAgent,RaceAgent,,
+PqGetAttachItem,0x2D2705C5,0x0104AAD3,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetAuctionEntry,0x3AA706C6,0x0104F9B9,0x00455398,0x0045540E,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 8-bit
+PqGetAuctionList,0x33EE0650,0x0104F96F,0x00454C9D,0x00454D0A,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | sub_436546 | 16-bit,sub_D5E8B8 | 32-bit | sub_4365DB
+PqGetBingoCardCellInfo,0x5E700856,0x0104D44A,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetCarInfo,0x1C8C0483,0x0104EAD6,0x0045464E,0x004546AC,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit
+PqGetCarInfoList,0x325D061F,0x0104E0B8,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqGetCarList,0x1CA80493,0x0104D019,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqGetCashBalance,0x32310606,0x0104CA2C,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqGetCidToGuildInfo,0x46810735,0x0104ED70,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetDealItem,0x216B04E6,0x01049B37,0x00410134,0x00410175,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_46FFD8,sub_D5E8B8 | 32-bit | sub_40E981
+PqGetDealQuest,0x26FD0569,0x01049C15,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetEventSchedule,0x41760710,0x0104E24F,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqGetGameRoomList,0x395A0694,0x01051AF7,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetGuildFuelInfo,0x40B006EE,0x0105038D,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetGuildFuelList,0x40CC06FE,0x0104A780,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqGetGuildGP,0x1D04046D,0x01050084,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetGuildInfo,0x277B0562,0x0104A6EC,0x00438234,0x00439FA6,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit,sub_D5E8B8 | 16-bit
+PqGetGuildLogo,0x278C0567,0x010500CE,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetGuildName,0x276C0557,0x0105003A,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetInventory,0x288905AF,0x0104EB8F,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGetPartyList,0x2820058D,0x0104B7B0,0x00428065,0x0047362D,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqGetPartyMatchingWaitingList,0xAA3A0B8B,0x01051398,0x00424030,0x004677C2,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqGetPromoteGuildList,0x5A290858,0x010501AC,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqGetServerList,0x2E2305F4,0x0104E964,0x004C054A,0x004694B8,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,
+PqGetShortcut,0x230A053D,0x0104DAF0,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqGiftCancel,0x1CFC0491,0x0104CBC3,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqGiftCar,0x108A0361,0x0104CCA1,0x00434518,0x004345A7,GameServer,GameServer,sub_D5E8AD | 16-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 16-bit | 32-bit | sub_40C0A7
+PqGiftStock,0x1910044F,0x0104CB2F,0x00410E63,0x00461C19,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqGoCarSync,0x181C042A,0x0104F079,0x00474412,0x00474456,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | sub_46FFD8 | 32-bit,sub_D5E8B8 | sub_40E981 | 32-bit
+PqHackSuspect,0x227C051F,0x0104D8A0,0x0043A8D9,0x0043A942,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | sub_420FA8,sub_D5E8B8 | 32-bit | 8-bit
+PqHelpBeginnerSurbey,0x50A807EE,0x0104B947,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqHitPlayAloneBoss,0x41120702,0x0104E352,0x00426A03,0x00427A56,,,,sub_D5E8B8 | sub_40C0A7
+PqImproveGuildFuel,0x43650724,0x0104A85E,0x0041614E,0x0042D6AC,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | bytes | 32-bit,sub_D5E8B8 | 32-bit | bytes | 32-bit
+PqImproveSkill,0x297405A2,0x0104C23D,0x0042B001,0x0042B05F,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 16-bit | 16-bit,sub_D5E8B8 | 16-bit | 16-bit | 16-bit
+PqInviteGuildPartyRaynet,0x767009A8,0x010503D7,0x0045C1AF,0x0045C257,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6 | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7 | 32-bit | sub_40C0A7
+PqInviteParty,0x238E0540,0x0104B4CC,0x00426A03,0x00427A56,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PqInvitePartyConfirm,0x5307080E,0x0104B53B,0x004110A1,0x004110FA,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 8-bit | sub_40C0A7
+PqInvitePartyRaynet,0x4B4B07B3,0x0105149B,0x0045A417,0x00425E1C,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqInvitePartyRoom,0x3C6E06DD,0x010513E2,0x0046972D,0x004697CA,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 8-bit | 32-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | sub_40C0A7 | 32-bit
+PqInviteToMsgSession,0x524207FE,0x01050A58,0x004111D6,0x0045680D,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqInvitingGuild,0x2F5D05FE,0x0104A555,0x0045A9B5,0x0045AA0E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PqJoinContestRace,0x3B4906AC,0x0104979A,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqJoinParty,0x192A0461,0x0104B8B3,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqJoinPartyRoom,0x2E8E05FE,0x0104BA00,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqJoinPartyRoom2,0x34BE0630,0x01051201,0x00468C94,0x00468CD3,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_4674A3,sub_D5E8B8 | 32-bit | sub_46741B
+PqJoinRace,0x14A403CC,0x01051BB0,0x0043ED14,0x0043ED85,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | sub_40C0A7
+PqKeepAlive,0x18890437,0x0104F78E,0x004C054A,0x004694B8,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,,
+PqKickParty,0x18C70453,0x0104B5CF,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqLeaveChannel,0x277E0567,0x0104FC9D,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqLeaveContestRace,0x41D80709,0x010497E4,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqLeaveField,0x1D2D0492,0x0104A271,0x0042ACF5,0x00413D46,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqLeaveParty,0x1D8B04BE,0x0104B585,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqLeavePartyRoom,0x3463065B,0x0104BA4A,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqLeaveRace,0x18A80429,0x01051AD2,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PqLoginAgent,0x1D8504A9,0x0104FB06,0x00455FB0,0x00456030,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | sub_416936,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | sub_41696A
+PqLotteryItem,0x242D0543,0x0104DD1B,0x0043C699,0x0043C6F5,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_430B18 | 8-bit,sub_D5E8B8 | 32-bit | sub_430BC1 | 8-bit
+PqMakeGuild,0x18900434,0x0104A50B,0x0043BD61,0x00414B9A,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | sub_40C0A7
+PqMakeParty,0x18AD044F,0x0104B45D,0x00428065,0x0047362D,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqMakePartyRoom,0x2DC905EC,0x0104B7FA,0x00425CD8,0x00425D49,GameServer,GameServer,sub_D5E8AD | 8-bit | 16-bit | 16-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 16-bit | 16-bit | sub_40C0A7
+PqMakePartyRoom2,0x33E7061E,0x010511B7,0x004682AF,0x004682E7,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_467607,sub_D5E8B8 | sub_467517
+PqMakeRace,0x143903BA,0x01051B66,0x004727E4,0x00472914,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | 8-bit | sub_40BCF6 | 8-bit | 8-bit | 16-bit | 16-bit | 8-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 8-bit | sub_40C0A7
+PqMatchJoin,0x18D2043E,0x010504DA,0x0045E993,0x0045EA1F,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_45EAC1 | 8-bit | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | sub_45EB68
+PqMatchRank,0x18CF043A,0x010506BB,0x0045C88B,0x0045C8D1,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqMatchRankerList,0x3A8806AD,0x01050705,0x0045CA3B,0x0045CA99,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqMatchWaitingBeginnerCount,0x92CA0AB4,0x0104B2EB,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqMotorShowGetEntryInfo,0x6D320931,0x01050CF2,0x00462863,0x00462891,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqMotorShowGetEntryList,0x6D4E0941,0x01050CA8,0x004624D3,0x004625A7,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_40BCF6 | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_40C0A7 | 32-bit | 8-bit
+PqMotorShowGetSchedule,0x63C608C0,0x01050C5E,0x00462257,0x00462285,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqMotorShowGetScheduleList,0x8A8B0A5C,0x01050C14,0x0046208C,0x004620A2,AuctionAgent,AuctionAgent,,
+PqMotorShowQueryCharacter,0x81DC0A16,0x01050D86,0x004630CF,0x0046312D,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqMotorShowQueryExt,0x4BE207BA,0x01050D3C,0x00462D86,0x00462DDD,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit | 32-bit | sub_49F73B,sub_D5E8B8 | 32-bit | 32-bit | sub_49F820
+PqMotorShowQueryRecommend,0x82820A23,0x01050E89,0x00463A10,0x00463A3E,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqMotorShowRecommend,0x5388080D,0x01050E1A,0x0046355C,0x004635D2,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit | 32-bit | 16-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 16-bit | 8-bit
+PqMotorShowRegister,0x4BA607B8,0x01050DD0,0x004632D3,0x004633A0,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6 | 16-bit | 8-bit | 16-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PqMoveAttachItem,0x344D063C,0x0104AB1D,0x0041913B,0x004191C9,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 8-bit | 8-bit
+PqMoveField,0x190C043C,0x0104A227,0x004139CF,0x00413B2F,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_412A52 | 8-bit | 32-bit | 8-bit | 32-bit | 32-bit | sub_413A9B,sub_D5E8B8 | 32-bit | sub_412A9E | 32-bit | 32-bit | sub_413C28
+PqMoveInventory2PersonalShop,0xA0F40B36,0x0104BC9A,0x00427EC5,0x00427F3B,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 8-bit | 32-bit | 32-bit
+PqMoveInventoryItem,0x4B8707B5,0x0104CCEB,0x004347AD,0x004348A7,GameServer,GameServer,sub_D5E8AD | sub_42C80E | 32-bit | 8-bit | 32-bit | sub_40F358 | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | sub_42C8A5 | 32-bit | 8-bit | 32-bit | sub_40F3ED | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit
+PqMovePersonalShop2Inventory,0x9F940B36,0x0104BCE4,0x00428065,0x0047362D,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqMyStateChange,0x2DF305CE,0x01050808,0x00460D43,0x00460D9C,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 8-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 8-bit | sub_40C0A7
+PqNProtectPacket,0x34390648,0x0104B1C3,0x00469CDE,0x00422C2D,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PqNeedCarParam,0x26960544,0x0104F8DB,0x00454A72,0x0047349F,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqNewCharacter,0x27B90578,0x0104EC23,0x00444612,0x004446DE,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | sub_40BCF6 | 8-bit | 16-bit | 8-bit | 32-bit | bytes,sub_D5E8B8 | sub_40C0A7 | bytes
+PqNominateGuildMember,0x5A720849,0x0104A736,0x00439080,0x00455EC8,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqNotifyChange,0x28DD0580,0x0104FFA6,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqNotifyConnect,0x2F320604,0x0104FF5C,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqNotifyLocation,0x35AD0673,0x0104FFF0,0x00411C42,0x0045A301,GameServer | MessengerAgent,GameServer | MessengerAgent,,sub_D5E8B8 | sub_40C0A7
+PqNotifyMatchFee,0x350D0637,0x01054466,0x004D6F7E,0x004D7051,GameServer | RaceAgent,GameServer | RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_4937F6 | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | sub_49388B | 32-bit | 8-bit
+PqNotifyQuit,0x1EB704DD,0x0104FF37,0x004C054A,0x004694B8,MessengerAgent | RaceAgent,MessengerAgent | RaceAgent,,
+PqNotifyUserEquip,0x3CB206DD,0x0105441C,0x004D6DD4,0x004D6DEA,GameServer | RaceAgent,GameServer | RaceAgent,,
+PqObserveRace,0x23390512,0x01051C1F,0x0045A9B5,0x0045AA0E,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PqOnUpdatePartyMember,0x59740849,0x0104B6F7,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqOpenExteriorCell,0x42F80725,0x0104E430,0x0042F585,0x0042F5FF,GameServer,GameServer,sub_D5E8AD | bytes | bytes | 32-bit | 8-bit,sub_D5E8B8 | bytes | bytes | 32-bit | 8-bit
+PqOpenMsgSession,0x3491065E,0x0105099F,0x004613C8,0x0046141D,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_40BCF6 | 32-bit,sub_D5E8B8 | sub_40C0A7 | 32-bit
+PqP2pRestart,0x1C230498,0x0104FD31,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqPartyBossPos,0x290C059A,0x0104B8FD,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqPartyRewardChangeType,0x6C82091E,0x0104BAB9,0x00426DBA,0x00426DE1,GameServer,GameServer,sub_D5E8AD | sub_423B89,sub_D5E8B8 | sub_423BBD
+PqPartyRoomList,0x2F42060A,0x01051148,0x00424030,0x004677C2,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqPickItem,0x149803D7,0x0104B076,0x0042236C,0x004223E1,GameServer,GameServer,32-bit | 8-bit | 32-bit | sub_46FFD8,32-bit | 8-bit | 32-bit | sub_40E981
+PqPlayAlonePickItem,0x48B9075C,0x0104E39C,0x0042236C,0x004223E1,,,32-bit | 8-bit | 32-bit | sub_46FFD8,32-bit | 8-bit | 32-bit | sub_40E981
+PqPlayAloneStart,0x34520654,0x0104E2E3,0x0043FBEA,0x0043FC43,,,sub_D5E8AD | 32-bit | bytes | sub_4B5725,sub_D5E8B8 | 32-bit | bytes | sub_4B57B5
+PqPlayAloneStop,0x2E1805EC,0x0104E32D,0x0042ACF5,0x00413D46,,,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqPlayerSkill,0x236E052D,0x0104FEA3,0x00458911,0x00458957,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 16-bit
+PqPlayerWhirl,0x23820534,0x0104FE7E,0x004588AF,0x004588DD,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqPromoteGuild,0x299E059C,0x01050162,0x0045A9B5,0x0045AA0E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PqPropagate,0x19D40464,0x0104E024,0x0042E90F,0x0042E973,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PqPveDestEvent,0x27FA057E,0x0105185D,0x0046AFCB,0x0046AFF9,RaceAgent,RaceAgent,32-bit,32-bit
+PqPveEatItemBox,0x2D0805BE,0x010519F4,0x0046BA6C,0x0046BA9A,RaceAgent,RaceAgent,32-bit,32-bit
+PqPveHitByNpc,0x222704ED,0x0105160D,0x0046A596,0x0046A63C,RaceAgent,RaceAgent,32-bit | 8-bit | 32-bit | 8-bit | sub_420FA8,32-bit | 8-bit | 32-bit | 8-bit | 8-bit
+PqPveHitByPlayer,0x33850639,0x01051960,0x0046B4A1,0x0046B517,RaceAgent,RaceAgent,32-bit | 8-bit | sub_420FA8,32-bit | 8-bit | 8-bit
+PqPvePlayerOutOfField,0x598B082A,0x01051985,0x0046B59C,0x0046B5FA,RaceAgent,RaceAgent,8-bit | sub_420FA8,8-bit | 8-bit
+PqPveReadyToCheckBug,0x4FBC07A0,0x010517A4,0x0046AD79,0x0046ADA7,RaceAgent,RaceAgent,32-bit,32-bit
+PqPveSetNpcHp,0x227704F1,0x01051657,0x0046A793,0x0046A7D9,RaceAgent,RaceAgent,32-bit | 32-bit,32-bit | 32-bit
+PqQueryPersonalShopInfo,0x6EA00941,0x0104BD78,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqQueryRandomCapsule,0x53100805,0x0104E636,0x00430152,0x00430168,GameServer,GameServer,,
+PqQuestAutoCompletePointAdd,0x96450AB8,0x0104DF6B,0x0043E289,0x0043E303,,,sub_D5E8AD | 32-bit | bytes | bytes | 32-bit,sub_D5E8B8 | 32-bit | bytes | bytes | 32-bit
+PqQuestDead,0x19790441,0x0104C037,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqQuestObjUpdate,0x351E0651,0x0104BFA3,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqQuickJoinPartyRoom,0x520107FB,0x0104B9DB,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqQuickJoinPartyRoom2,0x5A2E082D,0x01051476,0x004693DE,0x00469405,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_4674A3,sub_D5E8B8 | sub_46741B
+PqQuickJoinRace,0x2E2605C9,0x01051BFA,0x00472C4D,0x00472C8C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_46E361,sub_D5E8B8 | 32-bit | sub_46E3B4
+PqQuitGuild,0x19A00459,0x0104A60E,0x0045A9B5,0x0045AA0E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PqRUNCommand,0x1BE30475,0x0104F68B,0x004524FE,0x0045253F,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqRUNJoin,0x0FCF0346,0x0104F460,0x00451771,0x004517C8,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 8-bit | 8-bit,sub_D5E8B8 | sub_4C1F1A | 8-bit | 8-bit
+PqRUNPos,0x0CA502E8,0x0104F588,0x004518E4,0x00451938,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | sub_4C21D8 | 32-bit,sub_D5E8B8 | sub_4C1F1A | sub_4C21FC | 32-bit
+PqRUNQuit,0x10030359,0x0104F563,0x004516ED,0x0045172C,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit,sub_D5E8B8 | sub_4C1F1A | 32-bit
+PqRUNRoundDestPass,0x3F4A06E5,0x0104F641,0x00452320,0x0045238F,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | sub_4C1F1A | 32-bit | 32-bit | 32-bit
+PqRaceCarDriveEvent,0x46CA074E,0x01052868,0x0046F7D4,0x0046F862,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit
+PqRaceCheckPoint,0x327F0624,0x01051FE1,0x00474137,0x00474195,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit
+PqRaceChooseMatchReward,0x690908EF,0x0105212E,0x0042ACF5,0x00413D46,,,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqRaceChooseReward,0x40DB0702,0x010520E4,0x0043EC78,0x0047489D,RaceAgent,RaceAgent,8-bit,8-bit
+PqRaceGoalIn,0x1CB00476,0x01052050,0x00439080,0x00455EC8,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqRaceInvite,0x1D4F04AB,0x0105288D,0x0046F9A8,0x0046F9FB,RaceAgent,RaceAgent,32-bit | 32-bit | 8-bit,32-bit | 32-bit | 8-bit
+PqRaceItemEffected,0x400F06E1,0x010527D4,0x00476E20,0x00477250,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_4853D9,sub_D5E8B8 | 32-bit | sub_485406
+PqRaceMatchAccept,0x38E00679,0x01052334,0x0042ACF5,0x00413D46,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqRaceMatchEnter,0x32DC0627,0x010522A0,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PqRaceMatchLeave,0x32B70616,0x010522EA,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PqRacePlayerThrill,0x41770718,0x0105281E,0x0047756B,0x004775B3,RaceAgent,RaceAgent,sub_D5E8AD | bytes | 16-bit,sub_D5E8B8 | bytes | 16-bit
+PqRaceStart,0x18C1044A,0x01051F28,0x00428065,0x0047362D,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqRaceSwapSlot,0x27BC0579,0x01052765,0x00428065,0x0047362D,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqRaceUseAttackItem,0x47C80750,0x0105278A,0x00477045,0x0047709C,RaceAgent,RaceAgent,sub_D5E8AD | sub_4853D9 | 32-bit | 32-bit,sub_D5E8B8 | sub_485406 | 32-bit | 32-bit
+PqRaceUseItem,0x220404F8,0x01052740,0x00476F70,0x00476F97,RaceAgent,RaceAgent,sub_D5E8AD | sub_4853D9,sub_D5E8B8 | sub_485406
+PqRaceUseSelfObstacleItem,0x7BDB09AF,0x010527AF,0x00477137,0x0047718D,RaceAgent,RaceAgent,sub_D5E8AD | sub_4853D9 | sub_412A52,sub_D5E8B8 | sub_485406 | sub_412A9E
+PqRaceUserInfo,0x27990567,0x01052256,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PqRecycleItem,0x23040517,0x0104D0D2,0x00436CF3,0x00436D28,GameServer,GameServer,sub_D5E8AD | sub_436D51,sub_D5E8B8 | sub_436DF2
+PqRegisterAuctionEntry,0x644308EB,0x0104FA72,0x00455C05,0x00455CDB,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit
+PqRegisterZoneTournament,0x784A09CF,0x01052BD1,0x00469CDE,0x00422C2D,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PqRejoinPartyRoom,0x3C0406D5,0x01051329,0x00469B7B,0x0046930D,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 8-bit | sub_4674A3,sub_D5E8B8 | 32-bit | 8-bit | sub_46741B
+PqRelayClientInfo,0x3AE506A9,0x0104D4DE,0x00439080,0x00455EC8,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PqRelaySkill,0x1E0304BD,0x0105220C,0x00474FBC,0x00475003,RaceAgent,RaceAgent,sub_D5E8AD | sub_40BCF6,sub_D5E8B8 | sub_40C0A7
+PqRemoveJewelItem,0x3BA906B5,0x0104DE8D,0x0043DE4B,0x0043DD5E,GameServer,GameServer,sub_D5E8AD | 32-bit | bytes | bytes | 32-bit,sub_D5E8B8 | 32-bit | bytes | bytes | 32-bit
+PqRemoveRuneItem,0x354D0658,0x0104DEB2,0x0043DE4B,0x0043DD5E,,,sub_D5E8AD | 32-bit | bytes | bytes | 32-bit,sub_D5E8B8 | 32-bit | bytes | bytes | 32-bit
+PqRenameCharName,0x33680618,0x0104ED26,0x004111D6,0x0045680D,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PqRepairEndurance,0x3B7106B9,0x0104D088,0x00436AFB,0x00436B4B,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_42C80E,sub_D5E8B8 | 32-bit | sub_42C8A5
+PqRequestOption,0x2FE30623,0x0104E558,0x0042FB9F,0x0042FC22,GameServer,GameServer,8-bit | 8-bit | 8-bit | 8-bit | 8-bit,8-bit | 8-bit | 8-bit | 8-bit | 8-bit
+PqRequestPartyRoomFullInfo,0x8CD30A76,0x0105150A,0x004C054A,0x004694B8,MessengerAgent,MessengerAgent,,
+PqRewardBingoCard,0x3AC1068F,0x0104D3B6,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqSelectCar,0x18FB0437,0x0104C9E2,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqSelectCharacter,0x3ABB06AE,0x0104EB45,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqSellInventoryItem,0x4B1907AE,0x0104CD7F,0x0043502A,0x0043509E,GameServer,GameServer,sub_D5E8AD | sub_42C80E | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | sub_42C8A5 | 32-bit | 8-bit | 32-bit
+PqSendMail,0x149103CE,0x0104AA1A,0x00417F33,0x0041800D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 8-bit | 8-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | sub_40C0A7 | 8-bit | 32-bit | 32-bit | 8-bit
+PqServerRelay,0x23AD0535,0x0104D7E7,0x0043A5DC,0x00454863,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqSetCarName,0x1CF50484,0x0104DB5F,0x0043BB2F,0x0043BB8A,GameServer,GameServer,sub_D5E8AD | bytes | 32-bit | sub_40BCF6,sub_D5E8B8 | bytes | 32-bit | sub_40C0A7
+PqSetGameTipLevel,0x39BC068C,0x0104D9ED,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqSetGiftState,0x28080578,0x0104AC45,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqSetGuildFuelTax,0x3A8F069B,0x0104A814,0x0040E623,0x0040E580,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 16-bit
+PqSetGuildLogo,0x281C0573,0x01050118,0x0045A7B4,0x0045A827,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | bytes | sub_40F358,sub_D5E8B8 | 32-bit | 32-bit | bytes | sub_40F3ED
+PqSetGuildMaster,0x343D064E,0x0104A658,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqSetGuildMessage,0x3AE206A7,0x0104A4C1,0x00426A03,0x00427A56,GameServer | MessengerAgent,GameServer | MessengerAgent,,sub_D5E8B8 | sub_40C0A7
+PqSetGuildName,0x27FC0563,0x0104DBA9,0x0043BB2F,0x0043BB8A,GameServer,GameServer,sub_D5E8AD | bytes | 32-bit | sub_40BCF6,sub_D5E8B8 | bytes | 32-bit | sub_40C0A7
+PqSetIAmBossRace,0x31DC05F6,0x01051C44,0x004C054A,0x004694B8,RaceAgent,RaceAgent,,
+PqSetLastTown,0x22E90529,0x0104D2D8,0x00438234,0x00439FA6,GameServer,GameServer,sub_D5E8AD | 16-bit,sub_D5E8B8 | 16-bit
+PqSetMailState,0x27E30571,0x0104AA89,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqSetPersonalShop,0x3BEB06CB,0x0104BBE1,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqSetPersonalShopState,0x63C108CC,0x0104BC2B,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqSetPersonalShopTitle,0x63C308CD,0x0104BC06,0x00426A03,0x00427A56,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PqStopUserStalk,0x2F830605,0x0104D753,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqStorageAccess,0x2EAB05E8,0x0104DC18,0x00426A03,0x00427A56,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PqTakeFuelTax,0x223404FF,0x0104A8A8,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqTalkDealClient,0x32CF0622,0x01049AC8,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqTalkToGuildManager,0x501907C0,0x0105028A,0x0045A9B5,0x0045AA0E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PqTcpRelay,0x14BB03E5,0x0104FCC2,0x004569D7,0x00456A1C,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | sub_46FFD8 | sub_40BA87,sub_D5E8B8 | sub_40BD9D
+PqThrowDice,0x198F044A,0x0104B0E5,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqTimeSync,0x151503ED,0x0104F6FA,0x0045A417,0x00425E1C,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqTimeSyncRA,0x1DD40480,0x0104F744,0x0045A417,0x00425E1C,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqTrade,0x0A9202B1,0x0104C6B8,0x0042D7C2,0x0042D838,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 32-bit
+PqTradeClose,0x1D9E04A7,0x0104C74C,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqTradeConfirmState,0x497C0780,0x0104C82A,0x0042E123,0x0042E197,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | sub_40C0A7 | 32-bit
+PqTradeMoney,0x1DD104B9,0x0104C7E0,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqTradeMoveToTradeInventory,0x92CE0AC9,0x0104C796,0x0042DC70,0x0042DCFC,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit | sub_42C80E | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | sub_42C8A5
+PqTransformItem,0x2FB9060C,0x0104DE1E,0x0042F2DD,0x0042F347,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_430B18 | 32-bit | sub_40F358,sub_D5E8B8 | 32-bit | sub_430BC1 | 32-bit | sub_40F3ED
+PqTryCarExp,0x191B0443,0x0104DD65,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqTryCoupon,0x19DA0474,0x010499A0,0x0040EBD1,0x0040EC19,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqTryUseQuestStartItem,0x64DA08DC,0x0104D597,0x00439A00,0x00439A48,GameServer,GameServer,sub_D5E8AD | 32-bit | bytes,sub_D5E8B8 | 32-bit | bytes
+PqTutorMissionSuccess,0x5D83089A,0x0104C952,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqTutorPickItem,0x2F7105F5,0x0104C977,0x0042E5AE,0x0042E5E6,GameServer,GameServer,sub_D5E8AD | sub_46FFD8,sub_D5E8B8 | sub_40E981
+PqTutorSkip,0x1A450476,0x0104C908,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqTutorStepClear,0x36210662,0x0104C874,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqTutorStepFail,0x2FBD05F7,0x0104C8BE,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqUdpEcho,0x10AF0369,0x0104F7B3,0x00424030,0x004677C2,GameServer | RaceAgent,GameServer | RaceAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqUdpPeerEcho,0x223204F5,0x0104F7FD,0x00424030,0x004677C2,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PqUdpRelay,0x14CA03E7,0x0104F86C,0x0043A5DC,0x00454863,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqUdpRelayFinish,0x34260648,0x0104FD0C,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqUdpRelayStart,0x2E3705F5,0x0104FCE7,0x0045A417,0x00425E1C,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqUndoAllCarSkill,0x39AB0685,0x0104C287,0x0042B20B,0x0042B29B,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit | 16-bit | 16-bit | 16-bit,sub_D5E8B8 | bytes | 32-bit | 16-bit | 16-bit | 16-bit
+PqUndoAllGuildSkill,0x48970764,0x0104C3AF,0x004233E1,0x00423429,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit,sub_D5E8B8 | bytes | 32-bit
+PqUndoCarSkill,0x27D7056C,0x0104C2D1,0x0042B20B,0x0042B29B,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit | 16-bit | 16-bit | 16-bit,sub_D5E8B8 | bytes | 32-bit | 16-bit | 16-bit | 16-bit
+PqUndoCarUpgrade,0x33F50635,0x0104D166,0x004C054A,0x004694B8,,,,
+PqUndoGuildSkill,0x3491064B,0x0104C3F9,0x0042B82D,0x0042B88D,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit | 16-bit,sub_D5E8B8 | bytes | 32-bit | 16-bit
+PqUndoUserSkill,0x2EC705F5,0x0104C31B,0x0042B82D,0x0042B88D,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | bytes | 32-bit | 16-bit,sub_D5E8B8 | bytes | 32-bit | 16-bit
+PqUnuseSkill,0x1EC004D0,0x0104C5FF,0x0042CBF8,0x0042CC3E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit
+PqUpdateCarParam,0x33E9062B,0x0104A408,0x00414826,0x00442012,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,,sub_D5E8B8 | sub_40ACA1
+PqUpdateExpiredCar,0x42A8070B,0x0104CE82,0x004C054A,0x004694B8,GameServer,GameServer,,
+PqUpdateExpiredInventory,0x76A209C3,0x0104CE38,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqUpdateFacebookPublishList,0x93010AB1,0x0104FDEA,0x004C054A,0x004694B8,MessengerAgent,MessengerAgent,,
+PqUpdateGuild,0x23270519,0x0104A452,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqUpdateLapCount,0x3446064A,0x01051DB6,0x0042ACF5,0x00413D46,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PqUpdateMaxCombo,0x3449063A,0x0104D675,0x00438234,0x00439FA6,GameServer,GameServer,sub_D5E8AD | 16-bit,sub_D5E8B8 | 16-bit
+PqUpdateMyTeam,0x28760571,0x01051DDB,0x00428065,0x0047362D,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PqUpdatePlayEvent,0x3B6606BC,0x0104D1FA,0x00430765,0x00430793,,,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqUpdateRaceInfo,0x3410062B,0x01051D6C,0x00473378,0x004733B2,RaceAgent,RaceAgent,sub_D5E8AD | sub_46E41D | sub_40BCF6,sub_D5E8B8 | sub_46E643 | sub_40C0A7
+PqUpdateRaceTrack,0x3AC60694,0x01051D91,0x00454A72,0x0047349F,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PqUseBingoCardItem,0x40B706E6,0x0104D36C,0x00438624,0x0043869C,GameServer,GameServer,sub_D5E8AD | bytes | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | bytes | 32-bit | 32-bit | 32-bit
+PqUseCharmItem,0x27C20568,0x0104C66E,0x0041614E,0x0042D6AC,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | bytes | 32-bit,sub_D5E8B8 | 32-bit | bytes | 32-bit
+PqUseClassRacePointItem,0x69F208F8,0x0104E5EC,0x0042FF38,0x0042FFCA,GameServer,GameServer,sub_D5E8AD | 32-bit | bytes | bytes | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | bytes | bytes | 32-bit | 8-bit
+PqUseCoupon,0x195F0462,0x010499EA,0x0040EBD1,0x0040EC19,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqUseDiceDropItem,0x39A30687,0x0104DDD4,0x0043D125,0x0043D187,GameServer,GameServer,sub_D5E8AD | bytes | bytes | 32-bit,sub_D5E8B8 | bytes | bytes | 32-bit
+PqUseEventApplyItem,0x49D90785,0x0104D62B,0x00439DA6,0x0043BDF1,GameServer,GameServer,sub_D5E8AD | bytes | 32-bit | 32-bit,sub_D5E8B8 | bytes | 32-bit | 32-bit
+PqUseQuestStartItem,0x4B0F079D,0x0104D5E1,0x00438624,0x0043869C,GameServer,GameServer,sub_D5E8AD | bytes | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | bytes | 32-bit | 32-bit | 32-bit
+PqUseSkill,0x150E03ED,0x0104C4D7,0x0042C741,0x0042C7A5,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_4ACCB9 | 32-bit,sub_D5E8B8 | sub_4ACDDD | 32-bit
+PqUseTownPortalItem,0x4B070797,0x0104DBF3,0x00439DA6,0x0043BDF1,GameServer,GameServer,sub_D5E8AD | bytes | 32-bit | 32-bit,sub_D5E8B8 | bytes | 32-bit | 32-bit
+PqUseZoneTournamentItem,0x6DE40946,0x0104E8D0,0x00441A5F,0x00441AD7,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | 32-bit | bytes | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | bytes | 32-bit | 32-bit
+PqUserChannelName,0x3AFE069A,0x01050BCA,0x00426A03,0x00427A56,MessengerAgent,MessengerAgent,,sub_D5E8B8 | sub_40C0A7
+PqUserKick,0x151603E2,0x0104D831,0x00426A03,0x00427A56,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PqUserLogin,0x198B0459,0x0104EA42,0x00442F1F,0x0044319E,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | sub_43F344 | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | bytes | 8-bit | 8-bit | 8-bit | 16-bit | sub_416936 | sub_40BCF6 | 8-bit | 8-bit | 8-bit | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | sub_43F3ED | 32-bit | 32-bit | 32-bit | 32-bit | bytes | 8-bit | 8-bit | 8-bit | 16-bit | sub_41696A | sub_40C0A7 | 8-bit | 8-bit | 8-bit | 8-bit | 32-bit | 32-bit
+PqUserStalk,0x19B3045F,0x0104D709,0x00426A03,0x00427A56,GameServer,GameServer,,sub_D5E8B8 | sub_40C0A7
+PqUserSubInfo,0x23340516,0x0104DFB5,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqVoteBadBeginner,0x39C80690,0x0104B2A1,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqWaitCancel,0x1D6C049C,0x0104E205,0x0042F188,0x0042F1B6,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PqZoneMasterList,0x35390665,0x01052CAF,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqZoneTournamentAdminQuery,0x8C900A89,0x01052AA9,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PqZoneTournamentGetGPRank,0x80E709CD,0x01052C65,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrAcceptApplyGuild,0x4148070D,0x01050265,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrAcceptGift,0x1D01049C,0x0104ABD6,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrAcceptGiftCar,0x2CD205B2,0x0104AC20,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrAcquireCar,0x1DA704A2,0x0104CC7C,0x00434382,0x004343F3,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 8-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | 8-bit | sub_40C0A7
+PrAcquireCarSkill,0x3A9B06A1,0x0104C1CE,0x0042AD72,0x0042ADD0,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 16-bit | 8-bit,sub_D5E8B8 | 16-bit | 16-bit | 8-bit
+PrAcquireGuildSkill,0x49BF0780,0x0104C218,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrAcquireUserSkill,0x42C0072A,0x0104C1A9,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrAddFriend,0x17FA0423,0x01050877,0x00460F35,0x00460F74,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | sub_46005D,sub_D5E8B8 | 8-bit | sub_45FF6E
+PrAddFriendAdmitted,0x46CB074F,0x0105089C,0x004C054A,0x004694B8,MessengerAgent,MessengerAgent,,
+PrAddPartyMatchingWaitingList,0xA80A0B75,0x01051373,0x004C054A,0x004694B8,MessengerAgent,MessengerAgent,,
+PrAdmitAddFriend,0x328D0612,0x01050930,0x004417B5,0x0044180E,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 32-bit | sub_40C0A7
+PrAntiAddictTime,0x33320626,0x0104DAA6,0x00424030,0x004677C2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrApplyForGuild,0x2E5505E4,0x0105021B,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrAskRefundFee,0x279E0555,0x010544D5,0x00454A72,0x0047349F,,,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PrBlockFriend,0x22530505,0x0105097A,0x00472F42,0x004612CA,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | 8-bit,sub_D5E8B8 | 8-bit | 32-bit | 8-bit
+PrBonusCapsule,0x28BB0596,0x0104DF46,0x0043E103,0x0043E191,,,sub_D5E8AD | 8-bit | 32-bit | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 8-bit | 32-bit | 32-bit
+PrBuyAuctionEntry,0x3B8D06D7,0x0104FA4D,0x00439080,0x00455EC8,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PrBuyCar,0x0D540308,0x0104CC32,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrBuyCashCancel,0x2CFA05B7,0x0104CB0A,0x004C054A,0x004694B8,GameServer,GameServer,,
+PrBuyPersonalShopItem,0x5B14085F,0x0104BD53,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrBuyStock,0x152803F6,0x0104CA9B,0x004309B7,0x00430A5B,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 32-bit | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | sub_40C0A7 | 32-bit | 8-bit | 32-bit | 32-bit
+PrCTZDestPass,0x205004DA,0x0104EF51,0x00449864,0x004498DA,GameServer,GameServer,sub_45A417 | 32-bit | 8-bit | 8-bit | 8-bit,32-bit | 8-bit | 8-bit | 8-bit
+PrCanMakeBeginnerMatching,0x79FF09A7,0x0104B257,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrCancelAuctionEntry,0x504007ED,0x0104FAE1,0x00439080,0x00455EC8,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PrCarUpgrade,0x1D4B04A0,0x0104D11C,0x00437777,0x0043781C,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_4B4CAC | 32-bit,sub_D5E8B8 | 8-bit | sub_4B4D9D | 32-bit
+PrChangeCellStatus,0x407B070C,0x010512DF,0x00469202,0x00469229,MessengerAgent,MessengerAgent,sub_D5E8AD | sub_46772A,sub_D5E8B8 | sub_4676D2
+PrChangeCharacterAddInfo,0x7147092A,0x0104D322,0x0043844C,0x004384C0,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | sub_40C0A7
+PrChangeItemBonding,0x47CD0758,0x0104CEF1,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrChangePartyBoss,0x3A3A06AF,0x0104B63E,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrChangeQuestFavorate,0x59210852,0x0104C012,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PrChangeStoragePwd,0x41900708,0x0104DC87,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrChargeFuel,0x1D220498,0x0104CFF4,0x004163A3,0x0041600F,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrChargeGuildFuel,0x39E0068D,0x0104A7EF,0x004163A3,0x0041600F,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrChatMsg,0x108E0369,0x0104FBBF,0x00424030,0x004677C2,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrChatMsgGlobal,0x2CDA05BA,0x01050BA5,0x00424030,0x004677C2,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrChatMsgSession,0x33A2064D,0x01050AC7,0x00468FF5,0x0046905D,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 32-bit | sub_40C0A7
+PrCheatCode,0x18520422,0x0104EE04,0x00448438,0x004484BF,AuctionAgent | GameServer | MessengerAgent | RaceAgent,AuctionAgent | GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | 8-bit | sub_40BCF6 | 8-bit | sub_420FA8,sub_D5E8B8 | 8-bit | sub_40C0A7 | 8-bit | 8-bit
+PrCheckCoupon,0x22180514,0x01049A59,0x0040F1F5,0x0040F299,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40F358 | 8-bit | 32-bit | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | sub_40F3ED
+PrCheckExistCharacter,0x5825083A,0x0104EBFE,0x00428065,0x0047362D,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PrCheckProcess,0x27A6057F,0x0104A986,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrCheckUdp,0x144203C9,0x0104F94A,0x0045A417,0x00425E1C,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrChkDealPwdforSetting,0x5FB7089E,0x01049F43,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PrClientInfo,0x1D9C04AD,0x0104D528,0x004391C0,0x004392E2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | bytes,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | bytes
+PrCloseMsgSession,0x3B1D06C3,0x01050A33,0x0045A417,0x00425E1C,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrConfirmUseItemMic,0x49BE0765,0x0104D9A3,0x0043AF46,0x0043AFD4,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 8-bit | 32-bit
+PrContestRaceMemberUpdate,0x7EE309D8,0x01049878,0x0040E057,0x0040E098,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40D84B,sub_D5E8B8 | 32-bit | sub_40D8E9
+PrConversionItem,0x36170677,0x0104DED7,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrCookItem,0x14AB03DD,0x0104DCD1,0x004C054A,0x004694B8,GameServer,GameServer,,
+PrDealBuyItem,0x21AF04F7,0x01049BA6,0x00410570,0x004105E6,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PrDealPickItem,0x26C6054E,0x01049CCE,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PrDealPwdCpQuery,0x3290062C,0x01049F8D,0x004110A1,0x004110FA,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 8-bit | sub_40C0A7
+PrDealPwdCpVerifyAuthcode,0x7B4F09B8,0x01049FFC,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrDealPwdEmailVerifyAuthcode,0x9AD60AED,0x0104A06B,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrDealPwdRelease,0x32E00624,0x01049E1B,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PrDealPwdUnLock,0x2C9505AF,0x01049E8A,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PrDealPwdVerify,0x2D0805D8,0x01049D3D,0x00410E63,0x00461C19,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PrDealPwdVerifytoChange,0x6A0C0901,0x01049DAC,0x004110A1,0x004110FA,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 8-bit | sub_40C0A7
+PrDealSellItem,0x26FD0557,0x01049BF0,0x0041088B,0x00410947,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | sub_46FFD8 | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | sub_40E981 | 32-bit | 32-bit
+PrDegradeSkill,0x27A5056D,0x0104C38A,0x0042B9A5,0x0043A02B,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 16-bit,sub_D5E8B8 | 8-bit | 16-bit
+PrDelCharacter,0x26E00564,0x0104EC92,0x00444A5C,0x00444AB5,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit | 32-bit | sub_47C444,sub_D5E8B8 | 8-bit | 32-bit | sub_44391A
+PrDelFriend,0x1855042F,0x010508E6,0x00474137,0x00474195,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit
+PrDeleteBingoCard,0x39C0067E,0x0104D425,0x00438A4D,0x00438A9E,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrDestroyPartyRoom,0x444D0759,0x0104B869,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrDrawStorageItem,0x3B7A06B4,0x0104CD5A,0x004163A3,0x00434E79,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrDropInventoryItem,0x4B6107B4,0x0104CDEE,0x004C054A,0x004694B8,GameServer,GameServer,,
+PrEnchantItem,0x229C0512,0x0104D269,0x00472F42,0x004612CA,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 8-bit,sub_D5E8B8 | 8-bit | 32-bit | 8-bit
+PrEnchantItem2,0x27E00544,0x0104D2B3,0x004380EF,0x00438162,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_486D0D | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | sub_486F4A
+PrEnchantRecover,0x34530659,0x0104E4C4,0x0042F7F8,0x0042F83E,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrEnterChannel,0x28270579,0x0104FC78,0x004163A3,0x00434E79,ChatAgent | GameServer | MessengerAgent,ChatAgent | GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrEnterField,0x1DB204A4,0x0104A202,0x00439080,0x00455EC8,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PrEnterRace,0x191B043B,0x01051AAD,0x00471209,0x0047123E,RaceAgent,RaceAgent,sub_D5E8AD | sub_471267,sub_D5E8B8 | sub_471308
+PrExpandGuildMember,0x4976076F,0x0104A6C7,0x00469CDE,0x00422C2D,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PrFee,0x055901D2,0x0104D8EA,0x0045464E,0x004546AC,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit
+PrFillBingoCell,0x2CF205B8,0x0104D4B9,0x00438F00,0x00438F6F,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PrFindBeginnerMatching,0x60890898,0x0104B37F,0x00423088,0x004230F0,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PrFirstPacket,0x231A0522,0x0104E9D3,0x00442AD2,0x00442B20,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit | sub_40FA8A,sub_D5E8B8 | 8-bit | sub_40FABD
+PrFriendAddOn,0x221E04E0,0x0104E5A2,0x0042FCFC,0x0042FD32,GameServer,GameServer,8-bit | sub_40BCF6,8-bit | sub_40C0A7
+PrGameRoomMemberLoadingDone,0x90AD0A75,0x01051F97,0x0045A417,0x00425E1C,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrGameRoomQueryMembers,0x61CB08BA,0x01051F03,0x00473A8F,0x00473B00,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 8-bit | sub_46BB3E,sub_D5E8B8 | 32-bit | 32-bit | 8-bit | sub_46BBDC
+PrGetAttachItem,0x2D3505C6,0x0104AAF8,0x0041886B,0x00418A02,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | bytes | 32-bit | 16-bit | 16-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | bytes | 32-bit | 16-bit | 16-bit | 32-bit | 32-bit | 32-bit
+PrGetAuctionEntry,0x3AB706C7,0x0104F9DE,0x0045551E,0x00455698,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6 | 32-bit | 32-bit | 32-bit | 8-bit | 16-bit | 16-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7 | 32-bit | 32-bit | 32-bit | 8-bit | 16-bit | 16-bit | 32-bit | 32-bit | 32-bit
+PrGetAuctionEntryFail,0x594C0843,0x0104FA03,0x00424030,0x004677C2,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrGetAuctionList,0x33FD0651,0x0104F994,0x00454E6F,0x00454FCC,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit
+PrGetBingoCardCellInfo,0x5E850857,0x0104D46F,0x004387A2,0x00438BBB,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrGetCarInfo,0x1C970484,0x0104EAFB,0x00443B9C,0x00443BEC,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,sub_D5E8B8 | sub_40BD9D | sub_40BD9D
+PrGetCarInfoList,0x326C0620,0x0104E0DD,0x0043E97A,0x0043E9C1,GameServer,GameServer,sub_D5E8AD | sub_47C444,sub_D5E8B8 | sub_44391A
+PrGetCarList,0x1CB30494,0x0104D03E,0x00435BD7,0x00435C00,GameServer,GameServer,sub_D5E8AD | sub_435C29,sub_D5E8B8 | sub_435CD0
+PrGetCashBalance,0x32400607,0x0104CA51,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrGetCidToGuildInfo,0x46930736,0x0104ED95,0x00445CD2,0x00445D78,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 8-bit | 16-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 8-bit | 16-bit | 32-bit
+PrGetDealItem,0x217704E7,0x01049B5C,0x00410268,0x004102B8,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_41030D,sub_D5E8B8 | 32-bit | sub_41039B
+PrGetDealQuest,0x270A056A,0x01049C3A,0x00445B70,0x00445BB1,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_47C444,sub_D5E8B8 | 32-bit | sub_44391A
+PrGetGuildFuelList,0x40DD06FF,0x0104A7A5,0x00415463,0x0041548A,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_4154B3,sub_D5E8B8 | sub_4155F1
+PrGetGuildGP,0x1D0F046E,0x010500A9,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrGetGuildInfo,0x27880563,0x0104A711,0x004151D5,0x00415269,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 16-bit | 32-bit,sub_D5E8B8 | 32-bit | 16-bit | 32-bit
+PrGetGuildLogo,0x27990568,0x010500F3,0x0045A633,0x0045A68C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | sub_40F358 | 8-bit,sub_D5E8B8 | 32-bit | sub_40F3ED | 8-bit
+PrGetGuildName,0x27790558,0x0105005F,0x004111D6,0x0045680D,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PrGetInventory,0x289605B0,0x0104EBB4,0x00456541,0x00435976,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,sub_D5E8B8 | sub_40BD9D
+PrGetPartyList,0x282D058E,0x0104B7D5,0x0042522F,0x004252A0,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit | 8-bit | sub_425320,sub_D5E8B8 | 8-bit | 8-bit | 8-bit | sub_4253BE
+PrGetPartyMatchingWaitingList,0xAA560B8C,0x010513BD,0x004695A5,0x004695FE,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_46831F,sub_D5E8B8 | 32-bit | 32-bit | sub_4683BD
+PrGetPromoteGuildList,0x5A3D0859,0x010501D1,0x0045AB97,0x0045AC0B,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_45AC90 | 8-bit | 8-bit | 16-bit,sub_D5E8B8 | sub_45AD2E
+PrGetServerList,0x2E3105F5,0x0104E989,0x00414826,0x00442012,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,,sub_D5E8B8 | sub_40ACA1
+PrGetShortcut,0x2316053E,0x0104DB3A,0x0043B7B6,0x0043B8D1,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 32-bit | 16-bit | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | 16-bit | 8-bit | 32-bit
+PrGiftCancel,0x1D070492,0x0104CBE8,0x004C054A,0x004694B8,GameServer,GameServer,,
+PrGiftCar,0x10920362,0x0104CCC6,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrGiftStock,0x191A0450,0x0104CB54,0x0045464E,0x004546AC,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit
+PrGoCarSync,0x1826042B,0x0104F09E,0x00424030,0x004677C2,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrHelpBeginnerSurbey,0x50BB07EF,0x0104B96C,0x0045464E,0x004546AC,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit
+PrHitPlayAloneBoss,0x41230703,0x0104E377,0x0043FF1F,0x0043FFC5,,,sub_D5E8AD | 32-bit | 16-bit | 32-bit | 8-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | 16-bit | 32-bit | 8-bit | 8-bit | 32-bit
+PrImproveGuildFuel,0x43760725,0x0104A883,0x004161FD,0x00416273,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 16-bit | 16-bit | 16-bit,sub_D5E8B8 | 8-bit | 16-bit | 16-bit | 16-bit
+PrImproveSkill,0x298105A3,0x0104C262,0x0042B123,0x0042B169,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 8-bit,sub_D5E8B8 | 16-bit | 8-bit
+PrInviteGuildPartyRaynet,0x768709A9,0x010503FC,0x0045C3FC,0x0045C488,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | sub_40BCF6 | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | sub_40C0A7 | 32-bit
+PrInviteParty,0x239A0541,0x0104B4F1,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrInvitePartyConfirm,0x531A080F,0x0104B516,0x004163A3,0x00434E79,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrInvitePartyRaynet,0x4B5D07B4,0x010514C0,0x00469CDE,0x00422C2D,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PrInvitePartyRoom,0x3C7E06DE,0x01051407,0x00469956,0x004699E1,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 8-bit | sub_4674A3 | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | sub_46741B | 32-bit | 8-bit
+PrInviteToMsgSession,0x525507FF,0x01050A7D,0x00461991,0x00461A02,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | sub_40C0A7
+PrInvitingGuild,0x2F6B05FF,0x0104A57A,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrJoinContestRaceFail,0x59860829,0x010497BF,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrJoinParty,0x19340462,0x0104B8D8,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrJoinPartyRoom,0x2E9C05FF,0x0104BA25,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrJoinPartyRoom2,0x34CD0631,0x01051226,0x00469DF4,0x00469E61,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | sub_467607 | sub_46772A,sub_D5E8B8 | 8-bit | sub_467517 | sub_4676D2
+PrJoinRace,0x14AD03CD,0x01051BD5,0x00454A72,0x0047349F,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PrKickParty,0x18D10454,0x0104B5F4,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrLeaveContestRace,0x41E9070A,0x01049809,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrLeaveParty,0x1D9604BF,0x0104B5AA,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrLoginAgent,0x1D9004AA,0x0104FB2B,0x00456147,0x004561A0,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 8-bit | 32-bit | sub_46FFD8,sub_D5E8B8 | 8-bit | 32-bit | sub_40E981
+PrLotteryItem,0x24390544,0x0104DD40,0x0043C81D,0x0043C876,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | sub_4287C6,sub_D5E8B8 | 8-bit | 32-bit | sub_428854
+PrMakeGuild,0x189A0435,0x0104A530,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrMakeParty,0x18B70450,0x0104B482,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrMakePartyHelpMe,0x3A3F068B,0x0104B4A7,0x004C054A,0x004694B8,GameServer,GameServer,,
+PrMakePartyRoom,0x2DD705ED,0x0104B81F,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrMakePartyRoom2,0x33F6061F,0x010511DC,0x00468AE7,0x00468B43,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | sub_46772A,sub_D5E8B8 | 32-bit | sub_4676D2
+PrMakeRace,0x144203BB,0x01051B8B,0x0042ACF5,0x00413D46,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrMatchJoin,0x18DC043F,0x010504FF,0x0045F05B,0x0045EE90,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | sub_49393C,sub_D5E8B8 | 32-bit | sub_493962
+PrMatchRank,0x18D9043B,0x010506E0,0x0045C923,0x0045C9A7,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | 32-bit | sub_495CD1,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | sub_495D01
+PrMatchRankerList,0x3A9806AE,0x0105072A,0x0045CB08,0x0045CB79,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit | sub_45CD8C,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | sub_45CE3F
+PrMatchWaitingBeginnerCount,0x92E40AB5,0x0104B310,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrMotorShowCheatCode,0x526C07D4,0x01050E64,0x004639BE,0x004639E7,AuctionAgent,AuctionAgent,,sub_D5E8B8 | sub_40C0A7
+PrMotorShowGetEntryInfo,0x6D480932,0x01050D17,0x004628C5,0x0046291E,AuctionAgent,AuctionAgent,sub_D5E8AD | 8-bit | 32-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | 32-bit | sub_40C0A7
+PrMotorShowGetEntryList,0x6D640942,0x01050CCD,0x0046269E,0x0046276F,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit | sub_463DAC,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit | sub_463E4A
+PrMotorShowGetSchedule,0x63DB08C1,0x01050C83,0x004622B9,0x0046232C,AuctionAgent,AuctionAgent,sub_D5E8AD | 32-bit | 8-bit | sub_49C651 | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | sub_49C730 | 32-bit
+PrMotorShowGetScheduleList,0x8AA40A5D,0x01050C39,0x004620B8,0x00462111,AuctionAgent,AuctionAgent,sub_D5E8AD | sub_463BE5,sub_D5E8B8 | sub_463C86
+PrMotorShowQueryCharacter,0x81F40A17,0x01050DAB,0x0046319C,0x0046322A,AuctionAgent,AuctionAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | 32-bit | 8-bit
+PrMotorShowQueryExt,0x4BF407BB,0x01050D61,0x00462E40,0x00462EB6,AuctionAgent,AuctionAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | 8-bit
+PrMotorShowQueryRecommend,0x829A0A24,0x01050EAE,0x00463A72,0x00463AB8,AuctionAgent,AuctionAgent,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrMotorShowRecommend,0x539B080E,0x01050E3F,0x00463660,0x00463706,AuctionAgent,AuctionAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit
+PrMotorShowRegister,0x4BB807B9,0x01050DF5,0x0046348F,0x004634ED,AuctionAgent,AuctionAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit
+PrMoveAttachItem,0x345C063D,0x0104AB42,0x00454A72,0x0047349F,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PrMoveField,0x1916043D,0x0104A24C,0x00424030,0x004677C2,GameServer | RaceAgent | TrafficAgent,GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrMoveInventory2PersonalShop,0xA10F0B37,0x0104BCBF,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrMoveInventoryItem,0x4B9907B6,0x0104CD10,0x00434A18,0x00434AA6,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit | 8-bit
+PrMovePersonalShop2Inventory,0x9FAF0B37,0x0104BD09,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrMyStateChange,0x2E0105CF,0x0105082D,0x0042ACF5,0x00413D46,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrNProtectPacket,0x34480649,0x0104B1E8,0x00469CDE,0x00422C2D,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 32-bit
+PrNewCharacter,0x27C60579,0x0104EC48,0x004448C9,0x00444922,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit | 8-bit | sub_47C444,sub_D5E8B8 | 8-bit | 8-bit | sub_44391A
+PrNominateGuildMember,0x5A86084A,0x0104A75B,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrOpenExteriorCell,0x43090726,0x0104E455,0x0042F69D,0x0042F6E3,GameServer,GameServer,sub_D5E8AD | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit
+PrOpenMsgSession,0x34A0065F,0x010509C4,0x004163A3,0x00434E79,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrPartyBossPos,0x2919059B,0x0104B922,0x004270D1,0x004268A6,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_412A52,sub_D5E8B8 | 32-bit | sub_412A9E
+PrPartyRewardChangeType,0x6C98091F,0x0104BADE,0x00426E80,0x00426ECA,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_423B89,sub_D5E8B8 | 8-bit | sub_423BBD
+PrPartyRoomList,0x2F50060B,0x0105116D,0x0046789C,0x004678F5,MessengerAgent,MessengerAgent,sub_D5E8AD | 32-bit | 32-bit | sub_467958,sub_D5E8B8 | 32-bit | 32-bit | sub_4679F6
+PrPickItem,0x14A103D8,0x0104B09B,0x004401C2,0x00422569,GameServer,GameServer,32-bit | sub_46FFD8 | 8-bit,32-bit | sub_40E981
+PrPlayAlonePickItem,0x48CB075D,0x0104E3C1,0x004401C2,0x00422569,,,32-bit | sub_46FFD8 | 8-bit,32-bit | sub_40E981
+PrPlayAloneStart,0x34610655,0x0104E308,0x0043FD39,0x0043FD97,,,sub_D5E8AD | 32-bit | 16-bit | 32-bit,sub_D5E8B8 | 32-bit | 16-bit | 32-bit
+PrPromoteGuild,0x29AB059D,0x01050187,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrPveDestEvent,0x2807057F,0x01051882,0x0046B02D,0x0046B08B,RaceAgent,RaceAgent,32-bit | 8-bit | 32-bit,32-bit | 8-bit | 32-bit
+PrPveHitByNpc,0x223304EE,0x01051632,0x0046A6FB,0x0046A741,RaceAgent,RaceAgent,32-bit | 8-bit,32-bit | 8-bit
+PrQueryPersonalShopInfo,0x6EB60942,0x0104BD9D,0x004283F3,0x00428462,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 8-bit | sub_40FA8A,sub_D5E8B8 | 8-bit | 32-bit | 8-bit | sub_40FABD
+PrQueryRandomCapsule,0x53230806,0x0104E65B,0x0043017E,0x004301A7,GameServer,GameServer,sub_D5E8AD | sub_430FAD,sub_D5E8B8 | sub_43106F
+PrQuestDead,0x19830442,0x0104C05C,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrQuitGuild,0x19AA045A,0x0104A633,0x00424030,0x004677C2,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrRUNJoin,0x0FD70347,0x0104F485,0x0045182A,0x00451881,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 8-bit | 32-bit,sub_D5E8B8 | sub_4C1F1A | 8-bit | 32-bit
+PrRUNRoundDestPass,0x3F5B06E6,0x0104F666,0x0045240F,0x0045247E,GameServer,GameServer,sub_D5E8AD | sub_4C1EE6 | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | sub_4C1F1A | 32-bit | 32-bit | 8-bit
+PrRaceCheckPoint,0x328E0625,0x01052006,0x00474253,0x004742E1,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 8-bit | 32-bit | 32-bit | 32-bit
+PrRaceGoalIn,0x1CBB0477,0x01052075,0x0047453D,0x0047459B,RaceAgent,RaceAgent,sub_D5E8AD | 32-bit | 32-bit | 16-bit,sub_D5E8B8 | 32-bit | 32-bit | 16-bit
+PrRaceInvite,0x1D5A04AC,0x010528D7,0x0046FB5C,0x0046FBAF,RaceAgent,RaceAgent,32-bit | 32-bit | 8-bit,32-bit | 32-bit | 8-bit
+PrRaceMatchAccept,0x38F0067A,0x01052359,0x0047563A,0x004756AE,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | sub_40BCF6 | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | sub_40C0A7
+PrRaceMatchEnter,0x32EB0628,0x010522C5,0x0042ACF5,0x00413D46,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrRaceStart,0x18CB044B,0x01051F4D,0x00473D2D,0x00473E34,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | 8-bit | 32-bit | sub_412FE9 | 32-bit,sub_D5E8B8 | 8-bit | 8-bit | 32-bit | sub_413340 | 32-bit
+PrRaceUseItem,0x221004F9,0x010527F9,0x0047734C,0x004773E0,RaceAgent,RaceAgent,sub_D5E8AD | 8-bit | sub_4853D9 | 32-bit | 8-bit,sub_D5E8B8 | 8-bit | sub_485406 | 32-bit | 8-bit
+PrRegisterAuctionEntry,0x645808EC,0x0104FA97,0x00424030,0x004677C2,AuctionAgent | GameServer,AuctionAgent | GameServer,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+PrRegisterZoneTournament,0x786109D0,0x01052BF6,0x0047992D,0x004799BB,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | 32-bit | 32-bit
+PrRelayClientInfo,0x3AF506AA,0x0104D54D,0x004391C0,0x004392E2,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | bytes,sub_D5E8B8 | 32-bit | 32-bit | 32-bit | 8-bit | 32-bit | bytes
+PrRelaySkill,0x1E0E04BE,0x01052231,0x00475127,0x0047515F,RaceAgent,RaceAgent,sub_D5E8AD | sub_40BCF6,sub_D5E8B8 | sub_40C0A7
+PrRenameCharName,0x33770619,0x0104ED4B,0x00445B70,0x00445BB1,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 32-bit | sub_47C444,sub_D5E8B8 | 32-bit | sub_44391A
+PrRepairEndurance,0x3B8106BA,0x0104D0AD,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrRequestPartyRoomFullInfo,0x8CEC0A77,0x010514E5,0x00469DF4,0x00469E61,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | sub_467607 | sub_46772A,sub_D5E8B8 | 8-bit | sub_467517 | sub_4676D2
+PrResetSocket,0x2367052E,0x0104DEFC,0x0045A417,0x00425E1C,,,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrRewardBingoCard,0x3AD10690,0x0104D3DB,0x00438897,0x00438918,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 8-bit | 32-bit
+PrRoomSkillUsing,0x35680664,0x01052921,0x0046FC99,0x0046FCF0,RaceAgent,RaceAgent,sub_D5E8AD | 16-bit | sub_4AC417 | 32-bit,sub_D5E8B8 | 16-bit | sub_4AC4C3 | 32-bit
+PrSelectCar,0x19050438,0x0104CA07,0x0043322D,0x004332CA,GameServer,GameServer,,sub_D5E8B8 | sub_40BD9D | sub_40BD9D | sub_40BD9D | sub_40BD9D
+PrSelectCharacter,0x3ACB06AF,0x0104EB6A,0x00443F45,0x004440CC,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit | 8-bit | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 8-bit | 8-bit | 8-bit | 8-bit
+PrSellInventoryItem,0x4B2B07AF,0x0104CDA4,0x004163A3,0x00434E79,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrSendMail,0x149A03CF,0x0104AA3F,0x004111D6,0x0045680D,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6,sub_D5E8B8 | 32-bit | sub_40C0A7
+PrServerRelay,0x23B90536,0x0104D80C,0x0043A5DC,0x00454863,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrSetCarName,0x1D000485,0x0104DB84,0x0043BD61,0x00414B9A,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | sub_40C0A7
+PrSetGiftState,0x28150579,0x0104AC6A,0x00419B81,0x0042E269,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 8-bit
+PrSetGuildFuelTax,0x3A9F069C,0x0104A839,0x00454A72,0x0047349F,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit
+PrSetGuildLogo,0x28290574,0x0105013D,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrSetGuildMaster,0x344C064F,0x0104A67D,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrSetGuildMessage,0x3AF206A8,0x0104A4E6,0x004C054A,0x004694B8,GameServer | MessengerAgent,GameServer | MessengerAgent,,
+PrSetGuildName,0x28090564,0x0104DBCE,0x0043BD61,0x00414B9A,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | sub_40C0A7
+PrSetMailState,0x27F00572,0x0104AAAE,0x00419B81,0x0042E269,GameServer,GameServer,sub_D5E8AD | 32-bit | 8-bit | 8-bit,sub_D5E8B8 | 32-bit | 8-bit | 8-bit
+PrSetPersonalShop,0x3BFB06CC,0x0104BC50,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrStorageAccess,0x2EB905E9,0x0104DC3D,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrTakeFuelTax,0x22400500,0x0104A8CD,0x004163A3,0x00434E79,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrTalkDealClient,0x32DE0623,0x01049AED,0x0040FCF1,0x0040FDB6,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_40BCF6 | 8-bit | 8-bit | 32-bit,sub_D5E8B8 | 32-bit | sub_40C0A7 | 8-bit | 8-bit | 32-bit
+PrTalkToGuildManager,0x502C07C1,0x010502AF,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrThrowDice,0x1999044B,0x0104B10A,0x0042288F,0x00422903,GameServer,GameServer,sub_D5E8AD | 32-bit | 32-bit | sub_40BCF6 | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | sub_40C0A7
+PrTimeSync,0x151E03EE,0x0104F71F,0x00439080,0x00455EC8,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PrTimeSyncRA,0x1DDF0481,0x0104F769,0x00439080,0x00455EC8,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,AuctionAgent | CenterServer | ChatAgent | GameServer | MessengerAgent | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit | 32-bit
+PrTrade,0x0A9802B2,0x0104C702,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrTransformItem,0x2FC7060D,0x0104DE43,0x0042F3BB,0x0042F401,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+PrTryCarExp,0x19250444,0x0104DD8A,0x00415EBC,0x0043C977,GameServer,GameServer,sub_D5E8AD | 16-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit | 32-bit | 32-bit
+PrTryCoupon,0x19E40475,0x010499C5,0x0040ED14,0x0040ED64,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40EDB9,sub_D5E8B8 | 8-bit | sub_40EE47
+PrTryUseQuestStartItem,0x64EF08DD,0x0104D5BC,0x00439B14,0x00439BD4,GameServer,GameServer,sub_D5E8AD | 32-bit | bytes | 8-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | bytes | 8-bit | 32-bit | 8-bit | 8-bit
+PrTutorSkip,0x1A4F0477,0x0104C92D,0x004C054A,0x004694B8,GameServer,GameServer,,
+PrTutorStepClear,0x36300663,0x0104C899,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrTutorStepFail,0x2FCB05F8,0x0104C8E3,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrUdpEcho,0x10B7036A,0x0104F7D8,0x0045A417,0x00425E1C,GameServer | RaceAgent,GameServer | RaceAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrUdpPeerEcho,0x223E04F6,0x0104F822,0x0045464E,0x004546AC,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit | 32-bit | 8-bit,sub_D5E8B8 | 32-bit | 32-bit | 8-bit
+PrUdpRelay,0x14D303E8,0x0104F891,0x0043A5DC,0x00454863,ChatAgent | GameServer | RaceAgent | TrafficAgent,ChatAgent | GameServer | RaceAgent | TrafficAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrUndoAllCarSkill,0x39BB0686,0x0104C2AC,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrUndoAllGuildSkill,0x48A90765,0x0104C3D4,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrUndoCarSkill,0x27E4056D,0x0104C2F6,0x0042B45A,0x0042B488,GameServer | MessengerAgent,GameServer | MessengerAgent,16-bit,16-bit
+PrUndoGuildSkill,0x34A0064C,0x0104C41E,0x0042B9A5,0x0043A02B,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 16-bit,sub_D5E8B8 | 8-bit | 16-bit
+PrUndoUserSkill,0x2ED505F6,0x0104C340,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrUnuseSkill,0x1ECB04D1,0x0104C624,0x0042CBF8,0x0042CC3E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit
+PrUpdateMaxCombo,0x3458063B,0x0104D69A,0x0042B9A5,0x0043A02B,GameServer,GameServer,sub_D5E8AD | 8-bit | 16-bit,sub_D5E8B8 | 8-bit | 16-bit
+PrUpdatePlayEvent,0x3B7606BD,0x0104D21F,0x004307C7,0x004307F5,,,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrUseBingoCardItem,0x40C806E7,0x0104D391,0x004387A2,0x00438BBB,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrUseCharmItem,0x27CF0569,0x0104C693,0x0045A417,0x00425E1C,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+PrUseClassRacePointItem,0x6A0808F9,0x0104E611,0x00430085,0x004300E3,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit
+PrUseCoupon,0x19690463,0x01049A0F,0x0040ED14,0x0040ED64,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40EDB9,sub_D5E8B8 | 8-bit | sub_40EE47
+PrUseDiceDropItem,0x39B30688,0x0104DDF9,0x0043D290,0x0043D2E0,GameServer,GameServer,sub_D5E8AD | 32-bit | sub_43D326,sub_D5E8B8 | 32-bit | sub_43D3C7
+PrUseEventApplyItem,0x49EB0786,0x0104D650,0x00439E55,0x00439ECB,GameServer,GameServer,sub_D5E8AD | 8-bit | 32-bit | 32-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | 32-bit
+PrUseQuestStartItem,0x4B21079E,0x0104D606,0x0042ACF5,0x00413D46,GameServer,GameServer,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrUseSkill,0x151703EE,0x0104C4FC,0x0042CBF8,0x0042CC3E,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 16-bit | 32-bit,sub_D5E8B8 | 16-bit | 32-bit
+PrUseZoneTournamentItem,0x6DFA0947,0x0104E8F5,0x0042ACF5,0x00413D46,GameServer | MessengerAgent | RaceAgent,GameServer | MessengerAgent | RaceAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrUserChannelName,0x3B0E069B,0x01050BEF,0x00461FE3,0x00462035,MessengerAgent,MessengerAgent,sub_D5E8AD | 8-bit | sub_40BCF6 | sub_40BCF6,sub_D5E8B8 | 8-bit | sub_40C0A7 | sub_40C0A7
+PrUserKick,0x151F03E3,0x0104D856,0x0043BD61,0x00414B9A,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6,sub_D5E8B8 | 8-bit | sub_40C0A7
+PrUserLogin,0x1995045A,0x0104EA67,0x00443605,0x00443771,ChatAgent | GameServer | MessengerAgent | TrafficAgent,ChatAgent | GameServer | MessengerAgent | TrafficAgent,sub_D5E8AD | 8-bit | 32-bit | 32-bit | 16-bit | 32-bit | 32-bit | 8-bit | 8-bit | 8-bit | sub_40FA8A | 8-bit | 8-bit | 8-bit,sub_D5E8B8 | 8-bit | 32-bit | 32-bit | 16-bit | 32-bit | 32-bit | 8-bit | 8-bit | 8-bit | sub_40FABD
+PrUserStalk,0x19BD0460,0x0104D72E,0x0043A2C5,0x0043A339,GameServer,GameServer,sub_D5E8AD | 8-bit | sub_40BCF6 | 32-bit | 16-bit,sub_D5E8B8 | 8-bit | sub_40C0A7 | 32-bit | 16-bit
+PrZoneTournamentAdmin,0x5C700874,0x01052B62,0x0042ACF5,0x00413D46,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit,sub_D5E8B8 | 8-bit
+PrZoneTournamentAdminQuery,0x8CA90A8A,0x01052ACE,0x00478175,0x004781BC,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | sub_4781F4,sub_D5E8B8 | sub_4783A8
+PrZoneTournamentGetGPRank,0x80FF09CE,0x01052C8A,0x004163A3,0x00434E79,GameServer | MessengerAgent,GameServer | MessengerAgent,sub_D5E8AD | 8-bit | 32-bit,sub_D5E8B8 | 8-bit | 32-bit
+QcComplete,0x14B003ED,0x0104BEA0,0x004292CF,0x004203E7,GameServer,GameServer,,
+QcEvent,0x0A3902B6,0x0104BF59,0x00429EDC,0x00429F52,GameServer,GameServer,sub_45A417 | 32-bit | 8-bit,32-bit | 8-bit | 8-bit
+QcObjectiveUpdate,0x3AC706B2,0x0104BF7E,0x0042A040,0x0042A0B6,GameServer,GameServer,sub_45A417 | 32-bit | 16-bit | 32-bit | 32-bit,32-bit | 16-bit | 32-bit | 32-bit
+QqAbandon,0x10890375,0x0104BF0F,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+QqReward,0x0DCB0327,0x0104BEC5,0x00429376,0x00429402,GameServer,GameServer,sub_45A417 | 32-bit | 32-bit | 32-bit | sub_40F358 | 8-bit,32-bit | 32-bit | 32-bit | sub_40F3ED
+QqStart,0x0AC702D0,0x0104BE31,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+QqTalkNpc,0x10E8036F,0x0104BDC2,0x00428BCD,0x00428BFD,GameServer,GameServer,sub_D5E8AD | bytes,sub_D5E8B8 | bytes
+QqTalkNpcAutoComplete,0x58A90841,0x0104C081,0x00424030,0x004677C2,,,sub_D5E8AD | 32-bit | 32-bit,sub_D5E8B8 | 32-bit | 32-bit
+QrAbandon,0x10910376,0x0104BF34,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit
+QrReward,0x0DD20328,0x0104BEEA,0x0042957F,0x0042961B,GameServer,GameServer,sub_45A417 | 8-bit | 8-bit | sub_4296B1,8-bit | 8-bit | 8-bit | sub_42976C
+QrStart,0x0ACD02D1,0x0104BE7B,0x00429204,0x00429238,GameServer,GameServer,,sub_40BD9D
+QrStartFail,0x198A044D,0x0104BE56,0x004290F0,0x00429136,GameServer,GameServer,sub_45A417 | 16-bit | 8-bit,16-bit | 8-bit
+QrTalkNpc,0x10F00370,0x0104BDE7,0x00428D3A,0x00428E27,GameServer,GameServer,sub_D5E8AD | bytes | 8-bit | sub_40BCF6 | sub_47C444 | 32-bit | 32-bit,sub_D5E8B8 | bytes | 8-bit | sub_40C0A7 | sub_44391A | 32-bit | 32-bit
+QrTalkNpcAutoComplete,0x58BD0842,0x0104C0A6,0x0042A601,0x0042A6C8,,,sub_D5E8AD | sub_40BCF6 | sub_47C444 | 32-bit | 32-bit,sub_D5E8B8 | sub_40C0A7 | sub_44391A | 32-bit | 32-bit
+QuestPacket,0x1A2E046A,0x0104BE0C,0x0045A417,0x00425E1C,GameServer,GameServer,sub_D5E8AD | 32-bit,sub_D5E8B8 | 32-bit

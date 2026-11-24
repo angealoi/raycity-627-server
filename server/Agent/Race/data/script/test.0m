@@ -1,0 +1,87 @@
+require "ui.test"
+require "ui.GeDialog"
+require "ui.GeStatic"
+require "ui.GeTextButton"
+require "ui.GeStage"
+
+ui.test.clearControls()
+
+local ch = ui.GeStatic:new()
+ch:setFont("middle_normal_white")
+ch:setName("ch")
+ch:setText("TEST")
+ch:setUseTextColor(true, ui.Color.lime)
+
+local s = ui.GeStatic:new()
+DebugMsg("created " .. tostring(s))
+s:setFrame("trans_normal")
+s:setLocalTranslate(Vector3.new(10, 10, 0))
+s:setAlign(ui.GeStatic.alignCenter)
+s:setSize(100, 100)
+s:addChild(ch)
+
+ui.test.addControl(s)
+
+local ch2 = s:getChild("ch")
+local chs = ui.GeStatic:__get(ch2)
+ch2:setLocalTranslate(Vector3.new(20, 20, 0))
+chs:setText("TEST2")
+
+local ch3 = ui.GeTextButton:new()
+ch3:setFont("middle_normal_white")
+ch3:setFrame(ui.GeTextButton.stNormal, "normal")
+ch3:setFrame(ui.GeTextButton.stMouseover, "mouseover")
+ch3:setFrame(ui.GeTextButton.stPressed, "pressed")
+ch3:setFrame(ui.GeTextButton.stFocused, "focused")
+ch3:setText("OK")
+ch3:setLocalTranslate(Vector3.new(50, 50, 0))
+s:addChild(ch3)
+
+ch3:setSize(70, 20)
+
+local function resize_thread (thread, control)
+	local tick_last = Tick__Add(Tick__Cur(), 10000)
+	while (thread:sleep(0)) do
+		local tick = Tick__Cur()
+		if (Tick__Compare(tick_last, tick) < 0) then break end
+		local ratio = 1 + (tick % 1024) / 1024
+		control:setResizeRatio(ratio)
+	end
+end
+
+local function main_thread (thread, control)
+	local disp = ui.GeEventDispatcher:new()
+	disp:registerControl(control)
+--	resize_thread(s)
+	while (true) do
+		DebugMsg ("waiting...")
+		local event = disp:wait(thread)
+		if (event) then
+			if (event.event == ui._Event("GeTextButton::evButtonClicked")) then
+				ui.test.delControl(control)
+				break
+			end
+		else
+			break
+		end
+	end
+	DebugMsg ("thread ends")
+	testThread = nil
+	ui.test.clearControls()
+end
+
+-- local testThread = LST.LST:createFrom(coroutine.create(resize_thread), core.dispatcher)
+-- testThread:resume(testThread, chs)
+local param = {}
+param.standardFunc = resize_thread
+--param.standardFunc = main_thread
+param.dispatcher = core.dispatcher
+testThread = LST.LST:createAndRun(param, s)
+
+--[[
+core = {}
+core.update = function (tick) 
+	local ratio = 1 + (tick % 1024) / 1024
+	chs:setResizeRatio(ratio)
+end
+]]

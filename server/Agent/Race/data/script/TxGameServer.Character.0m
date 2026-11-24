@@ -1,0 +1,16 @@
+require "TxBase"
+require "TxServer"
+
+module(..., package.seeall, TxBase.Object.inherit())
+
+--[[
+	- [UInt4]		characterId
+	- [string]		characterName
+	- [TxServer.Comm]	tcpComm
+]]
+
+function constructor(self, chId, chName, objWiTcpComm)
+	self.characterId = chId
+	self.characterName = chName
+	self.tcpComm = TxServer.Comm:new(objWiTcpComm)
+end

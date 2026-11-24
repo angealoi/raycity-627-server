@@ -1,0 +1,21 @@
+require "TxBase.Object"
+module(..., package.seeall, TxBase.Object.inherit())
+
+function Make (func)
+	local isIn = false
+	local enter = function () 
+		local wasIn, isIn = isIn, true
+		return not wasIn
+	end
+	local leaveWith = function (...) 
+		isIn = false
+		return ... 
+	end
+	return function (...)
+		if (not enter()) then 
+			return nil 
+		end
+		return leaveWith(func(...))
+	end
+end
+

@@ -1,0 +1,98 @@
+require "TxBase.Object"
+module(..., package.seeall, TxBase.Object.inherit())
+
+local function makeAwaker(thread)
+	local eventHandlerFunc = function (...)
+		return thread:Resume(...)
+	end
+	local hdl = TxBase.EventHandler:new()
+	hdl.func = eventHandlerFunc
+	return hdl
+end
+
+function constructor (self)
+	return self
+end
+
+local function onInitialize (self, ...)
+	self.defaultAwaker = makeAwaker(self)
+	self.timerDispatcher = core.timerDispatcher
+	self.timerDispatcher:Register(self.defaultAwaker)
+end
+
+local function onTerminate (self, ...)
+--	DebugMsg ("thread " .. tostring(self) .. " terminated")
+	self.defaultAwaker:Terminate()
+end
+
+function Run (self, func, ...)
+	self.thread = coroutine.create(
+		function (thread, ...) 
+			onInitialize(self)
+			self.callTerminate = true
+			func (thread, ...)
+			self.callTerminate = false
+			onTerminate(self)
+		end
+	)
+--	DebugMsg ("run")
+	return self:Resume(self, ...)
+end
+
+local function returnWithUnsetTimer (self, ...)
+	self.timerDispatcher:UnsetTick(self.defaultAwaker)
+	return ...
+end
+
+function WaitFor (self, delay)
+--	DebugMsg ("sleep")
+	if (not self.timerDispatcher:SetTick(self.defaultAwaker, Tick__Add(Tick__Cur(), delay))) then
+		return false
+	end
+--	DebugMsg ("return")
+	return true, returnWithUnsetTimer(self, self:Wait())
+end
+
+function SetWait (self, eventDispatcher, object)
+	eventDispatcher:Register(self.defaultAwaker, object)
+end
+
+function ClearWait (self, eventDispatcher)
+	eventDispatcher:Unregister(self.defaultAwaker)
+end
+
+
+function Yield (self, ...)
+	return coroutine.yield(...)
+end
+
+Wait = Yield
+
+local function errorFilter(self, succ, ...)
+	if (not succ) then
+		local msg = ...
+		OnError ("coroutine error - " .. msg)
+		if (self.callTerminate) then
+			onTerminate(self)
+		end
+	end
+	return succ, ...
+end
+
+function Resume (self, ...)
+--	DebugMsg ("resume")
+	return errorFilter(self, coroutine.resume(self.thread, ...))
+end
+
+--[[
+
+- [coroutine] thread
+
+
+
+- [TxBase.EventHandler] awaker
+
+- Wait()
+
+
+]]

@@ -1,0 +1,247 @@
+﻿procedure,status,580_modules,sql_db,sql_verification,627_client_verification,caller_addresses
+AcceptGiftCashCar,pending,GameServer,,,pending,0x0058BA00
+AcceptGiftInventory,pending,GameServer,,,pending,0x00589F00
+AcceptGiftItem,pending,GameServer,,,pending,0x00589F00
+AcceptGiftPersonalShop,pending,GameServer,,,pending,0x00589F00
+AcceptItemCar,pending,GameServer,,,pending,0x00608F30
+AddAccount,pending,GameServer,,,pending,0x005557D0
+AddBingoCard_3x3,restored_sql_verified,GameServer,GameDB00,bingo-player.json,pending,0x00574930
+AddBingoCard_4x4,restored_sql_verified,GameServer,GameDB00,bingo-player.json,pending,0x00574930
+AddBingoCard_5x5,restored_sql_verified,GameServer,GameDB00,bingo-player.json,pending,0x00574930
+AddClassRaceTournamentResult,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x004928E0 | 0x00492CC0
+AddClassRaceTournamentSchedule,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x00494FA0
+AddClassRaceTournamentTeam,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x00495310
+AddDealClient,pending,GameServer,,,pending,0x0058E2A0
+AddDealItem,pending,GameServer,,,pending,0x0058E2A0
+AddDiceCount,restored_sql_verified,GameServer,GameEvent,account-events.json,,0x00518410
+AddExtremeLog,restored_sql_verified,GameServer,GlobalAccount,extreme-race.json,,0x006EC980
+AddFacebook,pending,MessengerAgent,,,pending,0x004B8500
+AddFreeItemLog,restored_sql_verified,GameServer,GlobalAccount,free-item-log.json,,0x0055A450 | 0x005A9C40
+AddGuild,pending,GameServer,,,pending,0x00583A20
+AddGuildBattleLog,pending,RaceAgent,,,pending,0x00488AC0
+AddGuildHistory,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,guild-history-notice.json,pending,0x004655F0 | 0x004D92A0 | 0x004E4EE0
+AddGuildJoinPR,restored_sql_verified,MessengerAgent,GlobalAccount,guild-recruiting.json,,0x004A1350
+AddGuildMember,pending,GameServer | MessengerAgent,,,pending,0x00492EC0 | 0x00585540
+AddGuildOilSkill,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,guild-fuel.json,,0x00464A20 | 0x004D86D0 | 0x004E4310
+AddGuildPointDecreaseLog,restored_sql_verified,RaceAgent,GlobalAccount,guild-progression.json,,0x00424420 | 0x0047C660
+AddGuildSkill,restored_sql_verified,MessengerAgent,GlobalAccount,guild-skills.json,,0x00495740
+AddLoginEventLog,restored_sql_verified,GameServer,GameEvent,account-events.json,,0x0050C890
+AddMotorShow,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x00424C40
+AddMotorShowRankLog,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x0042C2E0
+AddMotorShowRecommendLog,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x00425380
+AddMotorShowReward,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x00431850
+AddMotorShowSchedule,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x00431850
+AddOilSkill,restored_sql_verified,GameServer,GameDB00,player-fuel.json,,0x0057BEE0 | 0x0065C510
+AddRecoveryFailLog,pending,GameServer,,,pending,0x005AC660
+AddSkill,restored_sql_verified,GameServer,GameDB00,skill-grants.json,,0x006526D0
+AddSkillUsingWithItem,restored_sql_verified,GameServer,GameDB00,active-skills.json,pending,0x0053C980
+AS_BuyCashCharacterName,pending,GameServer,,,pending,0x0062AD30
+AS_BuyRandomCapsule,pending,GameServer,,,pending,0x0062A270
+AS_GiftCashItem,pending,GameServer,,,pending,0x0062C240
+AuctionBuyItem,pending,GameServer,,,pending,0x0059FCD0
+AuctionComplete,pending,AuctionAgent | GameServer,,,pending,0x00416A50 | 0x0059FCD0
+AuctionSellItem,pending,GameServer,,,pending,0x0059FCD0
+BuyAuctionItem,restored_sql_verified,GameServer,GameDB00,auction-escrow.json,,0x0059FCD0
+BuyDealItem,pending,GameServer,,,pending,0x006E5300
+BuyEventItem,restored_sql_verified,GameServer,GameDB00,event-purchase.json,,0x00616EE0
+BuyFreeItem,restored_sql_verified,GameServer,GameDB00,event-purchase.json,,0x00612940
+BuyGuildItem,pending,GameServer,,,pending,0x006131D0
+BuyPersonalShopItem,pending,GameServer,,,pending,0x00702DE0
+BuyRainRandomCapsule,pending,GameServer,,,pending,0x0064E4C0
+BuyRpItem,restored_sql_verified,GameServer,GameDB00,item-use-rp-store.json,,0x00612DB0
+BuyRPRandomCapsule,pending,GameServer,,,pending,0x0064E4C0
+ChkApplyEvent,restored_sql_verified,GameServer,GameEvent,event-purchase-ledger.json,,0x00616EE0
+ChkExistCashItemStockID,pending,GameServer,,,pending,0x00618150
+ChkExistFreeItem,restored_sql_verified,GameServer,GlobalAccount,free-item-log.json,,0x0055A450 | 0x005A9C40
+ChkExistGiftStockID,restored_sql_verified,GameServer,GameDB00,stock-gift.json,,
+ChkExistsLoginEventLog,restored_sql_verified,GameServer,GameEvent,account-events.json,,0x0050C890
+ChkFirstInstall,pending,GameServer,,,pending,0x0055B3A0
+ChkGuildDailyLog,pending,GameServer | MessengerAgent,,,pending,0x004A0360 | 0x0065DAC0
+ChkGuildJoinDate,pending,GameServer,,,pending,0x00585AE0
+ChkGuildJoinMail,pending,MessengerAgent,,,pending,0x00492910 | 0x00492EC0
+ConvertRP2CarExp,restored_sql_verified,GameServer,GameDB00,core-progression.json,,0x00612420
+ConvertRP2CharacterExp,restored_sql_verified,GameServer,GameDB00,core-progression.json,,0x00611EE0
+DelCharacter,pending,GameServer,,,pending,0x00559570
+DelDealClient,pending,GameServer,,,pending,0x0058E2A0
+DelDealItem,pending,GameServer,,,pending,0x0058E2A0
+DelGuildMember,pending,GameServer,,,pending,0x00585AE0
+DelGuildPointDecreaseLog,restored_sql_verified,RaceAgent,GlobalAccount,guild-progression.json,,0x0047C910 | 0x0047CC50
+DelRoadFightData,restored_sql_verified,GameServer,GameDB00,road-fight.json,pending,0x0053DCA0
+DelRoadFightEventLogData,restored_sql_verified,GameServer,GameDB00,road-fight.json,pending,0x0053E730
+DelServiceItem,restored_sql_verified,GameServer,GlobalAccount,service-items.json,,0x005308B0 | 0x006FF7B0 | 0x006FFD00
+GetAccountDiceInfo,restored_sql_verified,GameServer,GameEvent,account-events.json,,0x00518010 | 0x00518410 | 0x0051A360
+GetAccountID2NWUserSerial,pending,GameServer,,,pending,0x005B4610
+GetAttachmentItem,restored_sql_verified,GameServer,GameDB00,reward-mail.json,627_native_attachment_list,0x005895A0
+GetAttachmentItemID,restored_sql_verified,GameServer,GameDB00,reward-mail.json,,0x005723C0
+GetAuctionIDX2Auction,restored_sql_verified,AuctionAgent,GameDB00,auction-escrow.json,,0x004146C0
+GetAuctionItemList,restored_sql_verified,AuctionAgent,GameDB00,auction-escrow.json,,0x004146C0
+GetAuctionState,restored_sql_verified,AuctionAgent,GameDB00,auction-escrow.json,,0x00415250
+GetBonusGuildSkillPoint,restored_sql_verified,MessengerAgent,GlobalAccount,guild-skills.json,,0x00495E40
+GetCarInventoryItemIDX2ItemInfo,restored_sql_verified,GameServer,GameDB00,inventory-lookup.json,pending,0x0070AD00
+GetCashChargeAmount,pending,GameServer,,,pending,0x005E67C0
+GetCashItemAmount,pending,GameServer,,,pending,0x005E6360 | 0x005E67C0
+GetCharacterEventApplyCount,restored_sql_verified,GameServer,GameEvent,event-purchase-ledger.json,,0x0060BD10
+GetCharacterID2AccountID,restored_sql_verified,GameServer,GlobalAccount,global-lookup.json,pending,0x005B4610
+GetCharacterID2GuildGroupIDX,restored_sql_verified,GameServer,GlobalAccount,global-lookup.json,pending,0x005830A0
+GetCharacterStateRename,pending,GameServer,,,pending,0x0055A450 | 0x00567980
+GetClassRaceTournamentResult,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x0041B4A0
+GetClassRaceTournamentSchedule,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x0041B4A0
+GetClassRaceTournamentTeam,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x0041B4A0
+GetCouponRewardAmount,pending,GameServer,,,pending,0x005E6E60
+GetCrashDump,restored_sql_verified,GameServer,GameStat,crash-reports.json,,0x005E7270
+GetDayReport,pending,GameServer,,,pending,
+GetFacebook,pending,MessengerAgent,,,pending,0x004B8790
+GetGameConcurrentUser,pending,GameServer,,,pending,0x005E5840 | 0x005E5D30
+GetGameDayReport,pending,GameServer,,,pending,0x005E7A00
+GetGameSummaryReport,pending,GameServer,,,pending,0x005E8080
+GetGuildHistory,restored_sql_verified,MessengerAgent,GlobalAccount,guild-history-notice.json,pending,0x0048F850
+GetGuildJoinPR,restored_sql_verified,MessengerAgent,GlobalAccount,guild-recruiting.json,,0x0049F800
+GetGuildLogo,restored_sql_verified,MessengerAgent,GlobalAccount,guild-logo.json,,0x00491930
+GetGuildMessage,restored_sql_verified,GameServer,GlobalAccount,global-lookup.json,pending,0x00583450
+GetGuildSkillList,restored_sql_verified,MessengerAgent,GlobalAccount,guild-skills.json,,0x00490D60
+GetIssueCouponIDXCouponInfo,pending,GameServer,,,pending,0x006B6A90
+GetLoginEventItem,restored_sql_verified,GameServer,GameEvent,account-events.json,,0x0050C890
+GetMotorShow,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x004256D0
+GetMotorShowCharacterLog,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x0042DDD0
+GetMotorShowDetail,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x00428670
+GetMotorShowRecommendLog,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x0042A520
+GetMotorShowRewardList,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x0042F180
+GetNoticeList,restored_sql_verified,MessengerAgent,GlobalAccount,guild-history-notice.json,pending,0x00410950
+GetNWFriendList,pending,GameServer,,,pending,
+GetQuestMissionRewardItemRate,restored_sql_verified,GameServer,GameDefinition,quest-mission-item-rate.json,,0x0069D320
+GetTimeAttackLog,restored_sql_verified,GameServer,GlobalAccount,time-attack.json,pending,0x00684550
+GetZoneTournamentApplyGuild,restored_sql_verified,MessengerAgent,GlobalAccount,zone-tournament-applications.json,,0x0046CB30
+GetZoneTournamentApplyList,restored_sql_verified,MessengerAgent,GlobalAccount,zone-tournament-applications.json,,0x0046C9D0
+GiftItem,restored_sql_verified,GameServer,GameDB00,stock-gift.json,,0x00624D20
+GiftRewardMail,restored_sql_verified,AuctionAgent | GameServer,GameDB00,reward-mail.json,seeded_with_native_SQL_and_observed_627_claims,0x0042C2E0 | 0x0042FB60 | 0x00518410 | 0x005708B0 | 0x0065DAC0 | 0x006F4A80
+GM_GetGuildLogo,restored_sql_verified,MessengerAgent,GlobalAccount,guild-logo.json,,0x00486250
+GM_SetGuildLogo,restored_sql_verified,MessengerAgent,GlobalAccount,guild-logo.json,,0x00486250
+GM_SetZoneInfo,restored_sql_verified,MessengerAgent,GlobalAccount,global-name-zone.json,,0x00486250
+GS_BuyCashCar,pending,GameServer,,,pending,0x00635020
+GS_BuyCashCharacterName,pending,GameServer,,,pending,0x006345F0
+GS_BuyCashInventory,pending,GameServer,,,pending,0x00632870
+GS_BuyCashItem,pending,GameServer,,,pending,0x00632DF0
+GS_BuyCashPersonalShop,pending,GameServer,,,pending,0x00632BF0
+GS_BuyRandomCapsule,pending,GameServer,,,pending,0x006335D0
+GS_GetCashBalance,pending,GameServer,,,pending,0x006327A0
+GS_GetLockState,pending,GameServer,,,pending,0x00631CD0
+GS_GetLockUserList,pending,CenterServer,,,pending,0x00443290
+GS_GiftCashItem,pending,GameServer,,,pending,0x006378A0
+InitFrom9You,pending,GameServer,,,pending,0x006437C0
+InitFromLocal,pending,GameServer,,,pending,0x005555C0
+InitFromME,pending,GameServer,,,pending,0x0063B6C0
+InitFromPmang,pending,GameServer,,,pending,0x00554B20
+ME_BuyCashCar,pending,GameServer,,,pending,0x0063CAF0
+ME_BuyCashCharacterName,pending,GameServer,,,pending,0x0063F3D0
+ME_BuyCashInventory,pending,GameServer,,,pending,0x0063BD90
+ME_BuyCashItem,pending,GameServer,,,pending,0x0063C310
+ME_BuyCashPersonalShop,pending,GameServer,,,pending,0x0063C110
+ME_BuyRandomCapsule,pending,GameServer,,,pending,0x0063E910
+ME_GetCashBalance,pending,GameServer,,,pending,0x0063BCC0
+ME_GiftCashItem,pending,GameServer,,,pending,0x006408E0
+MoveAttachItem2CarInventory,restored_sql_verified,GameServer,GameDB00,reward-mail.json,627_native_item_collection,0x005898E0
+MoveAttachMoney2CharacterMoney,restored_sql_verified,GameServer,GameDB00,reward-mail.json,627_native_rain_collection,0x005898E0
+MoveCarInventoryToPersonalShopInventory,pending,GameServer,,,pending,0x00702300
+MovePersonalShopInventoryToCarInventory,pending,GameServer,,,pending,0x007028C0
+MoveTradeWaitInventory,pending,GameServer,,,pending,0x0070C220
+NW_AddCashItemErrorLog,pending,CenterServer | GameServer,,,pending,0x00450420 | 0x00509040
+NW_AddGuildPlayLog,pending,GameServer,,,pending,0x00584100
+NW_BuyCashCar,pending,GameServer,,,pending,0x006150B0
+NW_BuyCashCharacterName,pending,GameServer,,,pending,0x005EC9D0
+NW_BuyCashInventory,pending,GameServer,,,pending,0x0058E2A0 | 0x006148B0
+NW_BuyCashItem,pending,GameServer,,,pending,0x00613DD0
+NW_BuyCashPersonalShop,pending,GameServer,,,pending,0x00614EA0
+NW_BuyRandomCapsule,pending,GameServer,,,pending,0x0064F2A0
+NW_GetCharacterName2CharacterInfo,pending,GameServer,,,pending,0x0055B3A0 | 0x00623250 | 0x00623A60
+NW_GetDiceState,restored_sql_verified,GameServer,GameEvent,account-events.json,,0x00518410
+NW_GetPCInventory,pending,GameServer,,,pending,0x005A9030
+NW_GiftCashItem,pending,GameServer,,,pending,0x00624FF0
+NW_SetFriendCharacterName,pending,GameServer,,,pending,0x005EC9D0
+NY_BuyCashCar,pending,GameServer,,,pending,0x00644BF0
+NY_BuyCashCharacterName,pending,GameServer,,,pending,0x006474D0
+NY_BuyCashInventory,pending,GameServer,,,pending,0x00643E90
+NY_BuyCashItem,pending,GameServer,,,pending,0x00644410
+NY_BuyCashPersonalShop,pending,GameServer,,,pending,0x00644210
+NY_BuyRandomCapsule,pending,GameServer,,,pending,0x00646A10
+NY_GetCashBalance,pending,GameServer,,,pending,0x00643DC0
+NY_GiftCashItem,pending,GameServer,,,pending,0x006489E0
+RecyclingItem,restored_sql_verified,GameServer,GameDB00,recycling-item.json,627_native_regeneration_result_durability_and_material_consumption,0x0057D890
+RepairItemRP,restored_sql_verified,GameServer,GameDB00,item-repair.json,,0x0057C910
+ReplaceDealInventoryItem,pending,GameServer,,,pending,0x0055EC20
+ResetTrackRanking,pending,RaceAgent,,,pending,0x004BF080
+RSP_DW_GetRaycityLog,pending,GameServer,,,pending,0x005E8630
+SellCarInventoryItem,restored_sql_verified,GameServer,GameDB00,core-progression.json,,0x00562A00
+SellDealItem,pending,GameServer,,,pending,0x006E60A0
+SetAntiAddictTime,pending,GameServer,,,pending,0x00605AB0
+SetApplyEventFromItem,pending,GameServer,,,pending,
+SetAuctionItem,restored_sql_verified,GameServer,GameDB00,auction-escrow.json,,0x0059F1C0
+SetBingoCardState,restored_sql_verified,GameServer,GameDB00,bingo-player.json,pending,0x005758A0 | 0x00576B00
+SetBingoReward_Item,restored_sql_verified,GameServer,GameDB00,bingo-player.json,pending,0x005758A0
+SetCarExtState,pending,GameServer,,,pending,0x005AB7A0
+SetCharacterNameForGame,restored_sql_verified,GameServer,GlobalAccount,global-name-zone.json,,0x00559DE0
+SetCharacterPassword,pending,GameServer,,,pending,0x005B3DF0
+SetCharacterTrack,restored_sql_verified,RaceAgent,GameEvent,character-track.json,pending,0x00426970
+SetClassRaceTournamentResult,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x00490BA0
+SetClassRaceTournamentSchedule,restored_sql_verified,RaceAgent,GlobalAccount,tournament-brackets.json,pending,0x00491CF0 | 0x00494140
+SetClearErrorInventory,pending,GameServer,,,pending,0x0055B3A0 | 0x00702300
+SetCrashDump,restored_sql_verified,GameServer,GameStat,crash-reports.json,,0x005AF330
+SetDealReward_Item,pending,GameServer,,,pending,0x0056FD10
+SetDecalColor,restored_sql_verified,GameServer,GameDB00,decal-colors.json,,0x0057E870
+SetDiceState,restored_sql_verified,GameServer,GameEvent,account-events.json,,0x00518410
+SetEnchantItem,pending,GameServer,,,pending,0x005806E0
+SetEventReset,pending,GameServer,,,pending,
+SetFacebook,pending,MessengerAgent,,,pending,0x004B8670 | 0x004B8790
+SetFieldRaceResult,restored_sql_verified,RaceAgent,GameDB00,field-item-race.json,,0x00448930
+SetGiftState,restored_sql_verified,GameServer,GameDB00,mail-gift-states.json,627_native_gift_read_and_hide_with_database_state,0x00572E00 | 0x0058DC60
+SetGuildJoinPR,restored_sql_verified,MessengerAgent,GlobalAccount,guild-recruiting.json,,0x004A1C20
+SetGuildLevelInfo,restored_sql_verified,MessengerAgent,GlobalAccount,guild-progression.json,,0x00494450
+SetGuildLogo,restored_sql_verified,MessengerAgent,GlobalAccount,guild-logo.json,,0x00491F20
+SetGuildMaster,pending,GameServer,,,pending,0x00586E20
+SetGuildMemberGroup,pending,GameServer,,,pending,0x005871B0
+SetGuildMessage,restored_sql_verified,GameServer,GlobalAccount,global-lookup.json,pending,0x00583710
+SetGuildNameFromItem,pending,GameServer,,,pending,0x0059C670
+SetGuildOilPrice,restored_sql_verified,MessengerAgent,GlobalAccount,guild-fuel.json,,0x0047FC90
+SetGuildOilSkill,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,guild-fuel.json,,0x004653C0 | 0x004D9070 | 0x004E4CB0
+SetGuildOilSkillExpireDate,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,guild-fuel.json,,0x00464A20 | 0x00485920 | 0x004D86D0 | 0x004E4310 | 0x0058E2A0
+SetGuildOilTax,restored_sql_verified,GameServer,GlobalAccount,guild-fuel.json,,0x0065C510 | 0x0065DAC0
+SetGuildPoint,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,guild-points-zone.json,,0x004426B0 | 0x0047C910 | 0x0048B250 | 0x00493850 | 0x00710570
+SetGuildRaceResult,restored_sql_verified,RaceAgent,GlobalAccount,guild-race-results.json,,0x004426B0 | 0x00488AC0
+SetGuildSkillImprove,restored_sql_verified,MessengerAgent,GlobalAccount,guild-skills.json,,0x00481D20
+SetIncreaseGuildMember,pending,GameServer,,,pending,0x00587530
+SetItemBonding,restored_sql_verified,GameServer,GameDB00,inventory-lookup.json,pending,0x00564620
+SetItemConversion,pending,GameServer,,,pending,0x005EF650 | 0x005EFE80 | 0x005F0D30
+SetItemRaceResult,restored_sql_verified,RaceAgent,GameDB00,field-item-race.json,,0x00448930
+SetItemUsing,restored_sql_verified,GameServer,GameDB00,item-use-rp-store.json,,0x0051D5F0 | 0x005B67B0 | 0x005B7CC0 | 0x006597B0 | 0x0065BEE0
+SetLoginEventGift,restored_sql_verified,GameServer,GameDB00,stock-gift.json,,0x0050C890
+SetMailState,restored_sql_verified,CenterServer | GameServer,GameDB00,mail-gift-states.json,627_native_mail_read_and_hide_with_database_state,0x00451320 | 0x005723C0 | 0x00589380
+SetMaxInventorySize,restored_sql_verified,GameServer,GameDB00,core-progression.json,,0x00534400
+SetMissionReward_Item,restored_sql_verified,GameServer,GameDB00,mission-item-reward.json,,0x0056FAA0
+SetMotorShow,restored_sql_verified,AuctionAgent,GameEvent,motor-show.json,,0x004245C0
+SetNoticeState,restored_sql_verified,MessengerAgent,GlobalAccount,guild-history-notice.json,pending,0x00410500
+SetQuestReward_DealItem,pending,GameServer,,,pending,0x00569B90
+SetQuestReward_InventorySize,restored_sql_verified,GameServer,GameDB00,core-progression.json,,0x00569B90
+SetQuestReward_Skill,restored_sql_verified,GameServer,GameDB00,skill-grants.json,,0x006526D0
+SetRecoveryItem,pending,GameServer,,,pending,0x005AC8B0
+SetRelaxGauge,restored_sql_verified,GameServer,GameDB00,relax-gauge.json,,0x00532A80 | 0x0055A450
+SetRentCarExpireDate,pending,GameServer,,,pending,0x00608F30
+SetRentCarLevelInfo,pending,GameServer,,,pending,0x00534E20
+SetRoadFight,restored_sql_verified,GameServer,GameDB00,road-fight.json,pending,0x0053DD90 | 0x0053E000
+SetStampBingoCell,restored_sql_verified,GameServer,GameDB00,bingo-player.json,pending,0x00576E70
+SetSystemGiftItem,restored_sql_verified,GameServer,GameDB00,stock-gift.json,seeded_with_native_SQL_and_observed_627_stock_gift,0x005AFBE0
+SetThanksPoint,restored_sql_verified,GameServer,GameDB00,thanks-points.json,,0x005708B0 | 0x006F4A80
+SetTimeAttackLog,restored_sql_verified,GameServer,GlobalAccount,time-attack.json,pending,0x006703C0
+SetTradeTargetInventory,pending,GameServer,,,pending,0x0070D100
+SetWarehousePassword,pending,GameServer,,,pending,0x0059B400
+SetZoneInfo,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,guild-points-zone.json,,0x004DCB70 | 0x004E8C50
+SetZoneTournamentApply,restored_sql_verified,MessengerAgent,GlobalAccount,zone-tournament-applications.json,,0x0046C900
+SetZoneTournamentApplyConfirm,restored_sql_verified,MessengerAgent,GlobalAccount,zone-tournament-applications.json,,0x0046CCD0
+SetZoneTournamentApplyDropout,restored_sql_verified,MessengerAgent,GlobalAccount,zone-tournament-applications.json,,0x0046CCD0
+SetZoneTournamentRound,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,zone-tournament.json,pending,0x00468040
+SetZoneTournamentRoundResult,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,zone-tournament.json,pending,0x00468040 | 0x004DC5E0
+SetZoneTournamentSchedule,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,zone-tournament.json,pending,0x00467550
+SetZoneTournamentScheduleState,restored_sql_verified,GameServer | MessengerAgent | RaceAgent,GlobalAccount,zone-tournament.json,pending,0x00467F10 | 0x004DB600 | 0x004E76E0
+sp_executesql,sql_system_procedure_verified,GameServer,GameDB00,sys.sp_executesql,,0x0058E2A0
+TradeCancel,pending,GameServer,,,pending,0x0070C220
+UndoAllSkill,restored_sql_verified,GameServer,GameDB00,skill-refunds.json,,0x006537A0
+UndoLegendSkill,restored_sql_verified,GameServer,GameDB00,skill-refunds.json,,0x00653FF0
+UndoSkillImprove,restored_sql_verified,GameServer,GameDB00,skill-refunds.json,,0x006549B0

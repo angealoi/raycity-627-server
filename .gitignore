@@ -1,0 +1,7 @@
+*.log
+*.dmp
+*.mdf
+*.ldf
+__pycache__/
+server/Agent/Race/rank/*
+!server/Agent/Race/rank/.gitkeep

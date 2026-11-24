@@ -1,0 +1,118 @@
+require "TxBase"
+
+module(..., package.seeall, TxBase.Object.inherit())
+
+function GetTeamIdFromSlotNo (self, slotNo)
+	if (self.m_raceInfo.teamCount <= 1) then
+		return slotNo + 1
+	end
+	return (slotNo % self.m_raceInfo.teamCount) + 1
+end
+
+function GetMember (self, chId)
+	return self.m_c2Member[chId]
+end
+
+function constructor (self, race, raceInfo, members)
+	self.m_race = race
+	self.m_raceInfo = raceInfo
+	self.m_memberCount = 0
+
+	local c2m = {}
+	for i = 1, #members do
+		local member = members[i]
+		member.alive = true
+		c2m[members[i].characterId] = member
+		self.m_memberCount = self.m_memberCount + 1
+	end
+
+	self.m_c2Member = c2m
+	self.m_teamPoint = {}
+	self.m_c2Rank = {}
+	self.m_finalRank = {}
+	self.m_retire = {}
+
+	return self
+end
+
+function GetMemberCount (self)
+	return self.m_memberCount
+end
+
+function GetRaceInfo (self)
+	return self.m_raceInfo
+end
+
+function GetRank (self, chId)
+	return self.m_c2Rank[chId] or 0
+end
+
+function GetTeamPoint (self, teamId)
+	return self.m_teamPoint[teamId] or 0
+end
+
+function GetMembers (self)
+	return self.m_c2Member
+end
+
+function GetRetireMembers (self)
+	return self.m_retire
+end
+
+function GetGoalInMembers (self)
+	return self.m_finalRank
+end
+
+function GetWinningTeamId (self)
+	local maxTeamId = 1
+	local maxPoint = 0
+	for i = 1, #(self.m_teamPoint), 1 do
+		if (self.m_teamPoint[i] > maxPoint) then
+			maxTeamId = i
+			maxPoint = self.m_teamPoint[i]
+		end
+	end
+	return maxTeamId
+end
+
+function ProcessRaceEvent (self, event)
+	if (event._NAME == "updateTeamPoint") then
+		self.m_teamPoint = event.teamPoint
+	end
+	if (event._NAME == "updateRank") then
+		self.m_c2Rank[event.characterId] = event.rank
+	end
+	if (event._NAME == "goalIn") then
+		for k, v in pairs(self.m_finalRank) do
+			if (v.characterId == event.characterId) then
+				return
+			end
+		end
+		local member = self:GetMember(event.characterId)
+		if (member) then
+			member.alive = false
+		end
+		local finalRankStruct = {}
+		finalRankStruct.characterId = event.characterId
+		finalRankStruct.rank = event.rank
+		finalRankStruct.time = event.time
+		self.m_finalRank[event.rank] = finalRankStruct
+	end
+	if (event._NAME == "retire") then
+		for k, v in pairs(self.m_finalRank) do
+			if (v.characterId == event.characterId) then
+				return
+			end
+		end
+		local member = self:GetMember(event.characterId)
+		if (member) then
+			member.alive = false
+		end
+		for i = 1, #(self.m_retire), 1 do
+			if (self.m_retire[i] == event.characterId) then
+				return
+			end
+		end
+		self.m_retire[#(self.m_retire) + 1] = event.characterId
+	end
+end

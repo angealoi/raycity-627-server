@@ -1,0 +1,32 @@
+require "TxBase"
+
+module(..., package.seeall, TxBase.Object.inherit())
+
+function onEvent (self, event)
+	if (event._NAME == "close") then
+		DebugMsg ("closed")
+
+		self.obj_GameRace:release()
+		self.obj_GameRace = nil
+	end
+	return self.eventDispatcher:HandleEvent(event)
+end
+
+function Message (self, message)
+	self.obj_GameRace:broadcastMessage(message)
+end
+
+function constructor (self, obj_gameRace)
+--	DebugMsg "test"
+
+	self.eventDispatcher = TxBase.EventDispatcher:new()
+	self.obj_GameRace = obj_gameRace
+
+	local threadFunc = TxRace.ThreadFunc.mainFunc
+	if (threadFunc ~= nil) then
+		local raceThread = TxBase.Thread:new()
+		raceThread:Run(threadFunc, self)
+	end
+
+	return self
+end

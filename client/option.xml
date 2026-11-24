@@ -1,0 +1,62 @@
+<options>
+
+     <graphic
+         fullscreen='false' 
+         fullScreenWidth='1024' 
+         fullScreenHeight='768' 
+         fullScreenDepth='32' 
+         windowScreenWidth='1024' 
+         windowScreenHeight='768' 
+         windowScreenDepth='16' 
+         screenHz='60' 
+         screenAdapter='0' 
+         multiSampleType='0' 
+         sightDistance='5' 
+         dwsOn='false' 
+         carCountLevel='1' 
+         carTexLevel='0' 
+         envmapLevel='3' 
+         carEffectLevel='0' 
+         carLodLevel='1' 
+         fieldLevel='0' 
+         texDetailLevel='1' 
+         lightTexDetailLevel='2' 
+         renderSignboard='true' 
+         waterReflection='false' 
+         sceneGlowOn='false' 
+         motionBlurOn='false' 
+         reflection='true' 
+         bloomLevel='2' 
+         dynLight2='1' 
+     />
+
+     <sound
+         bgmOn='true' 
+         bgmVolume='0.60' 
+         effectOn='true' 
+         effectVolume='0.60' 
+         engineOn='true' 
+         engineVolume='0.90' 
+     />
+
+     <etc
+         chatBalloon='true' 
+         fixedResOn='false' 
+         interfaceTooltipOn='true' 
+         questFavoriteOn='true' 
+         quickOptionStatus='4' 
+         useSingleCore='false' 
+         facebookOn='true' 
+         guildLogoOn='true' 
+     />
+
+     <request
+         partyInvOn='true' 
+         friendAddOn='true' 
+         guildInvOn='true' 
+         tradeAskOn='true' 
+         personalChatOn='1' 
+     />
+
+</options>
+

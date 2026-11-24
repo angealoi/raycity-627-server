@@ -1,0 +1,60 @@
+<list>
+	<equipList cellNo="11">
+		<part level="1" itemId="8529" />
+		<part level="10" itemId="8530" />
+		<part level="20" itemId="8532" />
+		<part level="30" itemId="8535" />
+		<part level="40" itemId="8539" />
+		<part level="50" itemId="8543" />
+		<part level="60" itemId="8547" />
+		<part level="70" itemId="8551" />
+		<part level="80" itemId="8555" />
+		<part level="90" itemId="8560" />
+		<part level="100" itemId="8563" />
+		<part level="110" itemId="8567" />
+		<part level="120" itemId="8571" />
+		<part level="130" itemId="8575" />
+		<part level="140" itemId="8579" />
+		<part level="150" itemId="8583" />
+		<part level="160" itemId="8587" />
+		<part level="170" itemId="8591" />
+		<part level="180" itemId="8595" />
+		<part level="190" itemId="8599" />
+	</equipList>
+	<equipList cellNo="14">
+		<part level="5" itemId="8663" />
+		<part level="25" itemId="9959" />
+		<part level="45" itemId="8667" />
+		<part level="65" itemId="9963" />
+		<part level="85" itemId="8671" />
+		<part level="105" itemId="9967" />
+		<part level="125" itemId="8675" />
+		<part level="145" itemId="9971" />
+		<part level="165" itemId="8679" />
+		<part level="185" itemId="9975" />
+	</equipList>
+	<equipList cellNo="15">
+		<part level="5" itemId="8683" />
+		<part level="25" itemId="9984" />
+		<part level="45" itemId="8687" />
+		<part level="65" itemId="9989" />
+		<part level="85" itemId="8691" />
+		<part level="105" itemId="9992" />
+		<part level="125" itemId="8695" />
+		<part level="145" itemId="9996" />
+		<part level="165" itemId="8699" />
+		<part level="185" itemId="10000" />
+	</equipList>
+	<equipList cellNo="16">
+		<part level="5" itemId="8703" />
+		<part level="25" itemId="10004" />
+		<part level="45" itemId="8707" />
+		<part level="65" itemId="10008" />
+		<part level="85" itemId="8711" />
+		<part level="105" itemId="10012" />
+		<part level="125" itemId="8715" />
+		<part level="145" itemId="10016" />
+		<part level="165" itemId="8719" />
+		<part level="185" itemId="10020" />
+	</equipList>
+</list>
