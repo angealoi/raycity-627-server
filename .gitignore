@@ -5,3 +5,17 @@
 __pycache__/
 server/Agent/Race/rank/*
 !server/Agent/Race/rank/.gitkeep
+
+# native627 빌드 산출물·실행 흔적
+native627/build/
+native627/smoke/
+native627/backup-original/
+native627/dist/pinned-*/
+native627/dist/launcher/log/
+native627/dist/launcher/rc627server.ini
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.pyc
+*.before-*

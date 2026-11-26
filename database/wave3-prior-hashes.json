@@ -1,0 +1,522 @@
+{
+ "GameDB00.SetCharacterMoney": {
+  "sha256": "6a8640a71ebae1e2df984053ba4cf765e4deada0c890ad0d92cf0cbbe56c002a",
+  "file": "money-types627"
+ },
+ "GameDB00.SetCharacterMileage": {
+  "sha256": "640db6a871d998806547bc3d47ebf19b05dac18676b2c574282b7adeb3bc8b84",
+  "file": "money-types627"
+ },
+ "GameDB00.SetCarMileage": {
+  "sha256": "c4da40956b411283ab39eb91fefb8ade723d1ec05e80da2a5e2990b6a5d8192c",
+  "file": "money-types627"
+ },
+ "GameDB00.SetCharacterStartPos": {
+  "sha256": "9bd11fc9b4dd1dbe5e149f50c14123bf7198f84582ed8fe94d38fbabc6852ba6",
+  "file": "money-types627"
+ },
+ "GlobalAccount.RC627_CashSpend": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.RC627_CashRecord": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.RC627_PublisherResolve": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.AS_GetCashBalance": {
+  "sha256": "f19b13b288f74c1cc163e9bbb85fa715952dda24e1a1b7c701758ee05a908677",
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.GS_GetCashBalance": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.ME_GetCashBalance": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.NY_GetCashBalance": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.ChkExistCashItemStockID": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.NW_AddCashItemErrorLog": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.AS_BuyCashCharacterName": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.GS_BuyCashCharacterName": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.ME_BuyCashCharacterName": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.NW_BuyCashCharacterName": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.NY_BuyCashCharacterName": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.AddAccount": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.InitFromLocal": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.InitFromPmang": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.InitFromME": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.InitFrom9You": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.GS_GetLockState": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.GetAccountID2NWUserSerial": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.NW_GetCharacterName2CharacterInfo": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.NW_SetFriendCharacterName": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.GetNWFriendList": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.AddRoadFightLog": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.RC627_CashCharge": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.RC627_CashBalanceOf": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.RC627_GrantCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.GS_BuyCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.GS_BuyCashPersonalShop": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.GS_BuyCashInventory": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.GS_BuyCashCar": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.ME_BuyCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.ME_BuyCashPersonalShop": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.ME_BuyCashInventory": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.ME_BuyCashCar": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NW_BuyCashPersonalShop": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NW_BuyCashInventory": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NY_BuyCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NY_BuyCashPersonalShop": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NY_BuyCashInventory": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NY_BuyCashCar": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.AS_GiftCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.GS_GiftCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.ME_GiftCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NW_GiftCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.NY_GiftCashItem": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameDB00.AS_BuyCashInventory": {
+  "sha256": "3e809aa34a7f52e5b4662f4b6fc4e3e63329da65973cdf3822f392ab5e91b2e9",
+  "file": "worklist-new627-a"
+ },
+ "GameEvent.AS_BuyRandomCapsule": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameEvent.GS_BuyRandomCapsule": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameEvent.ME_BuyRandomCapsule": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameEvent.NW_BuyRandomCapsule": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameEvent.NY_BuyRandomCapsule": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameEvent.BuyRainRandomCapsule": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameEvent.BuyRPRandomCapsule": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameStat.ChkFirstInstall": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GameCoupon.GetIssueCouponIDXCouponInfo": {
+  "sha256": null,
+  "file": "worklist-new627-a"
+ },
+ "GlobalAccount.Login": {
+  "sha256": "01d39d0bfeb3f7a9df7c85df931225bd88216ed63369780e2ac6d444cb2c3ddf",
+  "file": "stub-impl627"
+ },
+ "GlobalAccount.LogOut": {
+  "sha256": "83c998b92fcadcb792be83b384e4adf8a7dc348b95420fb7d1bad5645d5de2a8",
+  "file": "stub-impl627"
+ },
+ "GlobalAccount.SetAntiAddictTime": {
+  "sha256": "b4a9bbfd559d07032b4a17a7b85335ec8af8a46a53744fb18a05b14e6743251f",
+  "file": "stub-impl627"
+ },
+ "GlobalAccount.GetBonusTime": {
+  "sha256": "83ecc8841c6a452a58c52a4f3914884c73ff8c3cd3a3ca975d0902dcc0704cca",
+  "file": "stub-impl627"
+ },
+ "GlobalAccount.GetIPList": {
+  "sha256": "4513ff39deadb7b4a227ae32dbb82513d8d2ba35119117e1dd3f3df4a74fc8c7",
+  "file": "stub-impl627"
+ },
+ "GlobalAccount.RecoveryGuildPointDecrease": {
+  "sha256": "d9a3d70ea94c39d2b816c261a80a89763ad5695a9304c23b29df54673f06945f",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetCarSkill": {
+  "sha256": "22933efae16ae3b6778bb8137222a203061257a3c00e14e4d92fce36777caf89",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetCountryRelease": {
+  "sha256": "1b040cdb92a82e523bac65041dbccd87cf19068fcc115af3a5d56177b307a1cc",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetDealItemList": {
+  "sha256": "4599bf060800c79f689ba3ff0f251394ee85932d62b7c10c8b16c94e29482c04",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetDealItemReward": {
+  "sha256": "3d5a7f107c91793ef04c70df2a9fb0155b456f1d27e03cad3728c5704a780ca1",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetDealSellItemList": {
+  "sha256": "51691f715c1ad3c3ea55824084a78d1d59f6cd0967f1e9a8910e1cdd2b765b83",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetDealShopList": {
+  "sha256": "9cdbdb015db0bb2d854c427b248f5e5eab233ae0864934aad4b9a69ed4dea2fe",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetDealShopPolList": {
+  "sha256": "017042801fc7bf569500d8c1c0a821fac202fe87c2d30dcc138f3f8d2db653c7",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetOJTLevelRatioList": {
+  "sha256": "de9eb117e6310d04690693487734964a6f3296104c82752e3490dfcc71bb8661",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetJunctionList": {
+  "sha256": "7e55eab9467fcf9858c1f62a86d234cd797136688bb6f9df9bc289f368bf4f02",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetJunctionChainList": {
+  "sha256": "6a7febd9db173a70e1a423bd78d871717e1d58e38be9e4ee62df424b4aa3b475",
+  "file": "stub-impl627"
+ },
+ "GameDefinition.GetJunctionSpline": {
+  "sha256": "6d2703f5cb43f18907858cd9b16661223ee8aaf1caaea0cb26afe9452e97ef2b",
+  "file": "stub-impl627"
+ },
+ "GameDB00.RC627_AddAbilityPoint": {
+  "sha256": null,
+  "file": "stub-impl627"
+ },
+ "GameDB00.AddAbilityPoint": {
+  "sha256": "57c28b5a5023094838d2cd4018a3d83b80325932f14cff727eea237f7ea2d4a5",
+  "file": "stub-impl627"
+ },
+ "GameDB00.AddAbilityPointFromQuest": {
+  "sha256": "e350d27fe57232ec54c8f4eac3f10247e89bfe872c34fa37864a2375586a4bce",
+  "file": "stub-impl627"
+ },
+ "GameDB00.AddMission": {
+  "sha256": "2c3c3c385ea8571075e433a044f404cb032ae36f3856931a7d161e5669813737",
+  "file": "stub-impl627"
+ },
+ "GameDB00.SetTutorialLog": {
+  "sha256": "2818e2a2ec99fa2c0d24e23236698a8c965443640c1a3578fd743c1a96955720",
+  "file": "stub-impl627"
+ },
+ "GameDB00.SetGameOption_Tip": {
+  "sha256": "51fcbc0fdf84660836aaa8665f4ec264017331052a4d528e2e54f722cdfafbea",
+  "file": "stub-impl627"
+ },
+ "GameDB00.SetInventoryErrorState": {
+  "sha256": "44f5a51d2975f6d5bef1d5dbe7301a7b32ddd9dce9ea3dcc9d485562a3039be0",
+  "file": "stub-impl627"
+ },
+ "GameDB00.LeaveGame": {
+  "sha256": "9eb03d33697a4a6342e35430efee57e783caa66ba21f619d8c33ad4cec478d9f",
+  "file": "stub-impl627"
+ },
+ "GameDB00.GetCharacterStateRename": {
+  "sha256": "c06d559cecd87c5909b6b88c708596d1d04123a80131b09caa1b55d2bbebb8bf",
+  "file": "stub-impl627"
+ },
+ "GameDB00.ChkExistCarID": {
+  "sha256": "38e00dc7be2b8495be4d43c5cc3caa938c259d010d188f1e2922baa368a48069",
+  "file": "stub-impl627"
+ },
+ "GameDB00.DelExpireRentCar": {
+  "sha256": "e97023294f90b5fc2dcdab885ceb398e638e543d499378039d4ca616ea1f6251",
+  "file": "stub-impl627"
+ },
+ "GameDB00.GetDealClientList": {
+  "sha256": "71d6de57ea58833a4b1392f684fadfe52c063af4f49d3faddce92eeb0f344a80",
+  "file": "stub-impl627"
+ },
+ "GameDB00.SetQuestReward_DealClient": {
+  "sha256": "e32642f1bdcd69024b18fee3ccaa5613fcfdb727c3a5e469868d1b9b6088cef9",
+  "file": "stub-impl627"
+ },
+ "GameDB00.GetDealItemList": {
+  "sha256": "fd1caafd101c9dbb56957de94504ab81278e20969784376df8434c75b1e04f6e",
+  "file": "stub-impl627"
+ },
+ "GameDB00.GetDealInventory": {
+  "sha256": "a2d29f47c42f3717d7b4dc83ab31a3517a89e80b0a69782e5c5590fa361b4ef0",
+  "file": "stub-impl627"
+ },
+ "GameDB00.AddSkillUsingWithMoney": {
+  "sha256": "f84cbd9b6d38995aea8ca5c77eb1e59f7da3a6f921d49893d7bdd935274af458",
+  "file": "stub-impl627"
+ },
+ "GameDB00.ChkExistRandomCapsuleReward": {
+  "sha256": "fe97c3d1045211feaeef8ea153a3d92bfea08f29091b50083035de87cb06a90d",
+  "file": "stub-impl627"
+ },
+ "GameDB00.SetCapsuleReward_Item": {
+  "sha256": "149dcd4a24d0b8fd62c78c56f2d64424f3d5ad324ee1c367d041bef9954fe83e",
+  "file": "stub-impl627"
+ },
+ "GameDB00.GetAuctionSellLog": {
+  "sha256": "17cd2df4c76258a3a547c8697220e56f561d8ac773e25985344dddba8bc39b3b",
+  "file": "stub-impl627"
+ },
+ "GameDB00.GetAuctionBuyLog": {
+  "sha256": "3aaee8ba6318e56b0f826bf6eae3dcf8657e3a98e1fb2a27a265bd19fa3aafe9",
+  "file": "stub-impl627"
+ },
+ "GameDB00.SetUseCoupon": {
+  "sha256": "dcdb2a318d62fa2fba98f7dc782bea2eb7d864349833280b198ef251d5a7a6c5",
+  "file": "stub-impl627"
+ },
+ "GameEvent.GetRandomCapsuleRewardList": {
+  "sha256": "ff95d84ba5904d14afd51a7629cb3f07b768f31ec943aee840885670d47af2f4",
+  "file": "stub-impl627"
+ },
+ "GameEvent.DelRandomCapsuleReward": {
+  "sha256": "c70c0271b1978f71c9d32da8de3fc079e0ea0ba82080181dda71fcaa9fecdd73",
+  "file": "stub-impl627"
+ },
+ "GameEvent.GetRandomCapsuleCount": {
+  "sha256": "d72edc4e2dc13f3fca249ad40184c8170af17eb612e405082629a074343fc26e",
+  "file": "stub-impl627"
+ },
+ "GameEvent.InitRandomCapsuleMachine": {
+  "sha256": "9edea1251574c5d2303a1f8bc30b522bcab31743581342115bbd0ce1fa43dccf",
+  "file": "stub-impl627"
+ },
+ "GameStat.UpdateGameDayReport": {
+  "sha256": "5dfdfa63e369c2eaba2916fa19fb4257fab5a7e49aa29193a95140c08335a83b",
+  "file": "stub-impl627"
+ },
+ "GameStat.UpdateGameSummaryReport": {
+  "sha256": "6a3e8c871b5bfe50100507e2c3539225103e2522a827fd0c2bb22b3f9aef1a23",
+  "file": "stub-impl627"
+ },
+ "GlobalAccount.GetCashChargeAmount": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GlobalAccount.GetCashItemAmount": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameDB00.SetApplyEventFromItem": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameDB00.SetItemTransformExpireDate": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameEvent.GetCouponRewardAmount": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameEvent.ResetTrackRanking": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameEvent.SetEventReset": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameStat.GetGameConcurrentUser": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameStat.GetGameDayReport": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameStat.GetDayReport": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameStat.GetGameSummaryReport": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GameStat.RSP_DW_GetRaycityLog": {
+  "sha256": null,
+  "file": "worklist-new627-b"
+ },
+ "GlobalAccount.GS_GetLockUserList": {
+  "sha256": null,
+  "file": "worklist-new627-c"
+ },
+ "GlobalAccount.UndoGuildSkill": {
+  "sha256": null,
+  "file": "worklist-new627-c"
+ },
+ "GlobalAccount.UndoAllGuildSkill": {
+  "sha256": null,
+  "file": "worklist-new627-c"
+ },
+ "GlobalAccount.UndoGuildSkillImprove": {
+  "sha256": null,
+  "file": "worklist-new627-c"
+ },
+ "GameEvent.AddFacebook": {
+  "sha256": null,
+  "file": "worklist-new627-c"
+ },
+ "GameEvent.GetFacebook": {
+  "sha256": null,
+  "file": "worklist-new627-c"
+ },
+ "GameEvent.SetFacebook": {
+  "sha256": null,
+  "file": "worklist-new627-c"
+ },
+ "GameDefinition.GetNpcResList": {
+  "sha256": "402e0cfb3fb28ccd173b367f120a935cf9fca6b7b9ebe88c5ad2eb9267dd6062",
+  "file": "quest-mission-sample627"
+ },
+ "GameDefinition.GetQuestNPCSlotList": {
+  "sha256": "c432620464f7ff32312c201a4956c5a5d3ee086a53230e64fa9c2c5e3512d268",
+  "file": "quest-mission-sample627"
+ },
+ "GameDefinition.GetMissionOJTList": {
+  "sha256": "8743e16fcc30016eab3589dacd1ecf672fa7b58cd8015f14a4fd2f790cadcf36",
+  "file": "quest-mission-sample627"
+ },
+ "GameDefinition.GetAreaList": {
+  "sha256": "79ccd3e0efda1ae2e01c2c44a06188fe5f78b6637f4761bd7e98f1dcb83215e6",
+  "file": "quest-mission-sample627"
+ },
+ "GameDB00.BuyPersonalShopItem": {
+  "sha256": "688986e5aa21925982bdd34f02bbecfac909f9cf1e36b19d2dc9a0926aac9c4d",
+  "file": "live-fixes627c"
+ },
+ "GameDefinition.GetBlockKeywordList": {
+  "sha256": "d6cce6cdf4824cdc68917183a7e36bb09e7be2d4cf3267bc5ac0e6ba4654dcf6",
+  "file": "quest-mission-sample627"
+ }
+}

@@ -135,10 +135,7 @@ ALTER PROCEDURE dbo.SetSkillUsingCancel
 AS
 BEGIN
     SET NOCOUNT ON;
-    SET @Result=1;
-    IF @AffectRemainTick<0 RETURN;
-    UPDATE dbo.SkillUsingInfo
-    SET AffectRemainTick=CASE WHEN AffectRemainTick>@AffectRemainTick THEN @AffectRemainTick ELSE AffectRemainTick END
+    SET @Result=0;
+    DELETE dbo.SkillUsingInfo
     WHERE CharacterID=@CharacterID AND SkillUsingIDX=@SkillUsingIDX;
-    IF @@ROWCOUNT=1 SET @Result=0;
 END;

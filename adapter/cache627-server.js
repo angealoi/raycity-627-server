@@ -73,10 +73,16 @@ rpc.exports.installstock = function (converted) {
     send({ point: "stock_cache_ready", cache: stockCacheId, fragments: current.length, wire_bytes: output.length });
 };
 
+// 0x6D48F0 rebuilds the cache objects. Its only caller (0x6CECA0, reached from 0x4E7BD0) is the one-shot
+// server initialization: it ends with a `__debugbreak` if the "already initialized" flag (0x96424C) was
+// set, so a second rebuild would stop the server itself. The converted cache is therefore not reinstalled
+// here (converting from the script thread while the game thread rebuilds the fragment vector could read
+// freed memory); the invalidation is only reported, and connections then receive the native 580 cache.
 Interceptor.attach(va(0x6d48f0), {
     onEnter() {
         stockFrames.clear();
         originalStock = [];
+        send({ point: "stock_cache_invalidated", cache: stockCacheId });
     }
 });
 

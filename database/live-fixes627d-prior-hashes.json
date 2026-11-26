@@ -1,0 +1,34 @@
+{
+ "GlobalAccount.AddCharacter": {
+  "sha256": "024eef7426d3b0931d2e6026940a59c85e02665fd5aa1d0694a9fbf8f7e700d0",
+  "file": "live-fixes627d"
+ },
+ "GlobalAccount.GetCashItemAmount": {
+  "sha256": "dd011ad24d5e9867daacf7d0a9dcce410cec4bfa62ba182985dbc72e0e4351e2",
+  "file": "live-fixes627d"
+ },
+ "GameDB00.GetCarInventoryList": {
+  "sha256": "26dc49482104b20ab909bda920ccf156789456f43555bc70a96eae8eaec8410b",
+  "file": "live-fixes627d"
+ },
+ "GameDB00.GetInventoryItem": {
+  "sha256": "bf421de43c8651539b439bd7c3109cba3828c8c144b10ddacea6b57d565cbebf",
+  "file": "live-fixes627d"
+ },
+ "GameDB00.SetMaxInventorySize": {
+  "sha256": "8c7ebf31c2321fe015a4cba99f83aa77a194d6b888f58b99abfc929835a9014d",
+  "file": "live-fixes627d"
+ },
+ "GameDB00.GiftItem": {
+  "sha256": "b8006ed8a7e842112cc0a25656aa54f30f4d2c5f2b10172e2f1c08f80bb68610",
+  "file": "live-fixes627d"
+ },
+ "GameDB00.SetLoginEventGift": {
+  "sha256": "ea1ff52b15c2e77ecfd0429b46c9d9139dc0eaede545280c19115d12e8997c69",
+  "file": "live-fixes627d"
+ },
+ "GameDB00.SetSystemGiftItem": {
+  "sha256": "03db72d6c5991443654f56987b9ffadc9fe9621ea186c3047dee57ea3fe87740",
+  "file": "live-fixes627d"
+ }
+}

@@ -1,0 +1,66 @@
+{
+  "generated": "2026-11-24T20:35:30",
+  "import_function": "rc627_anchor",
+  "files": {
+    "GameServer": {
+      "dll": "rc627gs.dll",
+      "original_source": "server/GameServer/GameServer.exe",
+      "original_sha256": "b92aadda01e59039ea66f0120c71350c9e916ad988883cfb02be40b7de3431ce",
+      "original_size": 5860352,
+      "patched_sha256": "7e8ab364d531a2bbaecdb901d0abe2955c7860acea0f4b0a0ee643f5442a1d6a",
+      "patched_size": 5860864
+    },
+    "RaceAgent": {
+      "dll": "rc627ra.dll",
+      "original_source": "server/Agent/Race/RaceAgent.exe",
+      "original_sha256": "80906b3b30b7c797feca8814faf8d312f94d4480c4d1a913c160924c47c1c410",
+      "original_size": 4235264,
+      "patched_sha256": "f9ac7829704f1d809073a9d009bb1783f018bbc836f0080f0bc9000999e17116",
+      "patched_size": 4239360
+    },
+    "AuctionAgent": {
+      "dll": "rc627aa.dll",
+      "original_source": "server/Agent/Auction/AuctionAgent.exe",
+      "original_sha256": "bf9794b283b449e908eb6f6152cbdb1fe222d82a90da0e901a2ca350d00f2e1a",
+      "original_size": 3100672,
+      "patched_sha256": "d2093758bd772cd3ceb06ae5653946b30990f135e73a887d55a2fca0ab144f2b",
+      "patched_size": 3104768
+    },
+    "TrafficAgent": {
+      "dll": "rc627ta.dll",
+      "original_source": "server/Agent/Traffic/TrafficAgent.exe",
+      "original_sha256": "f2ca41b23a8dc4e167484fe5c2b02dabbd0f253fd871e6f7d29f0f5d39e6dbd6",
+      "original_size": 3037696,
+      "patched_sha256": "5e5cd6f6d654b8aed95835ea559b839d685874711bd13e73099d7d723dab487b",
+      "patched_size": 3038208,
+      "added": "2026-11-25"
+    },
+    "MessengerAgent": {
+      "dll": "rc627ma.dll",
+      "original_source": "server/Agent/Messenger/MessengerAgent.exe",
+      "original_sha256": "32438056f1dbc42c56e77ed9fe0fc03ea9e5fddcd462843c843dc068c6603a83",
+      "original_size": 3448832,
+      "patched_sha256": "b329e8c080a2b712c3b9c28b79c1a5fdeddb542e48f9d2c58d79057cbcced2b7",
+      "patched_size": 3452928,
+      "added": "2026-11-25"
+    },
+    "ChatAgent": {
+      "dll": "rc627ca.dll",
+      "original_source": "server/Agent/Chat/ChatAgent.exe",
+      "original_sha256": "0dcaffdb2b133d4ebd8618e9108976c7266257a9887a89e6652820c29f4a6f1b",
+      "original_size": 2842624,
+      "patched_sha256": "9c5024e2e66a2bbdb351e1739c6d2e8ccae17211189755770dbeeb44ea57c601",
+      "patched_size": 2846720,
+      "added": "2026-11-25"
+    },
+    "CenterServer": {
+      "dll": "rc627cs.dll",
+      "original_source": "server/CenterServer/CenterServer.exe",
+      "original_sha256": "108d5075342a2a14e2cf0a8a06a6a129de7b8611a5560110eb748ce948c69e4d",
+      "original_size": 828928,
+      "patched_sha256": "533956f1328629aac76bbdbd0f9ed049b0b13d03143d5c72430eeb8b58d34374",
+      "patched_size": 829440,
+      "added": "2026-11-25"
+    }
+  }
+}

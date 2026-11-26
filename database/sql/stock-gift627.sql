@@ -33,7 +33,7 @@ BEGIN
     SET NOCOUNT ON;
     SELECT GiftIDX,FromCharacterID,SenderName,StockID,GiftMessage,GiftValue,GiftState,CreateDate
     FROM dbo.RC627_StockGift
-    WHERE CharacterID=@CharacterID AND GiftState IN(1,3)
+    WHERE CharacterID=@CharacterID AND GiftState IN(1,2,3)
     ORDER BY GiftIDX DESC;
 END;
 GO
@@ -42,7 +42,7 @@ AS
 BEGIN
     SET NOCOUNT ON;
     SET @Result=CASE WHEN EXISTS(
-        SELECT 1 FROM dbo.RC627_StockGift WHERE CharacterID=@CharacterID AND StockID=@StockID AND GiftState IN(1,3)
+        SELECT 1 FROM dbo.RC627_StockGift WHERE CharacterID=@CharacterID AND StockID=@StockID AND GiftState IN(1,2,3)
     ) THEN 1 ELSE 0 END;
 END;
 GO

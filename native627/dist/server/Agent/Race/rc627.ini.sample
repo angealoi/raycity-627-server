@@ -1,0 +1,47 @@
+; rc627ra.dll 0.2.0 - optional settings. Copy to rc627.ini next to RaceAgent.exe. Without the file everything is on,
+; which is what a deployment runs. Comments must be on their own line.
+; The switches exist only to isolate a problem while debugging, or to run next to the Frida prototype
+; (race627-agent.js converts race_result, match_member and match_fee: switch those off here, or do not arm it).
+; They are not a way to configure the server: a 627 client needs all of them.
+
+[features]
+; C19  race result record +u16 (PcRaceVictoryInfo, PcRaceResult, PcRaceResult_Match)
+race_result=1
+; C20  match member +u32 x4 (PcMatchInfo, PcMatchGroupResult, PcMatchGroupResult_Tournament, PcRaceResult_Match)
+match_member=1
+; C21  PqNotifyMatchFee +u8
+match_fee=1
+; C16  PcAddNpc entry 6 bytes
+npc=1
+; D05  DestinationItem +u16 (PcPveCreateDest)
+destination=1
+; rooms without reward cards: PcRaceResult is sent 5 s after PcRaceVictoryInfo (the 580 code sends the victory packet
+; twice and the 627 client then never reaches its result screen)
+no_choice_result=1
+; feature 36  character / car experience of a normal race (arbitrary rule: RP x3 / RP x2)
+race_exp=1
+; E13, feature 04  match reward choice: PcRaceChooseMatchReward / PqRaceChooseMatchReward (arbitrary rules)
+match_reward=1
+; E17  PcRoomIncreaseSp +10 for the first racer through a checkpoint (arbitrary rule)
+room_sp=1
+; E16  PcPveTeamRank after every PcPveRank (arbitrary rule)
+pve_team_rank=1
+; E18  PcGameRoomAddRmObject / PcGameRoomMessageRmObject classes (registered; nothing sends them yet)
+room_objects=1
+; I07  Win32FileHandle::Write: the two int3 become nop
+file_write_trap=1
+; I02  the two SetSystemTime calls are removed (the agent no longer sets the machine's clock)
+system_time=1
+; G07, G08  bounds of the OcParamCar / OcParamMovCar readers
+decode_guard=1
+; I09 (PqCheatCode is ignored) has no switch.
+
+[test]
+; TEST AID, not a 627 feature and not configuration (rc627ra 0.5.0). Default 1 (also without this file): the speed
+; and clock checks of the race work as always and nothing is patched for them.
+; 0 = TEST MODE: "Speed Hack Found" (over 500 km/h after 30 s) and "Checkpoint speedhack suspected" (client time
+; ahead of the server) of PqRaceCheckPoint and PqRaceGoalIn count as passed. In rc627_ra.log: "TEST MODE: anti-cheat
+; checks disabled (4 sites)" at start, "anticheat off: skipped <check>" for the first 5 skips of every check.
+; The order of checkpoints / laps is a rule of the protocol and is still required (all laps must be sent).
+; Never run a server that players reach with anticheat=0. Ready-made file: rc627.ini.test (copy it as rc627.ini).
+;anticheat=1

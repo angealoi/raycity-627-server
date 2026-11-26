@@ -37,15 +37,23 @@ BEGIN
     SET NOCOUNT ON;
     SELECT @AuctionIDX=0,@RetMoney=0,@Result=1;
     IF @Duration NOT IN(12,24,48) OR @SellPrice<=0 OR @ItemAmount NOT BETWEEN 1 AND 10 RETURN;
-    DECLARE @Factor int=@Duration/12,@Rate bigint=CONVERT(bigint,@SellPrice)*(@Duration/12)/100;
-    IF @Tax<>CASE WHEN @Rate<300*@Factor THEN 300*@Factor ELSE @Rate END RETURN;
+    -- The 580 client charges max(price*f/100,300*f) (f=1,2,4 for 12/24/48h); the 627 KR client charges
+    -- max(price/100,300) whatever the duration. Either amount is accepted and @Tax is what is debited.
+    DECLARE @Factor int=@Duration/12,@Found int;
+    DECLARE @Legacy bigint=CONVERT(bigint,@SellPrice)*@Factor/100,@Domestic bigint=CONVERT(bigint,@SellPrice)/100;
+    SELECT @Legacy=CASE WHEN @Legacy<300*@Factor THEN 300*@Factor ELSE @Legacy END,
+           @Domestic=CASE WHEN @Domestic<300 THEN 300 ELSE @Domestic END;
+    IF @Tax<>@Legacy AND @Tax<>@Domestic RETURN;
     DECLARE @Own bit=CASE WHEN @@TRANCOUNT=0 THEN 1 ELSE 0 END;
     IF @Own=1 BEGIN TRANSACTION;
     ELSE SAVE TRANSACTION AuctionRegistration;
     BEGIN TRY
         SELECT @RetMoney=CharacterMoney FROM dbo.RC_CharacterInfo WITH(UPDLOCK,HOLDLOCK)
         WHERE CharacterID=@CharacterID AND CharacterName=@CharacterName AND GarageIDX=@CarInventoryIDX;
-        IF @@ROWCOUNT=1 AND @RetMoney>=@Tax
+        SET @Found=@@ROWCOUNT;
+        IF @Found=1 AND @RetMoney<@Tax
+            SET @Result=2;
+        ELSE IF @Found=1
         BEGIN
             DECLARE @Rows TABLE(InventoryItemIDX bigint PRIMARY KEY);
             DECLARE @End smalldatetime=DATEADD(hour,@Duration,GETDATE());

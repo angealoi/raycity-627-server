@@ -10,15 +10,20 @@ const eventVisits = new Map();
 let visitSequence = 0;
 let databaseSequence = 0;
 
+function isClientConnection627(connection) {
+    return connection.readPointer().equals(clientSocketTable) &&
+        connection.add(connectionVersion).readU32() === 627;
+}
+
+// Every 627 account is handled the same way. The store checks in SQL that the (account, character)
+// pair exists before it records anything, so no per-account allow list is needed here.
 function playEventCharacter(connection) {
-    if (!connection.readPointer().equals(clientSocketTable) ||
-        connection.add(connectionVersion).readU32() !== 627 || connection.add(4012).readU8() !== 0)
+    if (!isClientConnection627(connection) || connection.add(4012).readU8() !== 0)
         return null;
     const account = connection.add(0xa60).readU32();
     const networkId = connection.add(0xa6c).readU32();
     const character = connection.add(0xaa4).readU32();
-    return (networkId !== 0 && character !== 0 && playEventAccounts.has(account))
-        ? {account, character} : null;
+    return (networkId !== 0 && character !== 0) ? {account, character} : null;
 }
 
 function requestPlayEventData(point, visit, eventId) {
@@ -83,15 +88,15 @@ Interceptor.attach(va(0x004024d0), {
         const input = inputConnections.get(this.threadId);
         if (!input || input.version !== 627)
             return;
-        const visit = eventVisits.get(input.connection.toString());
-        const identity = visit && playEventCharacter(input.connection);
-        if (!identity || identity.character !== visit.character || identity.account !== visit.account)
+        // The frame is translated for every 627 client connection, with or without a recorded field
+        // visit: an unknown stamp would make the transport close the connection. The packet handler
+        // below consumes requests that no visit can answer.
+        if (!input.connection.readPointer().equals(clientSocketTable))
             return;
         const stream = args[0].add(16).readPointer();
         const start = stream.add(4).readPointer();
         const end = stream.add(8).readPointer();
-        if (end.sub(start).toInt32() !== 8 || start.readU32() !== playEventRequest ||
-            start.add(4).readU32() !== helpKeyEvent)
+        if (end.sub(start).toInt32() !== 8 || start.readU32() !== playEventRequest)
             return;
         this.input = input;
         input.readingPlayEvent = true;
@@ -132,8 +137,14 @@ Interceptor.replace(packetHandlerAddress, new NativeCallback((connection, packet
         packet.add(16).readU32() !== playEventRequest)
         return ordinaryPacketHandler(connection, packet);
     const eventId = packet.add(20).readU32();
-    if (!eligible || eventId !== helpKeyEvent)
+    if (!isClientConnection627(connection))
         return ordinaryPacketHandler(connection, packet);
+    if (!eligible || eventId !== helpKeyEvent) {
+        // A 627 request that has no field visit or names an event other than the help key: consume it without a database
+        // lookup or reply, so it cannot reach a handler that does not know the 627-only stamp.
+        send({point:"play_event_request_consumed", event_id:eventId, has_visit:Boolean(visit)});
+        return releasePacket(packet);
+    }
 
     try {
         if (requestPlayEventData("record_play_event", visit, eventId) === true)
@@ -143,5 +154,8 @@ Interceptor.replace(packetHandlerAddress, new NativeCallback((connection, packet
     }
     return releasePacket(packet);
 }, "int", ["pointer", "pointer"], "thiscall"));
+
+if (typeof adapterReplaced627 !== "undefined")
+    adapterReplaced627.push(packetHandlerAddress);
 
 send({state:"play_event_compat_ready"});

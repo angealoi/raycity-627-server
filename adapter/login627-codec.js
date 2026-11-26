@@ -1,5 +1,15 @@
 "use strict";
 
+// A well-formed 627 body whose content the 580 server cannot represent. The launcher drops that one
+// packet through the transport's own "length mismatch" path and keeps the connection open, unlike a
+// malformed body, which still makes the native reader fail.
+class Unsupported627Packet extends Error {
+    constructor(message) {
+        super(message);
+        this.name = "Unsupported627Packet";
+    }
+}
+
 // Input starts after the opcode. Preserve the shared username/password fields
 // and reject incomplete or overlong bodies before calling the 580 reader.
 function normalizeLogin627(input) {
@@ -73,7 +83,7 @@ function normalizeNewCharacter627(input) {
         throw new Error("unexpected 627 character equipment length");
     for (let offset = legacyEnd; offset < bytes.length; offset += 4) {
         if (view.getUint32(offset, true) !== 0)
-            throw new Error("627-exclusive starter equipment requires server persistence");
+            throw new Unsupported627Packet("627-exclusive starter equipment requires server persistence");
     }
     return bytes.subarray(0, legacyEnd);
 }
@@ -126,10 +136,10 @@ function normalizeQuestReward627(input) {
     if (bytes.length !== flagsOffset + count + 1)
         throw new Error("invalid 627 quest reward option count");
     if (bytes[bytes.length - 1] !== 0)
-        throw new Error("627 automatic quest completion requires its own reward handler");
+        throw new Unsupported627Packet("627 automatic quest completion requires its own reward handler");
     return bytes.subarray(0, bytes.length - 1);
 }
 
 if (typeof module !== "undefined")
-    module.exports = { normalizeLogin627, normalizeNewCharacter627, normalizeChangeStage627,
+    module.exports = { Unsupported627Packet, normalizeLogin627, normalizeNewCharacter627, normalizeChangeStage627,
         normalizeBuyCar627, normalizeQuestReward627 };

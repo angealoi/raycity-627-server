@@ -9,11 +9,53 @@ const channelListType = phaseVa(0x008d72a4);
 const listWriters = new Map();
 let listRequestSequence = 0;
 
+// Machine code of the selector stub (placeholders are the four-byte constants patched in below).
+// The stub is written once per server process and outlives the script that created it.
+const selectorCode = [
+    0x9c, 0x52,                       // pushfd, push edx
+    0x8b, 0x54, 0x24, 0x0c,           // mov edx, [esp+12] (packet)
+    0x81, 0x3a, 0, 0, 0, 0,           // cmp dword [edx], bytePacketType
+    0x75, 0x13,                       // jne legacy
+    0x81, 0x7a, 0x10, 0, 0, 0, 0,     // cmp dword [edx+16], timeChangeWireOpcode
+    0x75, 0x0a,                       // jne legacy
+    0x5a, 0x9d,                       // pop edx, popfd
+    0xb8, 0, 0, 0, 0,                 // mov eax, timeChangeWireOpcode
+    0xc2, 0x04, 0x00,                 // ret 4
+    0x5a, 0x9d,                       // legacy: pop edx, popfd
+];
+
+// True when `target` is the selector stub an earlier injection of this file installed: same code,
+// same constants, and a tail jump to the native lookup.
+function isTimeOpcodeSelector(target, lookup) {
+    const expected = selectorCode.slice();
+    const constants = [[8, bytePacketType.toUInt32()], [17, timeChangeWireOpcode], [26, timeChangeWireOpcode]];
+    for (const [offset, value] of constants)
+        for (let index = 0; index < 4; index++)
+            expected[offset + index] = (value >>> (8 * index)) & 0xff;
+    const actual = Array.from(new Uint8Array(target.readByteArray(expected.length)));
+    for (let index = 0; index < expected.length; index++)
+        if (actual[index] !== expected[index])
+            return false;
+    const tail = Instruction.parse(target.add(expected.length));
+    return tail.mnemonic === "jmp" && tail.operands.length === 1 && tail.operands[0].type === "imm" &&
+        ptr(tail.operands[0].value.toString()).equals(lookup);
+}
+
 function installTimeOpcodeSelector() {
     const call = phaseVa(0x0040289d);
     const lookup = phaseVa(0x00739830);
-    if (call.readU8() !== 0xe8 || !call.add(5).add(call.add(1).readS32()).equals(lookup))
-        throw new Error("Unexpected native opcode lookup call");
+    const opcode = call.readU8();
+    const target = opcode === 0xe8 ? call.add(5).add(call.add(1).readS32()) : null;
+    if (target !== null && !target.equals(lookup) && isTimeOpcodeSelector(target, lookup)) {
+        // This GameServer process was already armed once. The earlier script's hooks are gone, but its
+        // code patch is still in place and is byte-identical to the one built below: keep using it.
+        send({state:"time_opcode_native_ready", reused:true});
+        return;
+    }
+    if (target === null || !target.equals(lookup))
+        throw new Error("Unexpected native opcode lookup call at 0x0040289d (opcode 0x" + opcode.toString(16) +
+            ", target " + target + "): the server code was changed by something other than this adapter. " +
+            "Restart the server processes before arming again.");
     const kernel = Process.getModuleByName("kernel32.dll");
     const allocate = new NativeFunction(kernel.getExportByName("VirtualAlloc"),
         "pointer", ["pointer", "size_t", "uint32", "uint32"], "stdcall");
@@ -24,18 +66,7 @@ function installTimeOpcodeSelector() {
     if (entry.isNull())
         throw new Error("Unable to allocate the native time opcode selector");
 
-    const code = [
-        0x9c, 0x52,                       // pushfd, push edx
-        0x8b, 0x54, 0x24, 0x0c,           // mov edx, [esp+12] (packet)
-        0x81, 0x3a, 0, 0, 0, 0,           // cmp dword [edx], bytePacketType
-        0x75, 0x13,                       // jne legacy
-        0x81, 0x7a, 0x10, 0, 0, 0, 0,     // cmp dword [edx+16], timeChangeWireOpcode
-        0x75, 0x0a,                       // jne legacy
-        0x5a, 0x9d,                       // pop edx, popfd
-        0xb8, 0, 0, 0, 0,                 // mov eax, timeChangeWireOpcode
-        0xc2, 0x04, 0x00,                 // ret 4
-        0x5a, 0x9d,                       // legacy: pop edx, popfd
-    ];
+    const code = selectorCode;
     entry.writeByteArray(code);
     entry.add(8).writeU32(bytePacketType.toUInt32());
     entry.add(17).writeU32(timeChangeWireOpcode);
@@ -104,11 +135,39 @@ Interceptor.replace(legacyScalarWriter, new NativeCallback((packet, serializer) 
     return result;
 }, "int", ["pointer", "pointer"], "thiscall"));
 
+// Output connection per thread, as login627-server.js tracks it. This script is loaded on its own,
+// so it keeps its own map. The channel list is serialized inside the transport send loop.
+const phaseOutputConnections = new Map();
+const connectionVersionOffset627 = 676 * 4;
+Interceptor.attach(phaseVa(0x007626a0), {
+    onEnter() {
+        this.previous = phaseOutputConnections.get(this.threadId);
+        phaseOutputConnections.set(this.threadId,
+            {version:this.context.ecx.add(connectionVersionOffset627).readU32()});
+    },
+    onLeave() {
+        if (this.previous)
+            phaseOutputConnections.set(this.threadId, this.previous);
+        else
+            phaseOutputConnections.delete(this.threadId);
+    },
+});
+
+// Replacement MemBlocks for the channel list. Held at module scope so the GC cannot free them while
+// the native writer still reads them; each thread's entry is replaced by its next conversion.
+const channelListBuffers = new Map();
+
 Interceptor.attach(phaseVa(0x00418210), {
     onEnter(args) {
         const packet = this.context.ecx;
         if (!packet.readPointer().equals(channelListType))
             return;
+        // Only 627 connections receive the converted list; 580 clients keep the native one.
+        const output = phaseOutputConnections.get(this.threadId);
+        if (!output || output.version !== 627) {
+            send({point:"channel_time_skipped", connection_version:output ? output.version : null});
+            return;
+        }
         const source = packet.add(20).readPointer();
         if (source.isNull())
             return;
@@ -143,10 +202,20 @@ Interceptor.attach(phaseVa(0x007356a0), {
         const storage = Memory.alloc(16);
         storage.add(8).writeU32(converted.byteLength);
         storage.add(12).writePointer(payload);
-        this.replacement = {storage, payload};
+        channelListBuffers.set(this.threadId, {storage, payload});
         args[1] = storage;
         send({point:"channel_time_serialized", phase, bytes:converted.byteLength});
     },
 });
+
+// Called by the launcher before the script is unloaded: stop every hook, then let the Interceptor commit
+// the change, so no thread is still inside one of this script's callbacks when its code is freed.
+// The opcode selector patch is native memory that stays; the next injection reuses it.
+rpc.exports.dispose = function () {
+    Interceptor.detachAll();
+    Interceptor.revert(legacyScalarWriter);
+    Interceptor.flush();
+    return true;
+};
 
 send({state:"time_change_wire_ready"});

@@ -84,8 +84,11 @@ class PlayEventStore:
     def identity(self, payload):
         visit = str(uuid.UUID(payload["visit_id"]))
         event, account, character = (payload[k] for k in ("event_id", "account_id", "character_id"))
-        if (event != 1 or account not in self.accounts or type(character) is not int or
-                not 0 < character <= 0x7fffffff or not visit.startswith(self.visit_prefix)):
+        # Any account is accepted: RC627_RecordPlayEvent records a visit only when the
+        # (account, character) pair exists in RC_CharacterInfo. self.accounts is only the self-check fixture.
+        if (event != 1 or type(account) is not int or not 0 < account <= 0x7fffffff or
+                type(character) is not int or not 0 < character <= 0x7fffffff or
+                not visit.startswith(self.visit_prefix)):
             return None
         return visit, event, account, character
 

@@ -56,9 +56,16 @@ function adaptIncomingPacket(address, normalize, operation) {
                 end.writePointer(this.normalizedEnd);
                 send({ point: operation + "_request_adapted", input_bytes: length, legacy_bytes: bytes.length });
             } catch (err) {
-                // Let the native reader reject an invalid packet through its usual decode-error path.
-                end.writePointer(start);
-                send({ point: operation + "_request_rejected", reason: String(err) });
+                if (typeof Unsupported627Packet === "function" && err instanceof Unsupported627Packet) {
+                    // Well-formed 627 body that 580 cannot represent: leave the body untouched. The 580 reader
+                    // stops before the 627-only tail and onLeave leaves the cursor short of the frame end, so
+                    // the transport logs "length mismatch", drops only this packet and keeps the connection.
+                    send({ point: operation + "_request_dropped", reason: String(err), input_bytes: length });
+                } else {
+                    // Let the native reader reject an invalid packet through its usual decode-error path.
+                    end.writePointer(start);
+                    send({ point: operation + "_request_rejected", reason: String(err) });
+                }
             }
         },
         onLeave() {
@@ -121,6 +128,9 @@ Interceptor.replace(krEntry, new NativeCallback(function (connection, packet) {
     send({ point: "local_test_password_authentication", native_result: result });
     return result;
 }, "int", ["pointer", "pointer"], "thiscall"));
+// The launcher's dispose() reverts every replaced target before the script is unloaded.
+if (typeof adapterReplaced627 !== "undefined")
+    adapterReplaced627.push(krEntry);
 
 Interceptor.attach(va(0x41e1e0), {
     onEnter(args) {

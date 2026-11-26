@@ -164,6 +164,8 @@ ALTER PROCEDURE dbo.GetBingoCardList @CharacterID int
 AS
 BEGIN
     SET NOCOUNT ON;
-    SELECT BingoCardIDX,BingoCardID FROM dbo.BingoCardList
-    WHERE CharacterID=@CharacterID ORDER BY BingoCardIDX;
+    -- a card deleted (state 0) or rewarded (state 2) never shows up, even if a BingoCardList row of it is left over
+    SELECT L.BingoCardIDX,L.BingoCardID FROM dbo.BingoCardList AS L
+    LEFT JOIN dbo.RC627_PlayerBingoCard AS P ON P.BingoCardIDX=L.BingoCardIDX
+    WHERE L.CharacterID=@CharacterID AND ISNULL(P.CardState,1)=1 ORDER BY L.BingoCardIDX;
 END;
