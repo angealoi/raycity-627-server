@@ -1,0 +1,43 @@
+require "TxBase"
+
+module(..., package.seeall, TxBase.Object.inherit())
+
+local function waitForCountDown(myThread, race)
+	while (true) do
+		local disp, event = myThread:Wait()
+		if (disp == "race") then
+			if (event._NAME == "close") then
+				return nil
+			elseif (event._NAME == "countdown") then
+				return event
+			end
+		end
+	end
+end
+
+function mainFunc(myThread, race)
+	myThread:SetWait(race.eventDispatcher, "race")
+
+	while (true) do
+		local countdownEvent = waitForCountDown(myThread, race)
+		if (not countdownEvent) then	-- race closed
+			return
+		end
+
+		local raceInfo = countdownEvent.raceInfo
+		if (raceInfo.isItem) then
+			if (TxRace.ItemRace) then
+				local func = TxRace.ItemRace.threadFunc
+				if (func) then
+					if (not func(myThread, race, countdownEvent)) then
+						break	-- race closed
+					end
+				end
+			end
+		end
+	end
+
+
+	myThread:ClearWait(race.eventDispatcher)
+end
+

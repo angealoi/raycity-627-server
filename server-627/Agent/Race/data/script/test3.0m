@@ -1,0 +1,54 @@
+core.timerDispatcher = TxBase.TimerDispatcher:new()
+
+--[[
+local disp = core.timerEventDispatcher
+do
+	local hdl = TxBase.EventHandler:new()
+	local initTick = 0
+	hdl.func = function (handler, type, param) 
+		if (initTick + 1000 < param or initTick == param) then
+			initTick = param
+			DebugMsg(type .. " " .. tostring(param))
+		end
+	end
+	disp:Register(hdl)
+end
+do
+	local hdl = TxBase.EventHandler:new()
+	local initTick = 0
+	hdl.func = function (handler, type, param) 
+		if (initTick + 1000 < param) then
+			initTick = param
+			DebugMsg(type .. "2 " .. tostring(param))
+			disp:HandleEvent("Timer2", param)
+		end
+	end
+	disp:Register(hdl)
+end
+]]
+
+testThread = TxBase.Thread:new()
+local func = function (myThread, message)
+--	myThread.timerDispatcher = core.timerDispatcher
+--	myThread:SetWait(core.timerDispatcher)
+--	local lastTick = 0
+	local count = 10
+	while (count > 0) do
+		DebugMsg ("test2")
+
+		if (not myThread:WaitFor(1000)) then
+			return false
+		end
+
+		DebugMsg (message)
+		count = count - 1
+		if (count < 4) then
+--			local g = raiseError.raise
+		end
+	end
+--	myThread:ClearWait(core.timerDispatcher)
+end
+
+testThread:Run(func, "This is test.")
+
+DebugMsg ("end")

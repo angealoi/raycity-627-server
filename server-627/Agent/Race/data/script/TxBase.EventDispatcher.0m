@@ -1,0 +1,71 @@
+require "TxBase.Object"
+module(..., package.seeall, TxBase.Object.inherit())
+
+function Register (self, handler, object)
+	if (self.handlerSet[handler]) then
+		return false
+	end
+
+	self.handlerSet[handler] = object
+	handler:OnRegisterEventDispatcher(self)
+
+	return true
+end
+
+function Unregister (self, handler)
+	if (self.handlerSet[handler]) then
+		if (self.lockedLevel > 0) then
+			self.handlerSet[handler] = false
+		else
+			self.handlerSet[handler] = nil
+		end
+		handler:OnUnregisterEventDispatcher(self)
+	end
+end
+
+local function clearClosedHandlers(self)
+	for k, v in pairs(self.handlerSet) do
+		if (v == false) then
+			self.handlerSet[k] = nil
+		end
+	end
+end
+
+function HandleEvent (self, ...)
+	if (self.lockedLevel > 0) then return false end
+	self.lockedLevel = self.lockedLevel + 1
+	for k, v in pairs(self.handlerSet) do
+		if (v) then
+			k:HandleEvent(v, ...)
+		end
+	end
+	self.lockedLevel = self.lockedLevel - 1
+	if (self.lockedLevel == 0) then
+		clearClosedHandlers(self)
+	end
+	return true
+end
+
+function Terminate (self)
+	self.lockedLevel = self.lockedLevel + 1
+	for k, v in pairs(self.handlerSet) do
+		self:Unregister(k)
+	end
+	self.lockedLevel = self.lockedLevel - 1
+	if (self.lockedLevel == 0) then
+		clearClosedHandlers(self)
+	end
+end
+
+function constructor (self)
+	self.handlerSet = {}
+	self.lockedLevel = 0
+	return self
+end
+
+function debugMsg (self)
+	DebugMsg ("[handlers]")
+	for k, v in pairs(self.handlerSet) do
+		DebugMsg ("   " .. tostring(k) .. "   " .. tostring(v))
+	end
+end

@@ -1,0 +1,46 @@
+module(..., package.seeall, TxBase.Object.inherit())
+
+Type = {
+	enAttack_TopRanker = 1,
+	enSelf_Obstacle = 2,
+	enSelf_Booster = 3,
+	enAttack_PredRanker = 4,
+	enSelf_Invincible = 5,
+	enDefend_MyTeam = 6,
+	enDefend_Self = 7,
+	enAttack_Target = 8,
+}
+
+Booster_Power = "option1"
+Booster_OverRPM = "option2"
+Booster_Delay = "option3"
+
+Attack_Type = "option1"
+
+enAttackType_RPMPenalty = 0
+enAttackType_Car = 1
+
+Attack_RPMPenalty_Penalty = "option2"
+Attack_RPMPenalty_Delay = "option3"
+
+Attack_Car_Count = "option2"
+Attack_Car_Count2 = "option3"
+
+AttackTarget_Distance = "option1"
+AttackTarget_Angle = "option2"
+
+--Self_Invincible_Range = "option1"	-- 0 : self, 1 : team
+
+--enSelfInvincibleRange_Self = 0
+--enSelfInvincibleRange_Team = 1
+
+--Self_Invincible_Delay = "option2"
+
+function Compare(item1, item2)
+	if (item1.itemId ~= item2.itemId) then return false end
+	if (item1.type ~= item2.type) then return false end
+	if (item1.option1 and item1.option1 ~= item2.option1) then return false end
+	if (item1.option2 and item1.option2 ~= item2.option2) then return false end
+	if (item1.option3 and item1.option3 ~= item2.option3) then return false end
+	return true
+end
