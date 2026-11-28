@@ -1,4 +1,0 @@
-require "TxGameServer.Character"
-
-
-CharacterID2Character = {}

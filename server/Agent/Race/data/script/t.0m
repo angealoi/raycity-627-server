@@ -1,2 +1,0 @@
-ui.test.clearControls()
-testThread = nil

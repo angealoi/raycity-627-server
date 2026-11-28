@@ -1,0 +1,284 @@
+-- [rc627] KR override of TxRace.ItemRaceContext.0m (original file untouched), file name "<module>.0m@kr".
+-- Change: UseAttack handles effect type "Stuck" (item "stop"); UseAttackItem no longer indexes a nil effects table.
+require "TxRace.RaceContext"
+require "TxRace.Helper"
+
+module(..., package.seeall, TxBase.Object.inherit("TxRace.RaceContext"))
+
+function constructor (self, race, raceInfo, members)
+
+	self.m_itemRaceGame = HostObject.ItemRaceGame:new(race.obj_GameRace)
+
+	local obsSeqId = 0
+	self.GetNewObsId = function ()
+		obsSeqId = obsSeqId + 1
+		return obsSeqId
+	end
+
+	return self
+end
+
+function ProcessRaceEvent (self, event)
+	return TxRace.RaceContext.ProcessRaceEvent(self, event)
+end
+
+function UseDefend (self, userChId, targetChId, effect)
+	if (effect.type == "Invincible") then
+		self.m_itemRaceGame:setInvincible(targetChId, effect.delay * 1000)
+	elseif (effect.type == "Transparent") then
+		self.m_itemRaceGame:setTransparent(targetChId, effect.delay * 1000)
+	end
+end
+
+function UseDefendSelfItem (self, usingItem, userChId, effects)
+	local raceItem = usingItem.raceItem
+	local race = self.m_race
+
+	for i = 1, #effects, 1 do
+		self:UseDefend(userChId, userChId, effects[i])
+	end
+
+	self.m_itemRaceGame:notifyUseItem_ToCharacter(usingItem, userChId, {userChId})
+
+	return true
+end
+
+function UseDefendMyTeamItem (self, usingItem, userChId, effects)
+	if (self.m_raceInfo.teamCount < 2) then
+		return self:UseDefendSelfItem(usingItem, userChId, effects)
+	end
+
+	local raceItem = usingItem.raceItem
+	local race = self.m_race
+
+	local myTeam
+
+	local userMember = self:GetMember(userChId)
+	if (userMember) then
+		myTeam = self:GetTeamIdFromSlotNo(userMember.slotNo)
+	end
+	if (myTeam) then
+		local effected = {}
+		local members = self.m_c2Member
+		for k, v in pairs(members) do
+			if (myTeam == self:GetTeamIdFromSlotNo(v.slotNo) and v.alive) then
+				effected[#effected + 1] = k
+				for i = 1, #effects, 1 do
+					self:UseDefend(userChId, k, effects[i])
+				end
+			end
+		end
+
+		self.m_itemRaceGame:notifyUseItem_ToTeam(usingItem, userChId, myTeam, effected)
+	end
+
+	return true
+end
+
+function UseInvincibleItem (self, usingItem, userChId)
+	local raceItem = usingItem.raceItem
+	local race = self.m_race
+
+	if ((raceItem[TxRace.RaceItem.Self_Invincible_Range] == TxRace.RaceItem.enSelfInvincibleRange_Self) or
+		(raceItem[TxRace.RaceItem.Self_Invincible_Range] == TxRace.RaceItem.enSelfInvincibleRange_Team and self.m_raceInfo.teamCount < 2))then
+
+		self.m_itemRaceGame:setInvincible(userChId, raceItem[TxRace.RaceItem.Self_Invincible_Delay] * 1000)
+		self.m_itemRaceGame:notifyUseItem_ToCharacter(usingItem, userChId, {userChId})
+		return true
+
+	elseif (raceItem[TxRace.RaceItem.Self_Invincible_Range] == TxRace.RaceItem.enSelfInvincibleRange_Team) then
+
+		local myTeam
+
+		local userMember = self:GetMember(userChId)
+		if (userMember) then
+			myTeam = self:GetTeamIdFromSlotNo(userMember.slotNo)
+		end
+		if (myTeam) then
+			local effected = {}
+			local members = self.m_c2Member
+			for k, v in pairs(members) do
+				if (myTeam == self:GetTeamIdFromSlotNo(v.slotNo) and v.alive) then
+					effected[#effected + 1] = k
+					self.m_itemRaceGame:setInvincible(k, raceItem[TxRace.RaceItem.Self_Invincible_Delay] * 1000)
+				end
+			end
+
+			self.m_itemRaceGame:notifyUseItem_ToTeam(usingItem, userChId, myTeam, effected)
+		end
+
+		return true
+	end
+	return false
+end
+
+local useItem_Police
+
+function UseAttack (self, usingItem, userChId, targetChId, effect)
+	if (effect.type == "RPMPenalty") then
+		self.m_race.obj_GameRace:addRpmPenalty(targetChId
+			, effect.penalty / 100
+			, effect.delay * 1000)
+	elseif (effect.type == "Missile") then
+		self.m_race.obj_GameRace:addMissile(self.GetNewObsId(), userChId, usingItem, effect.penalty, targetChId)
+	elseif (effect.type == "Stuck") then
+		-- [rc627] native GameRoom.addStuck(self, characterId, value) (RA 0x00457D20 -> 0x00457D60):
+		-- sends PcRaceStuck{+20 = (int)value} to characterId. value is taken as ms (TxRace.Ctz: addStuck(cid, 15000)).
+		self.m_race.obj_GameRace:addStuck(targetChId, effect.delay * 1000)
+	end
+end
+
+function UseAttackItem (self, usingItem, userChId, targetChId, effects)
+	local race = self.m_race
+	local raceItem = usingItem.raceItem
+	if (self.m_itemRaceGame:isInvincible(targetChId)) then
+		self.m_itemRaceGame:notifyUseItem_ToCharacter(usingItem, userChId, {}, {targetChId})
+		return true
+	end
+
+	if (effects ~= nil) then
+		for i = 1, #effects, 1 do
+			self:UseAttack(usingItem, userChId, targetChId, effects[i])
+		end
+	end
+	if (effects ~= nil and effects.isWorldEffect) then	-- [rc627] nil guard
+		self.m_itemRaceGame:notifyUseItem_World(usingItem, userChId)
+	else
+		self.m_itemRaceGame:notifyUseItem_ToCharacter(usingItem, userChId, {targetChId})
+	end
+	return true
+--[[
+	if (raceItem[TxRace.RaceItem.Attack_Type] == TxRace.RaceItem.enAttackType_RPMPenalty) then
+
+		race.obj_GameRace:addRpmPenalty(targetChId
+			, raceItem[TxRace.RaceItem.Attack_RPMPenalty_Penalty] / 100
+			, raceItem[TxRace.RaceItem.Attack_RPMPenalty_Delay] * 1000)
+
+		self.m_itemRaceGame:notifyUseItem_ToCharacter(usingItem, userChId, {targetChId})
+		return true
+
+	elseif (raceItem[TxRace.RaceItem.Attack_Type] == TxRace.RaceItem.enAttackType_Car) then
+		
+		local pos = info.pos
+		if (pos and type(pos) == "number" and trackInfo.length and trackInfo.length > 0) then
+			pos = pos + 150
+			pos = pos - math.floor(pos / trackInfo.length) * trackInfo.length
+
+			local posVec, dirVec = race.obj_GameRace:getSpotList(pos)
+			local posVec2, dirVec2 = race.obj_GameRace:getSpotList(pos + 20)
+
+			if (posVec ~= nil) then
+				local itemThread = TxBase.Thread:new()
+				itemThread:Run(useItem_Police, race, posVec, dirVec, raceItem[TxRace.RaceItem.Attack_Car_Count]
+					, posVec2, dirVec2, raceItem[TxRace.RaceItem.Attack_Car_Count2])
+
+--				race.obj_GameRace:notifyItemEffected(info.targetCharacterId, raceItem.name)
+				self.m_itemRaceGame:notifyUseItem_Self(usingItem, userChId)
+				return true
+			else
+				DebugMsg ("cannot find spot")
+			end
+											
+		else
+			DebugMsg ("invalid pos")
+		end
+
+	end
+	return false
+]]
+end
+
+useItem_Police = function (myThread, race, posVec, dirVec, cnt, posVec2, dirVec2, cnt2)
+	myThread:SetWait(race.eventDispatcher, "race")
+
+	if (cnt > #posVec) then cnt = #posVec end
+	if (cnt2 > #posVec2) then cnt2 = #posVec2 end
+
+	local movOids = {}
+
+	local car = {
+		MovId = "569",
+		MaxVelocity = "60",
+		Equip = {
+			carId = "53",
+			carLevel = "100",
+			inventory = {
+				paint3 = "3550,0,0,0",
+				paint1 = "3550,0,0,0",
+				paint2 = "3550,0,0,0",
+				lamp = "10388,454,0,0",
+				decal1 = "12842,0,0,0",
+				plate = "15997,0,0,0",
+			}
+		}
+	}
+
+	for k = 1, cnt do
+--		DebugMsg ("spot " .. tostring(k) .. " = " .. tostring(posVec[k]))
+
+		local event = {}
+		event._NAME = "EventDesc"
+		event.CarDesc = car
+		event._StatDesc = {
+			ShowTag = "false"
+		}
+		event.PropDesc = {}
+		event.ActionDesc = {
+			MovControl_StaticPos = {
+				_ATTR = {
+					ControlName = "Movement",
+				},
+				Pos = tostring(posVec[k]),
+				Dir = tostring(dirVec[k])
+			}
+		}
+		movOids[k] = race.obj_GameRace:createMov(event)
+--		DebugMsg ("create mov " .. tostring(movOids[k]))
+	end
+
+	for k = 1, cnt2 do
+--		DebugMsg ("spot " .. tostring(k) .. " = " .. tostring(posVec2[k]))
+
+		local event = {}
+		event._NAME = "EventDesc"
+		event.CarDesc = car
+		event._StatDesc = {
+			ShowTag = "false"
+		}
+		event.PropDesc = {}
+		event.ActionDesc = {
+			MovControl_StaticPos = {
+				_ATTR = {
+					ControlName = "Movement",
+				},
+				Pos = tostring(posVec2[k]),
+				Dir = tostring(dirVec2[k])
+			}
+		}
+		movOids[cnt + k] = race.obj_GameRace:createMov(event)
+--		DebugMsg ("create mov " .. tostring(movOids[cnt + k]))
+	end
+	
+	local tick = Tick__Cur()
+	local destroyTick = Tick__Add(tick, 8000)
+
+	while (true) do
+		local disp, event = myThread:Wait()
+		if (disp == "race" and event._NAME == "close") then
+			return
+		end
+		if (disp == "race" and event._NAME == "timer") then
+			if (Tick__Compare(destroyTick, Tick__Cur()) <= 0) then
+				break
+			end
+		end
+	end
+
+	for k = 1, #movOids do
+		race.obj_GameRace:destroyMov(movOids[k], 3)
+--		DebugMsg ("destroy mov " .. tostring(movOids[k]))
+	end
+
+	myThread:ClearWait(race.eventDispatcher)
+end
+

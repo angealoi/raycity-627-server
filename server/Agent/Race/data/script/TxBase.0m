@@ -1,6 +1,0 @@
-require "TxBase.Object"
-require "TxBase.EventHandler"
-require "TxBase.EventDispatcher"
-require "TxBase.Onentrant"
-require "TxBase.TimerDispatcher"
-require "TxBase.Thread"

@@ -1,0 +1,294 @@
+﻿<eventNote>
+	<bonusEvent>
+	</bonusEvent>
+
+	<levelUpEvent>
+		<event name='레벨 달성 축하' level='2' rain='2000' forNewUser='false' beginDate='20261101' endDate='20790601' msg='2레벨 달성을 축하드립니다! 아이템 획득 창에서 상자를 받으세요.'><item itemId='19533' quantity='1' /></event>
+		<event name='레벨 달성 축하' level='5' rain='5000' forNewUser='false' beginDate='20261101' endDate='20790601' msg='5레벨 달성을 축하드립니다!'><item itemId='19399' quantity='1' /></event>
+		<event name='레벨 달성 축하' level='10' rain='10000' forNewUser='false' beginDate='20261101' endDate='20790601' msg='10레벨 달성을 축하드립니다!'><item itemId='19437' quantity='1' /></event>
+		<event name='레벨 달성 축하' level='20' rain='20000' forNewUser='false' beginDate='20261101' endDate='20790601' msg='20레벨 달성을 축하드립니다!'><item itemId='19439' quantity='1' /></event>
+		<event name='레벨 달성 축하' level='30' rain='30000' forNewUser='false' beginDate='20261101' endDate='20790601' msg='30레벨 달성을 축하드립니다!'><item itemId='19441' quantity='1' /></event>
+		<event name='레벨 달성 축하' level='40' rain='40000' forNewUser='false' beginDate='20261101' endDate='20790601' msg='40레벨 달성을 축하드립니다!'><item itemId='19443' quantity='1' /></event>
+		<event name='레벨 달성 축하' level='50' rain='50000' forNewUser='false' beginDate='20261101' endDate='20790601' msg='50레벨 달성을 축하드립니다!'><item itemId='19445' quantity='1' /></event>
+	</levelUpEvent>
+
+	<installEvent>
+		<event name='PC방 첫 접속 축하' beginDate='20261101' endDate='20790601' rain='30000' />
+	</installEvent>
+
+	<driveEvent>
+		<event name='' beginDate='20070301' endDate='20790601' distance='50'
+		errorMsg='#stDriveEventNoSlot' succMsg='#stReceivedDice' succScript='dicedrop' succNotify='true' byDrop='true'>
+			<Item itemId='13628' />
+		</event>
+	</driveEvent>
+
+	<dropEvent>
+		<event name='겨울 이벤트 드롭' beginDate='20261101' endDate='20790601'>
+			<GlobalReward mgrIdx='9900' />
+			<GlobalReward mgrIdx='515' />
+		</event>
+	</dropEvent>
+
+	<EventNpc>
+		<Npc questNpcId='1' dateFrom='2026-11-01 00:00:00' dateTo='2079-05-31 23:59:59' />
+	</EventNpc>
+
+	<displayCar>
+		<car idx='Event_Display_001' regionCode='t1' pos='116 174 -2.1' angle='170' rotSpeed='0' carLod='2'
+			displayName='이벤트 전시 차량' displayCarType='equipOnly' description='이벤트 전시 차량입니다'
+			characterName='레이시티' carName='Thousand' guildName='' id='803' characterLevel='50' carLevel='1' userGender='0'
+			pickable='false' hideExterior1='false' hideLampEffect='false' />
+	</displayCar>
+
+	<itemUseEventDef>
+		<event eventId='9001' eventItemId='13818' shopCode='10001' shopName='세뱃돈 상점' openDelay='5' closeDelay='35' needs='1'
+			basicMsg='세뱃돈을 모아 주세요.' seqCount='10' seqMsg='세뱃돈 %d개 적립' openMsg='세뱃돈 상점이 열렸습니다.' closeMsg='세뱃돈 상점이 닫혔습니다.' icon='buff_icon_bonus'>
+			<reward eventId='9001' rewardId='2527' needs='3' type='2' succMsg='교환되었습니다.' failMsg='세뱃돈이 부족합니다.' />
+		</event>
+	</itemUseEventDef>
+
+	<PcBangItem>
+		<Login msg='PC방 접속 보상을 받았습니다.' msgFail='PC방 접속 보상을 받을 공간이 없습니다.' giftMsg='PC방 접속 보상' byGift='true'><Reward StockID='16429' ItemID='15866' /></Login>
+		<Time msg='PC방 접속 시간 보상을 받았습니다.' msgFail='보상을 받을 공간이 없습니다.' giftMsg='PC방 시간 보상' minutes='60' byGift='true'><Reward StockID='16429' ItemID='15866' /></Time>
+	</PcBangItem>
+
+	<OnePlusOne>
+		<Event msg='1+1 이벤트 선물입니다.' beginDate='20261101' endDate='20790601'><Stock id='14520' /></Event>
+	</OnePlusOne>
+
+	<diceEvent>
+		<dice bonusType='simple' seconds='3600' maxCount='10' normalLogin='1' normal='1' pcbangLogin='2' pcbang='2' checkBeginTime='false'
+			simple.loginMessage='접속 보상으로 주사위를 받았습니다. (보유 %d개)' simple.acquireMessage='접속 시간 보상으로 주사위를 받았습니다. (보유 %d개)' />
+	</diceEvent>
+
+	<ItemUseBonus>
+		<bonusElement beginDate='20261101' endDate='20790601'>
+			<bonus itemId='19985' rain='1000' msg='실버캡슐 사용 보너스 1000 레인!' />
+		</bonusElement>
+	</ItemUseBonus>
+
+	<GlobalGameEvent>
+		<event type='ItemUse' id='newyear' beginDate='20261101' endDate='20790601'
+			itemUse.itemId='13818' itemUse.CNT='1000' itemUse.raiseMessage='전 서버 세뱃돈 1000개 달성!' itemUse.sound=''>
+			<itemUse.CNTMessage itemUse.CNT='500' itemUse.raiseMessage='세뱃돈 500개 돌파!' />
+			<itemUse.reward minutes='60'>
+				<userReward itemUse.CNT='1'>
+					<GlobalReward mgrIdx='271' />
+				</userReward>
+			</itemUse.reward>
+		</event>
+	</GlobalGameEvent>
+
+	<RUNEvent>
+		<Bonus msg='경험치 120%\n차 경험치 120%\n[질주/폭주]빅 상자'>
+			<timeDiff>30</timeDiff>
+			<exp>1.2</exp>
+			<mgrIdx>271</mgrIdx>
+		</Bonus>
+
+		<!-- weekday (Mon-Fri): jilju / pokju (the DLL decides night by the in-game time of day). Recruit time = time, start 5 minutes later. KR guide: run_start_tip.png, manual run(1).jpg -->
+		<event name='Run' beginDate='20081113' endDate='20790601' beginWeekday='1' endWeekday='5' track='Track1' track1='Track81216' track2='Track90120' minutes='0' time='1300' maxPlayers='30' scheduleId='1' channelId='0' />
+		<event name='Run' beginDate='20081113' endDate='20790601' beginWeekday='1' endWeekday='5' track='Track1' track1='Track81216' track2='Track90120' minutes='0' time='1600' maxPlayers='30' scheduleId='2' channelId='0' />
+		<event name='Run' beginDate='20081113' endDate='20790601' beginWeekday='1' endWeekday='5' track='Track1' track1='Track81216' track2='Track90120' minutes='0' time='1700' maxPlayers='30' scheduleId='3' channelId='0' />
+		<event name='Run' beginDate='20081113' endDate='20790601' beginWeekday='1' endWeekday='5' track='Track1' track1='Track81216' track2='Track90120' minutes='0' time='1900' maxPlayers='30' scheduleId='4' channelId='0' />
+		<event name='Run' beginDate='20081113' endDate='20790601' beginWeekday='1' endWeekday='5' track='Track1' track1='Track81216' track2='Track90120' minutes='0' time='2200' maxPlayers='30' scheduleId='5' channelId='0' />
+		<event name='Run' beginDate='20081113' endDate='20790601' beginWeekday='1' endWeekday='5' track='Track1' track1='Track81216' track2='Track90120' minutes='0' time='2300' maxPlayers='30' scheduleId='6' channelId='0' />
+
+		<!-- run survival (Sat-Sun): manual run-survival(1).jpg, 60 per channel, 20% out per round. Keep the setting node BELOW the plain Run events. -->
+		<setting name='survival' dedicated='false'>
+			<GameSet maxUser='160' maxTotalUser='60' />
+			<ApplyTime>300</ApplyTime>
+			<WaitTimeAfterApply>30</WaitTimeAfterApply>
+			<WaitTime>60</WaitTime>
+			<PeerCheck>
+				<minPeerCount>10</minPeerCount>
+				<threshold>0.25</threshold>
+				<close>true</close>
+			</PeerCheck>
+			<Survival>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>2</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>2</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>2</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>3</MissionGlobalReward.Param1>
+				</round>
+				<round survivorPercentage='80'>
+					<MissionGlobalReward.Param1>4</MissionGlobalReward.Param1>
+				</round>
+			</Survival>
+		</setting>
+		<event name='Run survival' beginDate='20100616' endDate='20790601' beginWeekday='6' endWeekday='0' minutes='0' time='1300' maxPlayers='60' scheduleId='101' channelId='0' setting='survival' track1='Tracks00802_1' track2='Tracks00802_2' />
+		<event name='Run survival' beginDate='20100616' endDate='20790601' beginWeekday='6' endWeekday='0' minutes='0' time='1700' maxPlayers='60' scheduleId='102' channelId='0' setting='survival' track1='Tracks00802_1' track2='Tracks00802_2' />
+		<event name='Run survival' beginDate='20100616' endDate='20790601' beginWeekday='6' endWeekday='0' minutes='0' time='1900' maxPlayers='60' scheduleId='103' channelId='0' setting='survival' track1='Tracks00802_1' track2='Tracks00802_2' />
+		<event name='Run survival' beginDate='20100616' endDate='20790601' beginWeekday='6' endWeekday='0' minutes='0' time='2200' maxPlayers='60' scheduleId='104' channelId='0' setting='survival' track1='Tracks00802_1' track2='Tracks00802_2' />
+		<event name='Run survival' beginDate='20100616' endDate='20790601' beginWeekday='6' endWeekday='0' minutes='0' time='2300' maxPlayers='60' scheduleId='105' channelId='0' setting='survival' track1='Tracks00802_1' track2='Tracks00802_2' />
+
+	</RUNEvent>
+
+	<luckyRainEvent>
+		<event name='LuckyRainEvening' beginDate='20070101' endDate='20790601' beginHour='20' endHour='20' beginWeekday='0' endWeekday='6' />
+	</luckyRainEvent>
+	<matchEvent>
+		<!--
+			627 KR 급별 레이싱 일정. 근거(클라 리소스, 정적 확인):
+			  etc\manual.jmd\engineracing(0).jpg  급별레이싱 평일 10:00~10:30 / 15:00~15:30 / 18:00~18:30 / 21:30~22:00 / 00:00~00:30,
+			                                    주말 10:00~10:30 / 15:00~15:30 / 21:30~22:00 / 00:00~00:30
+			  etc\manual.jmd\enginetournament(0).jpg  급별토너먼트 매주 토요일 18:00~
+			  ui\fieldrace.jmd\engineracing_start_tip.png  오전10:00~ 오후3:00~ 오후6:00~ 밤9:00~ 자정~ / 토요일 오후 6:00는 급별 토너먼트
+			두 자료가 밤 시각(21:30 / 21:00)에서 다르다. 여기서는 표(engineracing(0).jpg)를 따랐다(임의). 21:00으로 하려면 id 4·7·10의 time='2130'을 '2100'으로.
+			time = 모집 시작 시각(HHMM, 모집 시간 30분은 match@kr.xml time='30'). 요일 0=일 ... 6=토(추론). endDate 한도 2079-06-06.
+			이 조각은 UTF-8(BOM 없음)이다. BOM 있는 event.xml 안에 끼워 넣을 때만 한글이 올바로 읽힌다.
+		-->
+		<eventInfo name='match'>
+			<notifyInterval>
+				<interval seconds='300' msg='급별 레이싱이 5분 뒤 시작됩니다.'/>
+				<interval seconds='600' msg='급별 레이싱이 10분 뒤 시작됩니다.'/>
+			</notifyInterval>
+			<matchGroup>match.xml</matchGroup>
+		</eventInfo>
+		<eventInfo name='matchTournament'>
+			<notifyInterval>
+				<interval seconds='300' msg='급별 토너먼트가 5분 뒤 시작됩니다.'/>
+				<interval seconds='600' msg='급별 토너먼트가 10분 뒤 시작됩니다.'/>
+			</notifyInterval>
+			<matchGroup>matchtour.xml</matchGroup>
+		</eventInfo>
+
+		<!-- 평일(월~금) -->
+		<event id='1' beginDate='20090728' endDate='20790601' beginWeekday='1' endWeekday='5' time='1000' eventInfo='match'/>
+		<event id='2' beginDate='20090728' endDate='20790601' beginWeekday='1' endWeekday='5' time='1500' eventInfo='match'/>
+		<event id='3' beginDate='20090728' endDate='20790601' beginWeekday='1' endWeekday='5' time='1800' eventInfo='match'/>
+		<event id='4' beginDate='20090728' endDate='20790601' beginWeekday='1' endWeekday='5' time='2130' eventInfo='match'/>
+
+		<!-- 토요일 (18:00은 토너먼트) -->
+		<event id='5' beginDate='20090728' endDate='20790601' beginWeekday='6' endWeekday='6' time='1000' eventInfo='match'/>
+		<event id='6' beginDate='20090728' endDate='20790601' beginWeekday='6' endWeekday='6' time='1500' eventInfo='match'/>
+		<event id='7' beginDate='20090728' endDate='20790601' beginWeekday='6' endWeekday='6' time='2130' eventInfo='match'/>
+
+		<!-- 일요일 -->
+		<event id='8' beginDate='20090728' endDate='20790601' beginWeekday='0' endWeekday='0' time='1000' eventInfo='match'/>
+		<event id='9' beginDate='20090728' endDate='20790601' beginWeekday='0' endWeekday='0' time='1500' eventInfo='match'/>
+		<event id='10' beginDate='20090728' endDate='20790601' beginWeekday='0' endWeekday='0' time='2130' eventInfo='match'/>
+
+		<!-- 자정: 평일·주말 모두 -->
+		<event id='11' beginDate='20090728' endDate='20790601' beginWeekday='0' endWeekday='6' time='0000' eventInfo='match'/>
+
+		<!-- 급별 토너먼트: 매주 토요일 18:00 -->
+		<event id='100' beginDate='20090728' endDate='20790601' schedule.desc='급별 토너먼트' beginWeekday='6' endWeekday='6' time='1800' eventInfo='matchTournament'/>
+
+		<!--
+			길드 배틀(상시)과 지역 점령전 일정. 580 원본 CS\event.xml 의 같은 블록을 옮겼다(guild-config-staging\README.md).
+			원본과 다른 점(임의): endDate 20190701 -> 20790601, schedule.desc 와 merge 문구를 한글로,
+			merge 의 Match zoneId 를 이벤트 zoneId 와 같게(원본은 1003->2, 1005->3 ... 1002->6 으로 어긋나 있었다).
+			name 속성은 원본 값 그대로 둔다(쓰임 미확인).
+		-->
+		<eventInfo name='guildBattle'>
+			<notifyInterval>
+			</notifyInterval>
+			<matchGroup>match_guildBattle.xml</matchGroup>
+		</eventInfo>
+		<eventInfo name='zoneBattle'>
+			<notifyInterval>
+			</notifyInterval>
+			<matchGroup>match_zone.xml</matchGroup>
+		</eventInfo>
+
+		<!-- 길드 배틀: 상시 -->
+		<event_regular id='2000' eventInfo='guildBattle' name='Guildbattle' schedule.desc='길드 배틀'>
+		</event_regular>
+
+		<!-- 지역 점령전: 토요일 1·3·5·7·9지역, 일요일 2·4·6·8·10지역 -->
+		<event id='1001' beginDate='20100812' endDate='20790601' time='1300' eventInfo='zoneBattle' name='Club War Zone 1' schedule.desc='1지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='6' endWeekday='6' zoneId='1' schedule.param='1' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 1지역 점령전이 시작 됩니다.' endMsg='1지역 점령전이 종료되었습니다.'>
+				<Match zoneId='1' />
+			</merge>
+		</event>
+		<event id='1003' beginDate='20100812' endDate='20790601' time='1400' eventInfo='zoneBattle' name='Club War Zone 3' schedule.desc='3지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='6' endWeekday='6' zoneId='3' schedule.param='3' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 3지역 점령전이 시작 됩니다.' endMsg='3지역 점령전이 종료되었습니다.'>
+				<Match zoneId='3' />
+			</merge>
+		</event>
+		<event id='1005' beginDate='20100812' endDate='20790601' time='1700' eventInfo='zoneBattle' name='Club War Zone 5' schedule.desc='5지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='6' endWeekday='6' zoneId='5' schedule.param='5' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 5지역 점령전이 시작 됩니다.' endMsg='5지역 점령전이 종료되었습니다.'>
+				<Match zoneId='5' />
+			</merge>
+		</event>
+		<event id='1007' beginDate='20100812' endDate='20790601' time='1800' eventInfo='zoneBattle' name='Club War Zone 7' schedule.desc='7지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='6' endWeekday='6' zoneId='7' schedule.param='7' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 7지역 점령전이 시작 됩니다.' endMsg='7지역 점령전이 종료되었습니다.'>
+				<Match zoneId='7' />
+			</merge>
+		</event>
+		<event id='1009' beginDate='20100812' endDate='20790601' time='1900' eventInfo='zoneBattle' name='Club War Zone 9' schedule.desc='9지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='6' endWeekday='6' zoneId='9' schedule.param='9' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 9지역 점령전이 시작 됩니다.' endMsg='9지역 점령전이 종료되었습니다.'>
+				<Match zoneId='9' />
+			</merge>
+		</event>
+		<event id='1002' beginDate='20100812' endDate='20790601' time='1300' eventInfo='zoneBattle' name='Club War Zone 2' schedule.desc='2지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='0' endWeekday='0' zoneId='2' schedule.param='2' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 2지역 점령전이 시작 됩니다.' endMsg='2지역 점령전이 종료되었습니다.'>
+				<Match zoneId='2' />
+			</merge>
+		</event>
+		<event id='1004' beginDate='20100812' endDate='20790601' time='1400' eventInfo='zoneBattle' name='Club War Zone 4' schedule.desc='4지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='0' endWeekday='0' zoneId='4' schedule.param='4' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 4지역 점령전이 시작 됩니다.' endMsg='4지역 점령전이 종료되었습니다.'>
+				<Match zoneId='4' />
+			</merge>
+		</event>
+		<event id='1006' beginDate='20100812' endDate='20790601' time='1700' eventInfo='zoneBattle' name='Club War Zone 6' schedule.desc='6지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='0' endWeekday='0' zoneId='6' schedule.param='6' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 6지역 점령전이 시작 됩니다.' endMsg='6지역 점령전이 종료되었습니다.'>
+				<Match zoneId='6' />
+			</merge>
+		</event>
+		<event id='1008' beginDate='20100812' endDate='20790601' time='1800' eventInfo='zoneBattle' name='Club War Zone 8' schedule.desc='8지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='0' endWeekday='0' zoneId='8' schedule.param='8' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 8지역 점령전이 시작 됩니다.' endMsg='8지역 점령전이 종료되었습니다.'>
+				<Match zoneId='8' />
+			</merge>
+		</event>
+		<event id='1010' beginDate='20100812' endDate='20790601' time='1900' eventInfo='zoneBattle' name='Club War Zone 10' schedule.desc='10지역 점령전' playtime='60' beginHour='0' endHour='23' beginWeekday='0' endWeekday='0' zoneId='10' schedule.param='10' schedule.type='zoneBattle'>
+			<merge startMsg='잠시 후 10지역 점령전이 시작 됩니다.' endMsg='10지역 점령전이 종료되었습니다.'>
+				<Match zoneId='10' />
+			</merge>
+		</event>
+		<!--
+			세이버(다크시티) 운영 모집 일정. axisfiles-config-staging\README.md 1절.
+			팀전: 매일 18:30, 21:30 (원본: 안내 이미지의 팀전 일정, specs-20261125\saver-darkcity-integration.md 0.4절·131행). 모집 30분은 match_saverTeam.xml time='30'.
+			개인전: 원본은 '상시'로 보이나 상시 모집 방식이 미확인이라 하루 6회 반복 일정으로 둔다(시각 임의). 모집 10분은 match_saver.xml time='10'.
+			개인전 시각은 급별(10:00 15:00 18:00 21:30 00:00, 30분)·질주/폭주(13 16 17 19 22 23시)·팀전과 겹치지 않게 골랐다.
+			팀전 21:30은 급별 21:30(id 4·7·10)과 같은 시각이다. 급별 쪽 21:30이 임의 선택(위 주석)이므로 겹침을 없애려면 급별을 2100으로 옮긴다.
+			안내 문구는 임의. id 3001~3006(개인전), 3101~3102(팀전)은 새 번호(matchLog\<날짜>_<id>.xml 처리 표시와 겹치지 않게).
+		-->
+		<eventInfo name='saver'>
+			<notifyInterval>
+				<interval seconds='60' msg='세이버 개인전 모집이 1분 뒤 시작됩니다.'/>
+				<interval seconds='300' msg='세이버 개인전 모집이 5분 뒤 시작됩니다.'/>
+			</notifyInterval>
+			<matchGroup>match_saver.xml</matchGroup>
+		</eventInfo>
+		<eventInfo name='saverTeam'>
+			<notifyInterval>
+				<interval seconds='300' msg='세이버 팀전 모집이 5분 뒤 시작됩니다.'/>
+				<interval seconds='600' msg='세이버 팀전 모집이 10분 뒤 시작됩니다.'/>
+			</notifyInterval>
+			<matchGroup>match_saverTeam.xml</matchGroup>
+		</eventInfo>
+
+		<!-- 세이버 개인전: 매일 01:00 09:00 11:00 12:00 20:00 20:30 -->
+		<event id='3001' beginDate='20090728' endDate='20790601' schedule.desc='세이버 개인전' beginWeekday='0' endWeekday='6' time='0100' eventInfo='saver'/>
+		<event id='3002' beginDate='20090728' endDate='20790601' schedule.desc='세이버 개인전' beginWeekday='0' endWeekday='6' time='0900' eventInfo='saver'/>
+		<event id='3003' beginDate='20090728' endDate='20790601' schedule.desc='세이버 개인전' beginWeekday='0' endWeekday='6' time='1100' eventInfo='saver'/>
+		<event id='3004' beginDate='20090728' endDate='20790601' schedule.desc='세이버 개인전' beginWeekday='0' endWeekday='6' time='1200' eventInfo='saver'/>
+		<event id='3005' beginDate='20090728' endDate='20790601' schedule.desc='세이버 개인전' beginWeekday='0' endWeekday='6' time='2000' eventInfo='saver'/>
+		<event id='3006' beginDate='20090728' endDate='20790601' schedule.desc='세이버 개인전' beginWeekday='0' endWeekday='6' time='2030' eventInfo='saver'/>
+
+		<!-- 세이버 팀전: 매일 18:30 21:30 -->
+		<event id='3101' beginDate='20090728' endDate='20790601' schedule.desc='세이버 팀전' beginWeekday='0' endWeekday='6' time='1830' eventInfo='saverTeam'/>
+		<event id='3102' beginDate='20090728' endDate='20790601' schedule.desc='세이버 팀전' beginWeekday='0' endWeekday='6' time='2130' eventInfo='saverTeam'/>
+	</matchEvent>
+
+</eventNote>

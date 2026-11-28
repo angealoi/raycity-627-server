@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsList>
+<!-- 최조 작성 21/11/21 마지막 수정 21/11/22 사탕 
+레이시티 뉴스리스트 입니다. 2013/01/22 까지의 뉴스리스트를 다 적었습니다만..
+웹 서버 -> 클라이언트 -> DataSub -> news 에 저장되는 방식입니다. 유실된 이미지가 많아 주석 처리된 뉴스가 있습니다.
+오타가 있을 수 있으니 발견하시면 github 이슈로 등록 부탁드립니다.
+저는 개인적인 도메인이나 서버가 없어서 xampp apache htdocs를 사용했습니다.-->
+	<News text='·성능업과 세련미의 Speedray , 클래식의 강인함 Bigblock 출시!' date='2013-01-22' new='true' tex='20130122_speedray_bigblock' uv='0 0 372 292'/>
+	<News text='·수줍음 없는 드라이브 Assassin , SUV의 프리미엄 Saturn 출시!' date='2012-12-11' new='true' tex='20121211_assassin_saturn' uv='0 0 372 292'/>
+	<News text='·새로운 도전 Poseidon , 혁신적인 로드스터 Fresh 출시!' date='2012-11-27' new='false' tex='20121127_poseidon_fresh' uv='0 0 372 292'/>
+	<News text='·슈퍼카의 독특한 미학 Archer , 컴펙트 세단의 미학 Brave 출시!' date='2012-10-23' new='false' tex='20121023_archer_brave' uv='0 0 372 292'/>
+	<News text='·효율적인 역학의 산물 Bionic, 매력적인 라인의 쿠페 Knight 출시!' date='2012-09-25' new='false' tex='20120925_bionic_knight' uv='0 0 372 292'/>
+	<News text='·레이싱계의 DNA 슈퍼카 Scence, 귀엽고 깜찍한 Mouse 출시!' date='2012-08-28' new='false' tex='20120828_scene_mouse' uv='0 0 372 292'/>
+	<News text='·신소재로 돌아온 슈퍼카 Phantom, 세단에서 스포츠카로 돌아온 Cloud 출시!' date='2012-07-24' new='false' tex='20120724_phantom_cloud' uv='0 0 372 292'/>
+	<News text='·역동적인 슈퍼카 Swordman, 파워풀한 쿱 icoupe 출시!' date='2012-06-26' new='false' tex='20120626_swordman_icoupe' uv='0 0 372 292'/>
+	<News text='·최첨단 스포츠카 Shark, 럭셔리 소형카 Moon 출시!' date='2012-05-22' new='false' tex='20120521_shark_moon' uv='0 0 372 292'/>
+	<News text='·기간한정 슈퍼카 Gargoyle 패키지, 프로 스포츠 Rolling 출시!' date='2012-04-24' new='false' tex='20120420_gargoyle_rolling' uv='0 0 372 292'/>
+	<News text='·음속의 슈퍼카 Sonic, 추격용 중형차 Capture 출시!' date='2012-03-27' new='false' tex='20120327_car' uv='0 0 372 292'/>
+	<News text='·마음에 들지 않는 옵션을 변환! 차량 강화 옵션변환기 출시!' date='2012-03-27' new='false' tex='20120327_newitem' uv='0 0 372 292'/>
+	<News text='·질주/폭주 보상 변경! 신규세트 아이템 시즌 시작!' date='2012-03-28' new='false' tex='20120328_runset' uv='0 0 372 292'/>
+	<!-- <News text='·블록버스터 스포츠카 Sonw, 매니아의 준중형 Rapter 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지 -->
+	<News text='·고급아이템과 보너스 레인! 김박사의 트리플캡슐 전격 출시!' date='2012-02-24' new='false' tex='20120224_triplelucky' uv='0 0 372 292'/>
+	<News text='·손쉬운 차량 강화를 경험하라! 차량 강화 다이아키트 출시!' date='2012-02-24' new='false' tex='20120224_diakit' uv='0 0 372 292'/>
+	<News text='·20분마다 보너스! 유나의 보너스 캡슐 시스템 추가!' date='2012-02-24' new='false' tex='20120224_capsule_silver_gold' uv='0 0 372 292'/>
+	<News text='·30%할인 패키지 3종! 리뉴얼 컴팩트카 Bolero 출시!' date='2012-01-16' new='false' tex='20120116_packagebolero' uv='0 0 372 292'/>
+	<News text='·현실처럼 시간이 흐른다! 환경시간 변화 시스템 추가!' date='2012-01-16' new='false' tex='20120116_fieldsystem' uv='0 0 372 292'/>
+	<News text='·시원하게 날려버려라! 폭주 시스템 추가!' date='2012-01-16' new='false' tex='20120116_newmode' uv='0 0 372 292'/>
+	<News text='·더욱 빠른 레벨업을 경험하라! 경험치 보상 대폭 상승!' date='2012-01-16' new='false' tex='20120116_newlvup' uv='0 0 372 292'/>
+	<News text='·랜덤캡슐 슈퍼카 Sparta, 야생의 SUV Wild 출시!' date='2011-12-20' new='false' tex='20111220_newcar' uv='0 0 372 292'/>
+	<News text='·한계를 넘어라! 부스트 연속 사용시 부스트 LV 상승' date='2011-12-20' new='false' tex='20111220_boostlv' uv='0 0 372 292'/>
+	<News text='·새로운 방식의 미션! 파티수집 미션 5종 추가!' date='2012-12-20' new='false' tex='20111220_newmission' uv='0 0 372 292'/>
+	<News text='·기간한정 슈퍼카 Odin 패키지, 파격적 디자인 Dolphin 출시!' date='2011-11-22' new='false' tex='20111122_newcar1' uv='0 0 372 292'/>
+	<News text='·세이버 모드 팀전 개시! 매일 오후 6시 30분, 9시 00분' date='2011-11-22' new='false' tex='20111122_newmode' uv='0 0 372 292'/>
+	<News text='·급별 레이싱 대규모 개편! 고레벨 세타리그 추가' date='2011-11-22' new='false' tex='20111122_theta' uv='0 0 372 292'/>
+	<News text='·레인랜덤캡슐 슈퍼카 Trinity, 대중적 SUV Pluto 출시!' date='2011-10-25' new='false' tex='20111025_newcar' uv='0 0 372 292'/>
+	<News text='·더 빠르고 강력하게, 차량 레벨 최고 200으로 확장!' date='2011-10-25' new='false' tex='20111025_newitem' uv='0 0 372 292'/>
+	<News text='·드디어 등장. 세계 최강의 레전드카 Angelo 출시!' date='2011-08-27' new='false' tex='20110827_newcar' uv='0 0 372 292'/>
+	<!-- <News text='·더 높은 곳을 향하여! 최고 50레벨로 레이서 레벨 확장!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지 -->
+	<!-- <News text='·다크시티 대결 미션 베타테스트 시작!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지 -->
+	<News text='·기간한정 GT패키지 2종, 최강의 슈퍼카 Loki 출시!' date='2011-08-22' new='false' tex='20110822_newcar' uv='0 0 372 292'/>
+	<!-- <News text='·서울의 밤을 체험하자. 야간모드 레이싱 트랙 추가!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지 -->
+	<!-- <News text='·전설의 슈퍼카를 흭득하라! Lance 슈퍼카 캡슐 200 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지-->
+	<News text='·명품 스포츠카 Bullet PG, 전사의 스포츠카 Karas 출시!' date='2011-07-25' new='false' tex='20110725_newcar' uv='0 0 372 292'/>
+	<News text='·파격적인 레인 보너스. 파워제트 상자 3 전격 출시!' date='2011-07-25' new='false' tex='20110725_newitem' uv='0 0 372 292'/>
+	<News text='·밤의 도시를 달리자! 신지역 다크시티 추가!' date='2011-07-25' new='false' tex='20110725_newmap' uv='0 0 372 292'/>
+	<!-- <News text='·좀비들 사이에서 영혼을 구출하라! 세이버 모드 추가!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·왕자의 레전드카 Valor, 컴펙트 소형차 Spice 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지 -->
+	<News text='·더 빠르고 더 강력하게! 차량 강화 시스템 추가.' date='2011-06-24' new='false' tex='20110624_reinforce' uv='0 0 372 292'/>
+	<News text='·영화의 그 차량을 직접 타보자! 인기 5종 TF에디션 판매.' date='2011-06-24' new='false' tex='20110624_tf' uv='0 0 372 292'/>
+	<!-- <News text='·시원한 계곡을 달리자! 스프링 와이드웨이 트랙 추가.' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·레인 랜덤캡슐 스포츠카 Ares, 뷰티풀 퀼리티 Hera 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·소켓의 쥬얼을 교체할 수 있다. 소켓 초기화 펜치 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·즐거운 놀이공원을 달리자. 신규 레이싱 트랙 업데이트!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지 -->
+	<News text='·전율을 느껴라! Hades 패키지 기간한정 판매!' date='2011-04-25' new='false' tex='20110425_hades' uv='0 0 372 292'/>
+	<News text='·드디어 나왔다! Escarabajo의 랩터 외형 세트 등장!' date='2011-04-25' new='false' tex='20110425_out' uv='0 0 372 292'/>
+	<!-- <News text='·새로운 분위기의 경기장 트랙 2종 오픈!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·프리미엄 슈퍼카 Apollo, 스타 스포트라이트 Bullte T4 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·PC방 효과를 집에서! PC방 부적 패키지 판매' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·전색상 코팅 페인트 판매 시작' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·산악형 SUV Buffalo, 초소형 Muze 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·치장 세트효과를 누려라! 뉴엠뷸런스 치장 캡슐 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·각도에 따라서 예쁘게! 코팅페인트 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·제왕의 등장!!!Core차량 패키지 출시!!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·두근두근!Nika캡슐 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·거리를 제패하라! 로드파이트!!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·뜨겁다!! Zeus, Amore 동시 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·세계를 달굴 Futura, Gets 동시 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·세계가 기다려왔다!!!Take 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·아무나 넘볼수 없다!! 레전드카 Atomic!!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·불사조의 혼! 피닉스 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 노이미지 / 주석처리 -->
+	<News text='·렌터카 패키지 2,500원!' date='2010-07-07' new='false' tex='20100707_rentcar' uv='0 0 372 292'/>
+	<!-- <News text='·희대의 스포츠카 Kaiser 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·이제는 부산에서 레이싱을 즐기자!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·스포츠 Sole, 레전드 Panzio 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·Pike , Angelino 동시출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·45레벨확장 , 잠실지역확장!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·Classic , Spins 동시출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·RX45 , VC9 동시발매!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·Boss 가이아를 무찔러라!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·최고를 경험하라 BonzeSLR!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·Zencoupe의 세단 버전. ZEN 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·과거와 미래를 잇는 대형 세단 300R 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·새로운 도어타입과 이펙트 램프 판매개시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·숨막힐 속도감을 느끼다.Bonze SL!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·추억을 안고 달린다.심포니!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·광진구 확장!군자교 드디어 열리다!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석처리 / 노이미지-->
+	<News text='·도심속 당신의 질주본능을 깨우는 Mazgata 6! 출시!' date='2009-08-25' new='false' tex='20090825_mazgata6' uv='0 0 372 292'/>
+	<News text='·스타일! 속도! 모든걸 만족시킬 Force GT! 출시!' date='2009-08-25' new='false' tex='20090825_forcegt' uv='0 0 372 292'/>
+	<News text='·레전드카,그꿈을 이룬다~ 레이시티 공식 가이드북 출간!' date='2009-08-17' new='false' tex='20090817_guidebook' uv='0 0 372 292'/>
+	<News text='·당신이 기다리던 바로 그GT! GT-ray출시!' date='2009-07-28' new='false' tex='20090728_GTray' uv='0 0 372 292'/>
+	<!-- News text='·레전드만이 가질수 있는 속도를 느껴라. Veloce GT 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/-->
+	<News text='·프리미엄 세단이 온다! COUP출시!' date='2009-07-28' new='false' tex='20090728_Coup' uv='0 0 372 292'/>
+	<!-- <News text='·드래곤의 비밀 캡슐 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·당신을 지켜줄 범블 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석 -->
+	<News text='·미래를 타다. 슈퍼카 RC1' date='2009-06-24' new='false' tex='20090624_RC1' uv='0 0 372 292'/>
+	<News text='·다이나믹 세단 Ravic출시!' date='2009-05-26' new='false' tex='20090526_Ravic' uv='0 0 372 292'/>
+	<!-- <News text='·스타일이 끝내준다! Zen coupe!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·사서 고생말고 Hi30 타자!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> 주석 -->
+	<News text='·Feme의 초고성능 스포츠카 FX430 출시!' date='2009-04-28' new='false' tex='20090428_FX430' uv='0 0 372 292'/>
+	<!-- <News text='·매력발산 GX250 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> -->
+	<News text='·레전드카의 주인이 되세요' date='2009-03-24' new='false' tex='20090324_Legend' uv='0 0 372 292'/>
+	<News text='·Escarabajo 전설이 되다. 레전드카 전격출시!' date='2009-03-24' new='false' tex='20090324_Escarabajo' uv='0 0 372 292'/>
+	<News text='·럭셔리 쿠페를 추구한다 UNMERSAL 출시!' date='2009-02-24' new='false' tex='20090224_UNIVERSAL' uv='0 0 372 292'/>
+	<!-- <News text='·도시형 SUV의 기준 ARV 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·새로운 S5를 소개합니다.' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> -->
+	<News text='·폭풍이 몰려온다! Blizzard6!' date='2009-01-19' new='false' tex='20090119_Blizzard6' uv='0 0 372 292'/>
+	<News text='·세상에 한대밖에 없는 차! Suprior!' date='2008-12-16' new='false' tex='20081216_Superior' uv='0 0 372 292'/>
+	<!-- <News text='·PARAGON의 놀라운 힘을 경험하자!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·당신의 질주본능을 일깨워라!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·드디어 공개되는 슈퍼카 ANX!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·디자인과 성능의 조화! HARMONY 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·내 레벨에 꼭 맞는 차량을 사자!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·Rupra! CX7! 스포츠카의 항연!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·BNV X6! V35! 드디어 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·더 저렴하게!! 경험치 패키지 출시!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·대풍년 다 줄거야!한가위이벤트!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·럭셔리세단 BNV7, 붉은자존심 Desperado 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·이벤트는 계속된다!! 스톡카 레이싱 이벤트!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·여름을 시원하게!여름 시원 이벤트!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·나는 오늘,불가능에 도전한다.SKY 출시!!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/>
+	<News text='·럭셔리한 컨버터블 카! 시원한 BNV6, 오픈탑 출시!!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> -->
+	<News text='·마을에서 오픈마켓청년을 찾으세요!기다리던 오픈마켓!' date='2008-06-24' new='false' tex='20080624openmarket' uv='0 0 372 292'/>
+	<News text='·세기의 명차의 대결!슈퍼카 Romans! 중형 BNV 5 동시출시!!!' date='2008-05-27' new='false' tex='20080527newcar' uv='0 0 372 292'/>
+	<News text='·엘레강스함의 대명사! Alto A4 출시!' date='2008-04-22' new='false' tex='20080422newcar' uv='0 0 372 292'/>
+	<News text='·레이싱 트랙 5종 추가! 신규트랙랜덤,인기트랙랜덤 추가!!' date='2008-04-22' new='false' tex='20080422newtrack' uv='0 0 372 292'/>
+	<News text='·이제는 힘의 시대다!KORAN 출시!' date='2008-03-25' new='false' tex='20080325newcar' uv='0 0 372 292'/>
+	<News text='·놀라운 소식!레이싱 개편!시즌제 상점 오픈!' date='2008-03-25' new='false' tex='20080325newnew' uv='0 0 372 292'/>
+	<News text='·당신이 마음에 그리던 차와 같습니까? r-2000 출시!' date='2008-02-26' new='false' tex='20080226newcar' uv='0 0 372 292'/>
+	<News text='·이런 마을은 처음이다!!한양대 마을이 생겼다~!!' date='2008-02-26' new='false' tex='20080226hanyanguniv' uv='0 0 372 292'/>
+	<News text='·신규 데칼!휠!램프!번호판 출시!!' date='2008-01-29' new='false' tex='20080129newitem' uv='0 0 372 292'/>
+	<News text='·멋있다!잘빠졌다!꿈의 자동차 S-line 출시!' date='2008-01-29' new='false' tex='20080129newcar' uv='0 0 372 292'/>
+	<News text='·설 이벤트~!새해 복 많이 받으세요~!!' date='2008-01-29' new='false' tex='20080129happynewyear' uv='0 0 372 292'/>
+	<!-- <News text='·신규 데칼!휠!램프!번호판 출시!!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> -->
+	<News text='·레이시티가 농심 육개장과 만났다!!!' date='2007-12-20' new='false' tex='20071220nongsim' uv='0 0 372 292'/>
+	<News text='·크리스마스 이벤트~!한정차량 판매~!!' date='2007-12-20' new='false' tex='20071220christmas' uv='0 0 372 292'/>
+	<News text='·레이시티 1주년 기념 파티~!! 감사합니다!' date='2007-12-06' new='false' tex='20071206firstanniversity' uv='0 0 372 292'/>
+	<News text='·불스원을 찾아라~' date='2007-12-06' new='false' tex='20071206bullsone' uv='0 0 372 292'/>
+	<News text='·이차는 전설이다! Gabriel~!!!' date='2007-11-29' new='false' tex='20071129newcar1' uv='0 0 372 292'/>
+	<News text='·신규 차량 출시! 207R~!' date='2007-11-29' new='false' tex='20071129newcar0' uv='0 0 372 292'/>
+	<News text='·신규 데칼 출시!이제는 레이싱 스타일이다!' date='2007-11-29' new='false' tex='20071129newdecal' uv='0 0 372 292'/>
+	<News text='·신규 번호판/휠 출시!' date='2007-11-29' new='false' tex='20071129newitem' uv='0 0 372 292'/>
+	<News text='·신지역 추가! 광진구가 열린다!!' date='2007-11-29' new='false' tex='20071129gwangjingu' uv='0 0 372 292'/>
+	<News text='·슈퍼카가 찾아왔다! Vital~!!!' date='2007-11-01' new='false' tex='20071101newcar' uv='0 0 372 292'/>
+	<News text='·메트로와 레이시티가 함께하는 2007 희망나눔행사!' date='2007-11-01' new='false' tex='20071101metrocity' uv='0 0 372 292'/>
+	 <News text='·오랫동안 기다려온 신지역! 성동구를 달리자!' date='2007-11-01' new='false' tex='20071101seongdonggu' uv='0 0 372 292'/>
+	<!-- <News text='·이젠 파티미션을 즐기자!' date='2000-00-00' new='false' tex='' uv='0 0 372 292'/> -->
+	<News text='·신규 차량 출시! Grafico~!' date='2007-10-23' new='false' tex='20071023newcar' uv='0 0 372 292'/>
+	<News text='·신규 휠!신규 데칼!신규 번호판!출시!' date='2007-10-23' new='false' tex='20071023newitem1' uv='0 0 372 292'/>
+	<News text='·오픈 루프!마을 포탈권 출시!' date='2007-10-23' new='false' tex='20071023newitem0' uv='0 0 372 292'/>
+	<News text='·추석맞이 차량가격할인!' date='2007-09-19' new='false' tex='20070919chouseok2' uv='0 0 372 292'/>
+	<News text='·추석맞이 한정판매 번호판~!!' date='2007-09-19' new='false' tex='20070919chouseok1' uv='0 0 372 292'/>
+	<News text='·추석맞이 한정판매 데칼!휠!램프!' date='2007-09-19' new='false' tex='20070919chouseok0' uv='0 0 372 292'/>
+	<News text='·신규 차량 출시! Caldish CTS~!' date='2007-09-19' new='false' tex='20070919newcar' uv='0 0 372 292'/>
+	<News text='·새로운 기능성 아이템!자동차 이름 바꾸기!PC방 효과 부적!' date='2007-09-19' new='false' tex='20070919newtechitem' uv='0 0 372 292'/>
+	<News text='·또다시 슈퍼카 출시~!!' date='2007-08-30' new='false' tex='20070830newsuper' uv='0 0 372 292'/>
+	<News text='·힌 딜간의 가격할인행사!' date='2007-08-30' new='false' tex='20070830discount' uv='0 0 372 292'/>
+	<News text='·신규 차량 출시!Hunter H1~!S5~!Versante HD~!' date='2007-08-30' new='false' tex='20070830newcar' uv='0 0 372 292'/>
+	<News text='·신규 데칼!휠!램프!출시!!' date='2007-08-30' new='false' tex='20070830newitem' uv='0 0 372 292'/>
+	<News text='·출석체크 이벤트~' date='2007-08-14' new='false' tex='20070814daystamp' uv='0 0 372 292'/>
+	<News text='·불스원샷 이벤트~!' date='2007-08-14' new='false' tex='20070814bullsone' uv='0 0 372 292'/>
+	<News text='·신규 차량 출시!BonzeS~!Atlantis~!Goal5~!' date='2007-07-24' new='false' tex='20070724newcar' uv='0 0 372 292'/>
+	<News text='·신규 번호판!데칼!휠!램프!출시!!' date='2007-07-24' new='false' tex='20070724newitem' uv='0 0 372 292'/>
+	<News text='·자동차 경험치 부적!타이어 수리 아이템!개인 상점 출시!!' date='2007-07-24' new='false' tex='20070724ndividualshop' uv='0 0 372 292'/>
+	<News text='·이젠 단축키를 내 마음대로 셋팅한다!!' date='2007-07-24' new='false' tex='20070724shortcut' uv='0 0 372 292'/>
+	<News text='·신규 번호판/휠/데칼/SILK 오픈탑 출시!' date='2007-06-07' new='false' tex='20070607newitem' uv='0 0 372 292'/>
+	<News text='·신규 차량 출시!이제 시원하게 달리자!Zero4~!' date='2007-06-07' new='false' tex='20070607opencar' uv='0 0 372 292'/>
+	<News text='·이제 파티를 손쉽게 구하자!(파티 매칭 추가!)' date='2007-06-07' new='false' tex='20070607partyinvite' uv='0 0 372 292'/>
+	<News text='·신지역 추가!갈월동과 이태원을 이어주는 용산!' date='2007-06-07' new='false' tex='20070607yongsanroad' uv='0 0 372 292'/>
+	<News text='·신규 세트 추가!altoa6,mustard,bonze c,gx04,cx8' date='2007-05-17' new='false' tex='20070515tuneset' uv='0 0 372 292'/>
+	<News text='·신규 차량 출시! SILK~!' date='2000-00-00' new='false' tex='20070517_silk' uv='0 0 372 292'/>
+	<News text='·보석 드랍률 상승 부적 출시!(보석드랍률 + 드랍개수 상승!)' date='2007-05-15' new='false' tex='20070515jewelcharm' uv='0 0 372 292'/>
+	<News text='·신규 번호판!신규 데칼!신규 휠! 출시!' date='2007-05-15' new='false' tex='20070515newitem' uv='0 0 372 292'/>
+	<News text='·필드에서 레이싱을 즐기자!필드 레이싱 추가!' date='2007-05-03' new='false' tex='20070503fieldracing' uv='0 0 372 292'/>
+	<News text='·새로운 레이싱 트랙 추가!' date='2007-05-03' new='false' tex='20070503newtrack' uv='0 0 372 292'/>
+	<!-- <News text='·신규 데칼 출시!' date='2007-05-03' new='false' tex='' uv='0 0 372 292'/> -->
+	<News text='·신규 차량 출시!' date='2007-05-03' new='false' tex='20070503newcar' uv='0 0 372 292'/>
+	<News text='·신규 레인 데칼 4종 추가' date='2007-04-12' new='false' tex='20070412newraindecal' uv='0 0 372 292'/>
+	<News text='·신규 휠/데칼 출시' date='2007-04-12' new='false' tex='20070412newdecal' uv='0 0 372 292'/>
+	<News text='·신규 세트 추가' date='2007-04-12' new='false' tex='20070412addnewset' uv='0 0 372 292'/>
+	<News text='·프리미엄 중형 세단 드디어 출시' date='2007-03-29' new='false' tex='20070329newsedan' uv='0 0 372 292'/>
+	<News text='·세상에서 가장 예쁜 차.마침내 출시' date='2007-03-29' new='false' tex='20070329newcar1' uv='0 0 372 292'/>
+	<News text='·3월 29일 신차 출시' date='2007-03-22' new='false' tex='20070322comingsoon' uv='0 0 372 292'/>
+	<!-- <News text='·사양 최적화' date='2000-00-00' new='false' tex='집에서도 잘되요!!' uv='0 0 372 292'/> -->
+	<News text='·남산 위로 자유롭게 달리자.소월/소파길 오픈' date='2007-03-20' new='false' tex='20070320sofaroadopen' uv='0 0 372 292'/>
+	<News text='·확성기 출시' date='2007-03-20' new='false' tex='20070320speaker' uv='0 0 372 292'/>
+	<News text='·블루 페인트 출시' date='2007-03-20' new='false' tex='20070320newblue' uv='0 0 372 292'/>
+	<News text='·화이트데이 이벤트.3월13일~3월21일' date='2007-03-13' new='false' tex='20070313whiteday' uv='0 0 372 292'/>
+	<News text='·골골박사의 또하나의 명작 Je98용 [어드벤쳐]세트.' date='2007-03-03' new='false' tex='20070303adventure' uv='0 0 372 292'/>
+	<News text='·송눈썹이 Inno8을 위해 만들었다.[검은기사단]세트.' date='2007-03-03' new='false' tex='20070303blackknight' uv='0 0 372 292'/>
+	<News text='·큐라백작이 Veloce9을 위해 만든 [토레스]세트.' date='2007-03-03' new='false' tex='20070303tores' uv='0 0 372 292'/>
+	<News text='·드디어 출시!레드' date='2007-03-03' new='false' tex='20070303newred' uv='0 0 372 292'/>
+	<News text='·신규 차량 출시!지금 상점에서 확인하세요' date='2007-02-27' new='false' tex='20070227newcar0' uv='0 0 372 292'/>
+	<News text='·설날 특별 한정판매!' date='2007-02-22' new='false' tex='20070222sellitem' uv='0 0 372 292'/>
+	<News text='·신규 아이템 출시!' date='2007-02-15' new='false' tex='20070215newitem' uv='0 0 372 292'/>
+	<News text='·고 투더 퓨쳐 튜닝 세트 출시!' date='2007-02-15' new='false' tex='20070215future' uv='0 0 372 292'/>
+	<News text='·신규 차량 2종 출시!' date='2007-02-08' new='false' tex='20070208newcar' uv='0 0 372 292'/>
+	<News text='·데칼! 창고! 출시' date='2007-02-08' new='false' tex='20070208garagenew' uv='0 0 372 292'/>
+</NewsList>

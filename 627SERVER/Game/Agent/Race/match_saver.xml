@@ -1,0 +1,48 @@
+﻿<MatchGroup name='Saver'
+	type='Saver'
+	gameType='Pve'
+	time='10'
+	rewardTime='1'
+	maxMemGroupSize='1'
+	minMemGroupSize='1'
+	isSingleMemGroupTeam='true'
+	teamMemberCount='1'
+	teamCount='10'
+	fee='0'
+	startMsg='세이버 개인전 모집이 시작되었습니다.'
+	gameMsg='세이버 개인전 모집이 마감되었습니다.'
+	endMsg='세이버 개인전이 종료되었습니다.'
+>
+<!--
+	세이버(다크시티) 개인전. 명세 specs-20261125\saver-darkcity-integration.md 2.3절.
+	name, type : 627 클라가 그룹 문자열 'Saver' 로 세이버 버튼을 고른다(둘 중 어느 쪽인지 미확인이라 둘 다 맞춤)
+	gameType : 'Pve' 로 시작해야 한다
+	time : 모집 시간 (분), rewardTime : 종료 후 보상 시간 (분)
+	teamMemberCount x teamCount : 한 방 인원 (1 x 10 = 10명)
+	<Saver.reward> 는 넣지 않는다(명세 5절: 넣으면 결과가 두 번 나간다)
+-->
+	<reward>
+	</reward>
+	<race>
+	</race>
+
+	<Match id='1' name='Saver'
+		matchSec='30'
+		channelId='3'
+		pve.scriptName='Darkcity.Ctz'
+		>
+		<!-- setting 키는 Darkcity.Ctz 의 main 이 읽는다. 적지 않은 키는 스크립트 기본값(원본 값) -->
+		<pve.scriptParam>
+			<teamCount>1</teamCount>
+		</pve.scriptParam>
+		<ui>
+			<emblem>league_alpha</emblem>
+		</ui>
+		<!-- 참가 조건(RA 0x511800): 세이버(장착 칸 41) 장착 + 에너지 60 이상. 어기면 RA 가 참가 오류 7 을 돌려주고
+		     627 클라가 세이버 장착 필요, 에너지 60 필요 문구를 띄운다. 에너지 기준은 rc627ra.dll 0.10.0 이상의
+		     rc627.ini [saver] min_endurance(기본 6000 = 에너지 60, 추론 값). 그 DLL 이 없으면 만충 세이버만 통과한다 -->
+		<condition dontIgnorePartMismatch='true'>
+			<part cellNo='saver' mustEquip='true' enduranceMustBeClean='true' />
+		</condition>
+	</Match>
+</MatchGroup>

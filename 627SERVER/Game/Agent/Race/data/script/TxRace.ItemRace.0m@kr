@@ -1,0 +1,489 @@
+-- [rc627] KR override of TxRace.ItemRace.0m (original file untouched). Loaded first by RaceAgent:
+--   module open 0x0057168F -> Win32FolderHandle vslot16 0x00552920 (flag 1) tries "<module>.0m@<cc>" before "<module>.0m".
+-- Change: 8th item "stop" (itemId 3127, client name wrRaceItem_stop) is enabled.
+--   effect / rates are ARBITRARY (no original values survive): 2 s stuck, rate 8 in the six non-leader tiers.
+require "TxBase"
+require "TxRace.Helper"
+require "TxRace.ItemRaceContext"
+
+module(..., package.seeall, TxBase.Object.inherit())
+
+local itemEffects = {
+	["light"] = {
+		{
+			type = "RPMPenalty",
+			penalty = 50,
+			delay = 3,
+		}
+	},
+	["angel"] = {
+		{
+			type = "Invincible",
+			delay = 3,
+		}
+	},
+	["stealth"] = {
+		{
+			type = "Invincible",
+			delay = 3,
+		},
+		{
+			type = "Transparent",
+			delay = 3,
+		},
+	},
+	["missile"] = {
+		{
+			type = "Missile",
+			penalty = 14,
+		},
+		isWorldEffect = true,
+	},
+	-- [rc627] "stop" (item_police, enAttack_PredRanker). ARBITRARY: target is stuck for 2 seconds
+	-- via native GameRoom.addStuck -> PcRaceStuck (see TxRace.ItemRaceContext UseAttack "Stuck").
+	["stop"] = {
+		{
+			type = "Stuck",
+			delay = 2,
+		}
+		-- fallback if the 627 client ignores PcRaceStuck (replace the entry above with this one):
+		-- {
+		-- 	type = "RPMPenalty",
+		-- 	penalty = 90,
+		-- 	delay = 2,
+		-- }
+	},
+}
+
+local item_booster = {
+	type = TxRace.RaceItem.Type.enSelf_Booster,
+	itemId = 3124,
+	[TxRace.RaceItem.Booster_Power] = 1000,		-- BT_Power (%)
+	[TxRace.RaceItem.Booster_OverRPM] = 200,	-- BT_OverRPM (%)
+	[TxRace.RaceItem.Booster_Delay] = 6,		-- BT_Duration (sec)
+	name = "boost"
+}
+
+local item_rpm = {
+	type = TxRace.RaceItem.Type.enAttack_TopRanker,
+	itemId = 3125,
+	name = "light"
+}
+
+local item_police = {
+	type = TxRace.RaceItem.Type.enAttack_PredRanker,
+	itemId = 3127,
+	[TxRace.RaceItem.Attack_Type] = TxRace.RaceItem.enAttackType_Car,		-- 
+	[TxRace.RaceItem.Attack_Car_Count] = 4,	
+	[TxRace.RaceItem.Attack_Car_Count2] = 4,
+	name = "stop"
+}
+
+local item_oil = {
+	type = TxRace.RaceItem.Type.enSelf_Obstacle,
+	itemId = 3126,
+	option1 = 0,
+	option2 = 0,
+	option3 = 0,
+	name = "oil"
+}
+
+local item_invincible = {
+	type = TxRace.RaceItem.Type.enDefend_MyTeam,
+	itemId = 3128,
+	option1 = 0,
+	option2 = 0,
+	option3 = 0,
+	name = "angel"
+}
+
+local obstacle_oil = {
+	obsName = "item_oil",
+	delay = 5000,			-- (ms)
+	effectDelay = 1500,		-- 당했을 때 조작불능 시간(ms)
+}
+
+local item_missile = {
+	type = TxRace.RaceItem.Type.enAttack_Target,
+	itemId = 3126,
+	[TxRace.RaceItem.AttackTarget_Distance] = 50,
+	[TxRace.RaceItem.AttackTarget_Angle] = 20,
+	name = "missile"
+}
+
+local item_wave = {
+	type = TxRace.RaceItem.Type.enSelf_Obstacle,
+	itemId = 3126,
+	option1 = 30,
+	option2 = 13,
+	option3 = 0,
+	name = "wave"
+}
+
+local item_stealth = {
+	type = TxRace.RaceItem.Type.enDefend_Self,
+	itemId = 3126,
+	[TxRace.RaceItem.Booster_Power] = 1000,		-- BT_Power (%)
+	[TxRace.RaceItem.Booster_OverRPM] = 200,	-- BT_OverRPM (%)
+	[TxRace.RaceItem.Booster_Delay] = 6,		-- BT_Duration (sec)
+	name = "stealth"
+}
+
+local kThrill_Super = 0
+local kThrill_Great = 1
+local kThrill_Good = 2
+local kThrill_Easy = 3
+
+local function makeItemEvaluator(array) 
+	return function ()
+		return TxRace.Helper.TakeRandomItemFromItemArray(array)
+	end
+end
+
+local itemArray_Single = {
+	{
+		check = function (myRank, totalCount) 
+				return myRank == 1
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 5}
+			, {["itemInfo"] = item_oil, rate = 30}
+			, {["itemInfo"] = item_rpm, rate = 5}
+			, {["itemInfo"] = item_invincible, rate = 10}
+			, {["itemInfo"] = item_missile, rate = 20}
+			, {["itemInfo"] = item_wave, rate = 30}
+			}
+	},
+	{
+		check = function (myRank, totalCount) 
+				return myRank >= 2 and totalCount > 0 and (myRank / totalCount) < 0.8
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 21}
+			, {["itemInfo"] = item_oil, rate = 3}
+			, {["itemInfo"] = item_rpm, rate = 25}
+			, {["itemInfo"] = item_invincible, rate = 13}
+			, {["itemInfo"] = item_missile, rate = 20}
+			, {["itemInfo"] = item_wave, rate = 18}
+			, {["itemInfo"] = item_police, rate = 8}	-- [rc627] ARBITRARY
+			}
+	},
+	{
+		check = function (myRank, totalCount) 
+				return true
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 30}
+			, {["itemInfo"] = item_missile, rate = 15}
+			, {["itemInfo"] = item_wave, rate = 15}
+			, {["itemInfo"] = item_stealth, rate = 40}
+			, {["itemInfo"] = item_police, rate = 8}	-- [rc627] ARBITRARY
+			}
+	}
+}
+
+local itemArray_Team_Win = {
+	{
+		check = function (myRank, totalCount) 
+				return myRank == 1
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 5}
+			, {["itemInfo"] = item_oil, rate = 30}
+			, {["itemInfo"] = item_rpm, rate = 5}
+			, {["itemInfo"] = item_invincible, rate = 10}
+			, {["itemInfo"] = item_missile, rate = 20}
+			, {["itemInfo"] = item_wave, rate = 30}
+			}
+	},
+	{
+		check = function (myRank, totalCount) 
+				return myRank >= 2 and totalCount > 0 and (myRank / totalCount) < 0.8
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 23}
+			, {["itemInfo"] = item_oil, rate = 20}
+			, {["itemInfo"] = item_rpm, rate = 15}
+			, {["itemInfo"] = item_invincible, rate = 22}
+			, {["itemInfo"] = item_missile, rate = 5}
+			, {["itemInfo"] = item_wave, rate = 15}
+			, {["itemInfo"] = item_police, rate = 8}	-- [rc627] ARBITRARY
+			}
+	},
+	{
+		check = function (myRank, totalCount) 
+				return true
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 40}
+			, {["itemInfo"] = item_rpm, rate = 10}
+			, {["itemInfo"] = item_invincible, rate = 10}
+			, {["itemInfo"] = item_missile, rate = 10}
+			, {["itemInfo"] = item_stealth, rate = 30}
+			, {["itemInfo"] = item_police, rate = 8}	-- [rc627] ARBITRARY
+			}
+	}
+}
+
+local itemArray_Team_Lose = {
+	{
+		check = function (myRank, totalCount) 
+				return totalCount > 0 and (myRank / totalCount) < 0.8
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 30}
+			, {["itemInfo"] = item_oil, rate = 5}
+			, {["itemInfo"] = item_rpm, rate = 35}
+			, {["itemInfo"] = item_invincible, rate = 5}
+			, {["itemInfo"] = item_missile, rate = 20}
+			, {["itemInfo"] = item_wave, rate = 5}
+			, {["itemInfo"] = item_police, rate = 8}	-- [rc627] ARBITRARY
+			}
+	},
+	{
+		check = function (myRank, totalCount) 
+				return true
+			end,
+		itemArray = makeItemEvaluator{
+			{["itemInfo"] = item_booster, rate = 30}
+			, {["itemInfo"] = item_rpm, rate = 20}
+			, {["itemInfo"] = item_missile, rate = 7}
+			, {["itemInfo"] = item_wave, rate = 3}
+			, {["itemInfo"] = item_stealth, rate = 40}
+			, {["itemInfo"] = item_police, rate = 8}	-- [rc627] ARBITRARY
+			}
+	}
+}
+
+local function getItemArrayForCharacter(raceContext, characterId)
+	local member = raceContext:GetMember(characterId)
+	if (not member) then return end
+
+	local myRank = raceContext:GetRank(characterId)
+	local totalCount = raceContext:GetMemberCount() - #(raceContext:GetGoalInMembers()) - #(raceContext:GetRetireMembers())
+
+	local raceInfo = raceContext:GetRaceInfo()
+	local itemArraySet = itemArray_Single
+	if (raceInfo.teamCount > 1) then
+		local teamId = raceContext:GetTeamIdFromSlotNo(member.slotNo)
+		local winningTeamId = raceContext:GetWinningTeamId()
+		if (teamId ~= winningTeamId) then
+			itemArraySet = itemArray_Team_Lose
+		else
+			itemArraySet = itemArray_Team_Win
+		end
+	end
+
+
+	for i = 1, #itemArraySet, 1 do
+		if (itemArraySet[i].check(myRank, totalCount)) then
+			return itemArraySet[i].itemArray
+		end
+	end
+end
+
+local function updateGaugeByDriveEvent(raceContext, event)
+	if (event.lead > 0) then
+		raceContext.m_itemRaceGame:incGaugeAndGiveItem(event.characterId, 20, getItemArrayForCharacter(raceContext, event.characterId));
+	elseif (event.collide) then
+		raceContext.m_itemRaceGame:incGaugeAndGiveItem(event.characterId, -10, getItemArrayForCharacter(raceContext, event.characterId));
+	elseif (event.speed > 20) then
+		raceContext.m_itemRaceGame:incGaugeAndGiveItem(event.characterId, (event.speed - 20) / 20, getItemArrayForCharacter(raceContext, event.characterId));
+	end
+end
+
+local function updateGaugeByThrill(raceContext, event)
+	local increment = 0
+	if (event.type == kThrill_Super) then
+		increment = 50
+	elseif (event.type == kThrill_Great) then
+		increment = 40
+	elseif (event.type == kThrill_Good) then
+		increment = 30
+	elseif (event.type == kThrill_Easy) then
+		increment = 20
+	end
+	if (increment > 0) then
+		if (raceContext) then
+			raceContext.m_itemRaceGame:incGaugeAndGiveItem(event.characterId, increment, getItemArrayForCharacter(raceContext, event.characterId))
+		end
+	end
+end
+
+function threadFunc (myThread, race, event)
+	local items = {item_booster
+		, item_oil
+		, item_police	-- [rc627] enabled: GM item3 = stop (old item3..item7 become item4..item8)
+		, item_rpm
+		, item_invincible
+		, item_missile
+		, item_wave
+		, item_stealth
+	}
+
+	local raceTrack = event.raceTrack
+	local trackInfo = event.trackInfo
+
+	local raceContext = TxRace.ItemRaceContext:new(race, event.raceInfo, event.members)
+	local itemRaceGame = raceContext.m_itemRaceGame
+	local members = event.members
+
+	itemRaceGame:setSlotCount(2)
+
+	for i = 1, #(event.members) do
+		itemRaceGame:delItem(event.members[i].characterId)
+	end
+
+	while (true) do
+		local disp, event = myThread:Wait()
+		if (disp == "race") then
+			raceContext:ProcessRaceEvent(event)
+
+			if (event._NAME == "close") then
+				return false
+			end
+			if (event._NAME == "end") then
+				return true
+			end
+
+			if (event._NAME == "driveEvent") then
+				updateGaugeByDriveEvent(raceContext, event)
+			elseif (event._NAME == "thrill") then
+				updateGaugeByThrill(raceContext, event)
+			elseif (event._NAME == "cheat") then
+				local itemInfo
+				if (event.paramStr == "debug") then
+					local retire = {}
+					local finish = {}
+					local finalRank = raceContext:GetGoalInMembers()
+					for k, v in pairs(finalRank) do
+						finish[v.characterId] = v.rank
+					end
+					local retires = raceContext:GetRetireMembers()
+					for k, v in pairs(retires) do
+						retire[v] = true
+					end
+					for i = 1, #members, 1 do
+						local str = ""
+						str = str .. members[i].characterName .. " [" .. tostring(members[i].characterId) .. "] "
+						if (finish[members[i].characterId]) then
+							str = str .. tostring(finish[members[i].characterId])
+						elseif (retire[members[i].characterId]) then
+							str = str .. "R"
+						else
+							str = str .. "(" .. tostring(raceContext:GetRank(members[i].characterId)) .. ")"
+						end
+						DebugMsg (str)
+					end
+					DebugMsg ("end")
+				elseif (event.paramStr == "item") then
+					if (itemRaceGame) then
+						itemRaceGame:giveItem(event.characterId, getItemArrayForCharacter(raceContext, event.characterId))
+					end
+				elseif (event.paramStr == "item1") then
+					itemInfo = items[1]
+				elseif (event.paramStr == "item2") then
+					itemInfo = items[2]
+				elseif (event.paramStr == "item3") then
+					itemInfo = items[3]
+				elseif (event.paramStr == "item4") then
+					itemInfo = items[4]
+				elseif (event.paramStr == "item5") then
+					itemInfo = items[5]
+				elseif (event.paramStr == "item6") then
+					itemInfo = items[6]
+				elseif (event.paramStr == "item7") then
+					itemInfo = items[7]
+				elseif (event.paramStr == "item8") then
+					itemInfo = items[8]
+				elseif (event.paramStr == "itemswap") then
+					itemRaceGame:swapSlot(event.characterId, 0, 1)
+				elseif (event.paramStr == "itemtest") then
+					local cnt = {}
+					local itemList = getItemArrayForCharacter(raceContext, event.characterId)
+					for i = 1, 1000, 1 do
+						local item = itemList()
+						cnt[item.name] = (cnt[item.name] or 0) + 1
+					end
+					for k, v in pairs(cnt) do
+						DebugMsg (k .. " = " .. tostring(v))
+					end
+					DebugMsg ("end")
+				end
+				if (itemInfo) then
+					if (raceContext) then
+						itemRaceGame:giveItem(event.characterId, itemInfo)
+					end
+				end
+			elseif (event._NAME == "swapSlot") then
+				local characterId = event.characterId
+				local info = event.info
+				if (info) then
+					itemRaceGame:swapSlot(characterId, info.slot1, info.slot2)
+				end
+			elseif (event._NAME == "useItem") then
+				local characterId = event.characterId
+				local info = event.info
+				local usingItem = info.item
+
+				local errorCode = 4
+				local erase = false
+				local myItem = itemRaceGame:getInventory(characterId)
+
+				if (not myItem) then
+				elseif (usingItem.raceItemIdx ~= myItem.raceItemIdx) then
+				elseif (not TxRace.RaceItem.Compare(myItem.raceItem, usingItem.raceItem)) then
+				else
+					local raceItem = myItem.raceItem
+
+					errorCode = 0
+
+					if (raceItem.type == TxRace.RaceItem.Type.enSelf_Booster) then
+						-- 부스터는 바로 삭제 (부스터 효과는 이미 client가 패킷을 보내기 전에 사용하였다.)
+						itemRaceGame:notifyUseItem_Self(usingItem, characterId)
+						erase = true
+
+					elseif (raceItem.type == TxRace.RaceItem.Type.enSelf_Obstacle) then
+						if (raceItem.name == "oil") then
+							if (info.pos and info.ort0 and info.ort1) then
+
+								local radius = 3
+								pos = info.pos - info.ort1 * radius
+								local left = pos - info.ort0 * radius
+								local right = pos + info.ort0 * radius
+								local right_bottom = right + info.ort1 * radius * 2
+
+								race.obj_GameRace:addGroundOil(raceContext.GetNewObsId(), characterId, usingItem, left, right, right_bottom, obstacle_oil)
+							end
+						elseif (raceItem.name == "missile") then
+							race.obj_GameRace:addMissile(raceContext.GetNewObsId(), characterId, usingItem, raceItem.option1)
+						elseif (raceItem.name == "wave") then
+							race.obj_GameRace:addWave(raceContext.GetNewObsId(), characterId, usingItem, raceItem.option1, raceItem.option2)
+						end
+						itemRaceGame:notifyUseItem_World(usingItem, characterId)
+						erase = true
+					elseif (raceItem.type == TxRace.RaceItem.Type.enDefend_MyTeam) then
+						erase = raceContext:UseDefendMyTeamItem(usingItem, characterId, itemEffects[raceItem.name])
+					elseif (raceItem.type == TxRace.RaceItem.Type.enDefend_Self) then
+						erase = raceContext:UseDefendSelfItem(usingItem, characterId, itemEffects[raceItem.name])
+					elseif (raceItem.type == TxRace.RaceItem.Type.enAttack_TopRanker
+						or raceItem.type == TxRace.RaceItem.Type.enAttack_PredRanker
+						or raceItem.type == TxRace.RaceItem.Type.enAttack_Target) then
+
+						erase = raceContext:UseAttackItem(usingItem, characterId, info.targetCharacterId, itemEffects[raceItem.name])
+					else
+						errorCode = 4
+					end
+				end
+				if (erase) then
+					itemRaceGame:popItem(characterId, myItem.raceItemIdx)
+				end
+				if (errorCode ~= 0) then
+					itemRaceGame:notifyUseItem_Fail(usingItem, characterId, errorCode)
+				end
+			end
+		end
+	end
+
+	return true
+end

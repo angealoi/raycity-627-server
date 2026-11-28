@@ -1,0 +1,111 @@
+﻿<MatchGroup name='점령전' 
+	time='60'
+	rewardTime='5'
+	maxMemGroupSize='10' 
+	minMemGroupSize='5' 
+	isSingleMemGroupTeam = 'true'
+	teamMemberCount='3'
+	teamCount='2'
+	teamStockCarPrefix='Match/'
+	startMsg='잠시 후 점령전이 시작 됩니다.'
+	endMsg='점령전이 종료되었습니다.'
+	type='ZoneBattle'
+	gameType='Pve'
+	guild='true'
+	guildExclusive='true'
+>
+	<state>
+		<match minutes='60' />
+		<game minutes='15'/>
+		<terminate minutes='5' />
+		<close />
+	</state>
+	<fee>
+		<fee>100000</fee>
+		<fee>200000</fee>
+		<fee>400000</fee>
+		<fee>800000</fee>
+		<fee>1600000</fee>
+		<fee>3200000</fee>
+		<fee>6400000</fee>
+		<fee>12800000</fee>
+		<fee>25600000</fee>
+		<fee>51200000</fee>
+		<fee>102400000</fee>
+	</fee>
+<!--
+	name : 이름
+	time : 모집 시간 (분)
+	rewardTime : 종료 후 보상 시간 (분)
+	maxMemGroupSize : 단체로 신청할 수 있는 최대 인원수
+	teamMemberCount : 한 팀의 인원수
+	teamCount : 팀 개수
+	fee : 참가비
+-->
+	<reward>
+	</reward>
+	<race>
+		<Win>
+			<Np>300</Np>
+			<Exp>3000</Exp>
+		</Win>
+		<Lose>
+			<Np>20</Np>
+			<Exp>500</Exp>
+		</Lose>
+		<Draw>
+			<Np>150</Np>
+			<Exp>1500</Exp>
+		</Draw>
+	</race>
+
+	<!--
+		name : 이름
+		matchSec : 매칭을 수행하는 시간(초)
+		channelId : 레이싱을 수행할 채널 ID
+	-->
+
+	<Match id='1' name='알파' 
+		matchSec='30' 
+		matchStockCar='Match/Match1'
+		channelId='3'
+		pve.scriptName='TxRace.Ctz'
+		tooltip='#sb(stMatchAlphaTooltip)'
+		zoneId='1'
+		>
+		<pve.scriptParam>
+			<playTime>360</playTime>
+			<destCount>35</destCount>
+		</pve.scriptParam>
+		<track_auto n='5' prefix='[alpha]' />
+		<ui>
+			<emblem>league_alpha</emblem>
+		</ui>
+		<!--
+			참가 조건
+		-->
+		<condition>
+			<!--
+				cellNo : 장비 인벤토리 셀 번호
+					또는
+						engine
+						steer
+						tire
+						brake
+						booster
+			-->
+		</condition>
+		<!--
+			기본 장비 들을 써 준다.
+			해당 셀에 장비가 없을 때만 적용 됨.
+			stock car race의 장비 정의와 데이타 포맷이 같다.
+		-->
+		<defaultEquip>
+			<Inventory>
+				<!-- 
+					steer 기본장비 - 아론의 스티어'
+				 -->
+			</Inventory>
+		</defaultEquip>
+	</Match>
+</MatchGroup>

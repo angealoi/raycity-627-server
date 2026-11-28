@@ -1,5 +1,0 @@
-require "TxBase"
-require "TxRace"
-
-core = {}
-core.timerDispatcher = TxBase.TimerDispatcher:new()

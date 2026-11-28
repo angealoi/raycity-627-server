@@ -1,0 +1,12 @@
+<matchSetting>
+	<!-- [rc627] ARBITRARY file: the original matchSetting.xml does not survive. Read by RaceAgent 0x004B1D70 (startup), used by 0x004B73F0. -->
+	<!-- One DisplayCar per tournament match id (matchtour@kr.xml Match id 1..5). The k-th DisplayCar of a matchId shows the k-th winner entry of that match. -->
+	<!-- regionCode/pos/angle are copied verbatim into Event_Race_MatchTournament.xml displayCar/car. Coordinates: original 580 motorshow.xml DailyRanker slots (commented-out t1/t2 rows), assignment to matches is arbitrary. -->
+	<HighRank>
+		<DisplayCar matchId='1' regionCode='t1' pos='124 171.5 -2.1' angle='155' />
+		<DisplayCar matchId='2' regionCode='t1' pos='131.25 167.5 -2.1' angle='140' />
+		<DisplayCar matchId='3' regionCode='t2' pos='163.8 122.3 -2.2' angle='170' />
+		<DisplayCar matchId='4' regionCode='t2' pos='172 122.3 -2.2' angle='155' />
+		<DisplayCar matchId='5' regionCode='t2' pos='180 122.3 -2.2' angle='140' />
+	</HighRank>
+</matchSetting>

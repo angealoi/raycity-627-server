@@ -1,39 +1,22 @@
-# 실행 흔적: 로그, 덤프, DB 파일
+# 서버가 돌면서 만드는 파일(빈 폴더의 .gitkeep 만 올린다)
 *.log
 *.dmp
 *.mdf
 *.ldf
-__pycache__/
-*.pyc
-
-# 서버가 실행 중에 만드는 파일
-server/Agent/Race/rank/*
-!server/Agent/Race/rank/.gitkeep
-server-627/Agent/Race/rank/*
-!server-627/Agent/Race/rank/.gitkeep
-server-627/Agent/Race/matchLog/*
-!server-627/Agent/Race/matchLog/.gitkeep
-server-627/CenterServer/log/*
-!server-627/CenterServer/log/.gitkeep
-server-627/GameServer/userlog/*
-!server-627/GameServer/userlog/.gitkeep
-server-627/log/*
-!server-627/log/.gitkeep
-server-627/stop
-
-# 각자 만드는 설정 파일(견본 *.sample 만 올린다)
-server-627/**/rc627.ini
-rc627server.ini
-
-# source/ 빌드 산출물
-source/build/
-source/dist/
-source/smoke/
-source/backup-original/
-*.pdb
-*.obj
-*.ilk
-*.exp
-*.lib
-*.before-*
-*.orig
+627SERVER/stop
+627SERVER/log/*
+627SERVER/client-config/*
+!627SERVER/client-config/base/
+627SERVER/Game/**/log/**
+627SERVER/Game/**/userlog/*
+627SERVER/Game/**/minidump/*
+627SERVER/Game/**/machineInfo/*
+627SERVER/Game/**/eventLog/*
+627SERVER/Game/**/matchLog/*
+627SERVER/Game/**/rank/*
+627SERVER/Game/**/fieldinfo/*
+627SERVER/Game/GameServer/FCM/*
+627SERVER/Game/CenterServer/temp_*_made*.xml
+627SERVER/Game/CenterServer/Event_*.xml
+627SERVER/Game/Agent/Race/TrackPlayCount*.xml
+!**/.gitkeep
