@@ -1,6 +1,0 @@
-# 줄바꿈·인코딩을 바꾸지 않는다(UTF-16 설정 파일과 SQL이 섞여 있다)
-* -text
-*.dll binary
-*.exe binary
-*.0m binary
-*.sql binary
